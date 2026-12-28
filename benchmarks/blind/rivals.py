@@ -273,7 +273,8 @@ def pretrained(make):
 def tabicl(table):
     from tabicl import TabICLClassifier
 
-    return TabICLClassifier(device="cpu", random_state=0, n_jobs=int(os.environ.get("CORES", 4)))
+    # wide tables: one member of the ensemble at a time, which saves memory and leaves the predictions as they are
+    return TabICLClassifier(device="cpu", random_state=0, n_jobs=int(os.environ.get("CORES", 4)), batch_size=1 if table.size > 200_000 else 8)
 
 
 class TabPFN:

@@ -75,4 +75,6 @@ Public GitHub runners (4 CPU cores, one core per fit); the workflow is `.github/
 
 ## 7. Changes
 
-None.
+The registered text is that of the tag `blind-protocol-v1`. The changes below were made before any score of the 42 sets had been looked at.
+
+1. *29 December 2026, memory.* The runner has 16 GB. Jobs that lost their machine because the memory ran out (M-GAM and TabICL on tables with about 170 features) are run again with one fold at a time instead of four, and TabICL processes the eight members of its ensemble one by one when the training table has more than 200,000 cells. This changes the memory needed, not the models: in a test, both ways of running TabICL gave identical predictions. As registered, M-GAM stays left out where its design would need more than 9 GB.

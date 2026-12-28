@@ -1,0 +1,49 @@
+==> benchmarks/blind/results/dnamite__ljubljana_breast_cancer__00.failed.txt <==
+    bin_preds * bin_counts, dim=0
+    ~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: The size of tensor a (24) must match the size of tensor b (21) at non-singleton dimension 0
+
+==> benchmarks/blind/results/m-gam__ecoli_proteins__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__ecoli_proteins__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 212, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__heart_disease_hungary__00.failed.txt <==
+    bin_preds * bin_counts, dim=0
+    ~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: The size of tensor a (16) must match the size of tensor b (12) at non-singleton dimension 0
+
+==> benchmarks/blind/results/dnamite__horse_colic_survival__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 212, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__splice__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_survival_prediction__00.failed.txt <==
+    bin_preds * bin_counts, dim=0
+    ~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: The size of tensor a (46) must match the size of tensor b (44) at non-singleton dimension 0
+
+==> benchmarks/blind/results/m-gam__horse_colic_survival__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__heart_failure_followup_survival__00.failed.txt <==
+    bin_preds * bin_counts, dim=0
+    ~~~~~~~~~~^~~~~~~~~~~~
+RuntimeError: The size of tensor a (44) must match the size of tensor b (42) at non-singleton dimension 0
+
+==> benchmarks/blind/results/dnamite__splice__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 212, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes

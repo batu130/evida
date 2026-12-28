@@ -1,0 +1,16 @@
+method,folds,done
+Logistic regression,16,16
+GAM,16,16
+Random forest,16,16
+XGBoost,16,16
+LightGBM,16,16
+CatBoost,16,16
+EBM,16,16
+FlagGAM,16,16
+Weighted naive Bayes,16,16
+NeuMiss,16,16
+RealMLP,16,16
+M-GAM,13,13
+DNAMite,13,6
+TabICL,16,16
+TabPFN 3.5,16,0

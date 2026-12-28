@@ -1,0 +1,1101 @@
+method,dataset,repeat,fold,n_train,p,seconds,K,situation,log_loss,auc,brier,accuracy,slope
+CatBoost,churn,0,0,3000,19,97.7,2,complete,0.146266,0.930769,0.06906,0.962667,1.129295
+CatBoost,churn,0,0,3000,19,97.7,2,random30,0.273573,0.820843,0.149054,0.904,1.059704
+CatBoost,churn,0,0,3000,19,97.7,2,random60,0.324843,0.789113,0.188137,0.888,1.11996
+CatBoost,churn,0,0,3000,19,97.7,2,conditional30,0.257146,0.856835,0.141084,0.913333,1.138921
+CatBoost,coil_2000,0,0,3000,85,103.42,2,complete,0.203451,0.755569,0.10664,0.941333,1.060021
+CatBoost,coil_2000,0,0,3000,85,103.42,2,random30,0.207991,0.707668,0.106714,0.941333,1.103516
+CatBoost,coil_2000,0,0,3000,85,103.42,2,random60,0.211808,0.712915,0.108043,0.941333,1.429564
+CatBoost,coil_2000,0,0,3000,85,103.42,2,conditional30,0.20873,0.716585,0.107766,0.94,1.059554
+CatBoost,credit_approval,0,0,552,15,37.22,2,complete,0.309554,0.935278,0.189353,0.855072,1.014755
+CatBoost,credit_approval,0,0,552,15,37.22,2,random30,0.431553,0.879923,0.273797,0.789855,0.916114
+CatBoost,credit_approval,0,0,552,15,37.22,2,random60,0.471955,0.852459,0.309887,0.782609,1.087219
+CatBoost,credit_approval,0,0,552,15,37.22,2,conditional30,0.374398,0.907601,0.231457,0.84058,1.021088
+CatBoost,credit_g,0,0,800,20,47.21,2,complete,0.544472,0.743214,0.360717,0.75,0.694246
+CatBoost,credit_g,0,0,800,20,47.21,2,random30,0.561592,0.697381,0.381451,0.71,0.768731
+CatBoost,credit_g,0,0,800,20,47.21,2,random60,0.590683,0.639524,0.404893,0.695,0.665833
+CatBoost,credit_g,0,0,800,20,47.21,2,conditional30,0.544073,0.731905,0.366758,0.735,0.854248
+CatBoost,early_stage_diabetes_risk_prediction,0,0,200,16,18.16,2,complete,0.187081,0.975,0.113703,0.921569,1.130297
+CatBoost,early_stage_diabetes_risk_prediction,0,0,200,16,18.16,2,random30,0.331605,0.910714,0.223785,0.803922,0.931118
+CatBoost,early_stage_diabetes_risk_prediction,0,0,200,16,18.16,2,random60,0.443582,0.832143,0.306286,0.764706,0.847089
+CatBoost,early_stage_diabetes_risk_prediction,0,0,200,16,18.16,2,conditional30,0.34479,0.917857,0.23397,0.843137,0.874691
+CatBoost,ecoli_proteins,0,0,261,6,25.06,5,complete,0.397651,0.966338,0.216826,0.878788,
+CatBoost,ecoli_proteins,0,0,261,6,25.06,5,random30,0.581335,0.935907,0.299895,0.833333,
+CatBoost,ecoli_proteins,0,0,261,6,25.06,5,random60,0.899383,0.87137,0.454382,0.651515,
+CatBoost,ecoli_proteins,0,0,261,6,25.06,5,conditional30,0.597863,0.92898,0.294446,0.818182,
+CatBoost,heart_disease_cleveland,0,0,242,13,23.89,2,complete,0.473197,0.875541,0.301613,0.803279,0.784253
+CatBoost,heart_disease_cleveland,0,0,242,13,23.89,2,random30,0.516735,0.841991,0.326882,0.819672,0.817017
+CatBoost,heart_disease_cleveland,0,0,242,13,23.89,2,random60,0.460365,0.88961,0.290345,0.852459,1.808234
+CatBoost,heart_disease_cleveland,0,0,242,13,23.89,2,conditional30,0.449639,0.871212,0.272682,0.852459,0.997489
+CatBoost,heart_disease_hungary,0,0,235,12,20.22,2,complete,0.336891,0.947368,0.201178,0.881356,1.539667
+CatBoost,heart_disease_hungary,0,0,235,12,20.22,2,random30,0.373406,0.906015,0.225925,0.864407,1.35164
+CatBoost,heart_disease_hungary,0,0,235,12,20.22,2,random60,0.411621,0.890977,0.25057,0.864407,1.486974
+CatBoost,heart_disease_hungary,0,0,235,12,20.22,2,conditional30,0.316871,0.93985,0.181364,0.881356,1.637139
+CatBoost,heart_disease_va_long_beach,0,0,160,12,17.15,2,complete,0.488644,0.826667,0.319414,0.75,3.146051
+CatBoost,heart_disease_va_long_beach,0,0,160,12,17.15,2,random30,0.530703,0.71,0.35176,0.75,2.056536
+CatBoost,heart_disease_va_long_beach,0,0,160,12,17.15,2,random60,0.513367,0.84,0.334618,0.75,8.248184
+CatBoost,heart_disease_va_long_beach,0,0,160,12,17.15,2,conditional30,0.51942,0.736667,0.341432,0.75,3.266801
+CatBoost,heart_failure_followup_survival,0,0,239,12,15.08,2,complete,0.331121,0.926829,0.203109,0.866667,1.266071
+CatBoost,heart_failure_followup_survival,0,0,239,12,15.08,2,random30,0.395811,0.907574,0.248713,0.816667,2.13158
+CatBoost,heart_failure_followup_survival,0,0,239,12,15.08,2,random60,0.535817,0.752246,0.356895,0.766667,1.274409
+CatBoost,heart_failure_followup_survival,0,0,239,12,15.08,2,conditional30,0.441577,0.839538,0.285638,0.833333,1.459621
+CatBoost,hepatitis_survival_prediction,0,0,124,19,27.17,2,complete,0.429523,0.773333,0.300154,0.741935,0.719111
+CatBoost,hepatitis_survival_prediction,0,0,124,19,27.17,2,random30,0.472142,0.713333,0.324425,0.774194,0.57466
+CatBoost,hepatitis_survival_prediction,0,0,124,19,27.17,2,random60,0.397616,0.82,0.263267,0.741935,1.035909
+CatBoost,hepatitis_survival_prediction,0,0,124,19,27.17,2,conditional30,0.469366,0.726667,0.314577,0.741935,0.621271
+CatBoost,horse_colic_survival,0,0,275,20,55.39,3,complete,0.601048,0.896636,0.33995,0.797101,
+CatBoost,horse_colic_survival,0,0,275,20,55.39,3,random30,0.678202,0.865623,0.384317,0.724638,
+CatBoost,horse_colic_survival,0,0,275,20,55.39,3,random60,0.825362,0.733582,0.479799,0.652174,
+CatBoost,horse_colic_survival,0,0,275,20,55.39,3,conditional30,0.761242,0.781039,0.440444,0.681159,
+CatBoost,ljubljana_breast_cancer,0,0,228,9,17.89,2,complete,0.551256,0.687231,0.365315,0.775862,1.071232
+CatBoost,ljubljana_breast_cancer,0,0,228,9,17.89,2,random30,0.55589,0.652798,0.368714,0.741379,1.036106
+CatBoost,ljubljana_breast_cancer,0,0,228,9,17.89,2,random60,0.572941,0.677188,0.386927,0.724138,1.526946
+CatBoost,ljubljana_breast_cancer,0,0,228,9,17.89,2,conditional30,0.587156,0.624103,0.400374,0.724138,0.73126
+CatBoost,south_africa_coronary_heart_disease,0,0,369,9,16.44,2,complete,0.620913,0.664959,0.42485,0.655914,0.601963
+CatBoost,south_africa_coronary_heart_disease,0,0,369,9,16.44,2,random30,0.62763,0.635246,0.434831,0.645161,0.644422
+CatBoost,south_africa_coronary_heart_disease,0,0,369,9,16.44,2,random60,0.641893,0.582992,0.44886,0.645161,0.570713
+CatBoost,south_africa_coronary_heart_disease,0,0,369,9,16.44,2,conditional30,0.613164,0.643443,0.420873,0.688172,0.819939
+CatBoost,splice,0,0,2552,60,1033.39,3,complete,0.106897,0.996288,0.05884,0.960815,
+CatBoost,splice,0,0,2552,60,1033.39,3,random30,0.195803,0.987366,0.104193,0.937304,
+CatBoost,splice,0,0,2552,60,1033.39,3,random60,0.454908,0.939083,0.272678,0.794671,
+CatBoost,splice,0,0,2552,60,1033.39,3,conditional30,0.229921,0.983955,0.136091,0.899687,
+CatBoost,thyroid_discordant,0,0,2968,26,173.58,2,complete,0.031996,0.992248,0.016942,0.990579,1.118304
+CatBoost,thyroid_discordant,0,0,2968,26,173.58,2,random30,0.044973,0.949612,0.020667,0.987887,1.331948
+CatBoost,thyroid_discordant,0,0,2968,26,173.58,2,random60,0.058191,0.897629,0.027026,0.983849,1.239671
+CatBoost,thyroid_discordant,0,0,2968,26,173.58,2,conditional30,0.044264,0.935021,0.021481,0.985195,1.190435
+DNAMite,credit_approval,0,0,552,15,197.87,2,complete,0.33221,0.9274,0.197529,0.847826,1.037918
+DNAMite,credit_approval,0,0,552,15,197.87,2,random30,0.441083,0.873962,0.280435,0.797101,0.908882
+DNAMite,credit_approval,0,0,552,15,197.87,2,random60,0.473864,0.852246,0.317791,0.73913,1.227702
+DNAMite,credit_approval,0,0,552,15,197.87,2,conditional30,0.406552,0.894614,0.254871,0.811594,0.979328
+DNAMite,credit_g,0,0,800,20,1957.8,2,complete,0.51301,0.771548,0.341741,0.765,0.907798
+DNAMite,credit_g,0,0,800,20,1957.8,2,random30,0.569128,0.704167,0.38398,0.7,0.68443
+DNAMite,credit_g,0,0,800,20,1957.8,2,random60,0.596134,0.644762,0.409416,0.69,0.590482
+DNAMite,credit_g,0,0,800,20,1957.8,2,conditional30,0.5103,0.77119,0.338543,0.76,1.070817
+DNAMite,early_stage_diabetes_risk_prediction,0,0,200,16,102.66,2,complete,0.286872,0.944643,0.186251,0.843137,1.195079
+DNAMite,early_stage_diabetes_risk_prediction,0,0,200,16,102.66,2,random30,0.332112,0.928571,0.22271,0.823529,0.887297
+DNAMite,early_stage_diabetes_risk_prediction,0,0,200,16,102.66,2,random60,0.415535,0.857143,0.282573,0.764706,0.997382
+DNAMite,early_stage_diabetes_risk_prediction,0,0,200,16,102.66,2,conditional30,0.368839,0.914286,0.253711,0.803922,0.768718
+DNAMite,heart_disease_cleveland,0,0,242,13,192.81,2,complete,0.672791,0.866883,0.360332,0.770492,0.396586
+DNAMite,heart_disease_cleveland,0,0,242,13,192.81,2,random30,0.602444,0.822511,0.376207,0.737705,0.534914
+DNAMite,heart_disease_cleveland,0,0,242,13,192.81,2,random60,0.492895,0.843074,0.331595,0.737705,0.984856
+DNAMite,heart_disease_cleveland,0,0,242,13,192.81,2,conditional30,0.488741,0.87987,0.271049,0.836066,0.673941
+DNAMite,heart_disease_va_long_beach,0,0,160,12,47.12,2,complete,0.514221,0.746667,0.339488,0.75,2.099661
+DNAMite,heart_disease_va_long_beach,0,0,160,12,47.12,2,random30,0.564813,0.6,0.373473,0.775,0.494547
+DNAMite,heart_disease_va_long_beach,0,0,160,12,47.12,2,random60,0.525141,0.753333,0.34005,0.75,2.369698
+DNAMite,heart_disease_va_long_beach,0,0,160,12,47.12,2,conditional30,0.540339,0.62,0.361233,0.75,0.959112
+DNAMite,south_africa_coronary_heart_disease,0,0,369,9,85.22,2,complete,0.656097,0.614754,0.45842,0.612903,0.42826
+DNAMite,south_africa_coronary_heart_disease,0,0,369,9,85.22,2,random30,0.662286,0.590164,0.467261,0.569892,0.359848
+DNAMite,south_africa_coronary_heart_disease,0,0,369,9,85.22,2,random60,0.641518,0.58043,0.451463,0.623656,0.539938
+DNAMite,south_africa_coronary_heart_disease,0,0,369,9,85.22,2,conditional30,0.638349,0.630635,0.44542,0.677419,0.551659
+EBM,churn,0,0,3000,19,601.89,2,complete,0.170912,0.923591,0.08441,0.950667,1.041648
+EBM,churn,0,0,3000,19,601.89,2,random30,0.274581,0.840165,0.153811,0.9,0.961168
+EBM,churn,0,0,3000,19,601.89,2,random60,0.326288,0.79112,0.191262,0.88,1.019941
+EBM,churn,0,0,3000,19,601.89,2,conditional30,0.254704,0.865727,0.14065,0.918667,1.024818
+EBM,coil_2000,0,0,3000,85,271.25,2,complete,0.204112,0.741019,0.107348,0.938667,0.843517
+EBM,coil_2000,0,0,3000,85,271.25,2,random30,0.206039,0.720255,0.107161,0.938667,0.851979
+EBM,coil_2000,0,0,3000,85,271.25,2,random60,0.207736,0.705318,0.107237,0.941333,1.072168
+EBM,coil_2000,0,0,3000,85,271.25,2,conditional30,0.213555,0.67847,0.109275,0.938667,0.687262
+EBM,credit_approval,0,0,552,15,206.85,2,complete,0.330063,0.93102,0.192023,0.876812,1.044682
+EBM,credit_approval,0,0,552,15,206.85,2,random30,0.463873,0.87311,0.28367,0.797101,0.802835
+EBM,credit_approval,0,0,552,15,206.85,2,random60,0.485837,0.838833,0.326313,0.731884,1.030971
+EBM,credit_approval,0,0,552,15,206.85,2,conditional30,0.428032,0.88993,0.257493,0.789855,0.823093
+EBM,credit_g,0,0,800,20,39.6,2,complete,0.511588,0.768571,0.340519,0.755,0.895515
+EBM,credit_g,0,0,800,20,39.6,2,random30,0.558238,0.697976,0.37859,0.725,0.81982
+EBM,credit_g,0,0,800,20,39.6,2,random60,0.581113,0.651905,0.396583,0.705,0.786769
+EBM,credit_g,0,0,800,20,39.6,2,conditional30,0.530413,0.741905,0.357075,0.74,1.030231
+EBM,early_stage_diabetes_risk_prediction,0,0,200,16,41.86,2,complete,0.276054,0.948214,0.168733,0.882353,1.917861
+EBM,early_stage_diabetes_risk_prediction,0,0,200,16,41.86,2,random30,0.359212,0.916071,0.238323,0.823529,0.776843
+EBM,early_stage_diabetes_risk_prediction,0,0,200,16,41.86,2,random60,0.429371,0.851786,0.293464,0.764706,0.99872
+EBM,early_stage_diabetes_risk_prediction,0,0,200,16,41.86,2,conditional30,0.347335,0.916071,0.240103,0.823529,0.793383
+EBM,ecoli_proteins,0,0,261,6,146.15,5,complete,0.420253,0.957646,0.223004,0.848485,
+EBM,ecoli_proteins,0,0,261,6,146.15,5,random30,0.58849,0.932808,0.308178,0.80303,
+EBM,ecoli_proteins,0,0,261,6,146.15,5,random60,0.847395,0.881705,0.43263,0.666667,
+EBM,ecoli_proteins,0,0,261,6,146.15,5,conditional30,0.584589,0.936075,0.292645,0.772727,
+EBM,heart_disease_cleveland,0,0,242,13,33.19,2,complete,0.521953,0.878788,0.315646,0.770492,0.629268
+EBM,heart_disease_cleveland,0,0,242,13,33.19,2,random30,0.520661,0.851732,0.327709,0.770492,0.791071
+EBM,heart_disease_cleveland,0,0,242,13,33.19,2,random60,0.456989,0.88961,0.294131,0.803279,1.688193
+EBM,heart_disease_cleveland,0,0,242,13,33.19,2,conditional30,0.451164,0.884199,0.267902,0.836066,0.933586
+EBM,heart_disease_hungary,0,0,235,12,26.15,2,complete,0.334174,0.926065,0.201488,0.898305,1.366704
+EBM,heart_disease_hungary,0,0,235,12,26.15,2,random30,0.373555,0.901003,0.22334,0.881356,1.21156
+EBM,heart_disease_hungary,0,0,235,12,26.15,2,random60,0.41363,0.880952,0.258869,0.847458,1.449558
+EBM,heart_disease_hungary,0,0,235,12,26.15,2,conditional30,0.322604,0.929825,0.188915,0.864407,1.545669
+EBM,heart_disease_va_long_beach,0,0,160,12,18.65,2,complete,0.496476,0.8,0.323332,0.725,2.679919
+EBM,heart_disease_va_long_beach,0,0,160,12,18.65,2,random30,0.51417,0.756667,0.334566,0.775,2.020045
+EBM,heart_disease_va_long_beach,0,0,160,12,18.65,2,random60,0.498206,0.85,0.322083,0.75,5.899437
+EBM,heart_disease_va_long_beach,0,0,160,12,18.65,2,conditional30,0.504849,0.773333,0.330279,0.725,2.334797
+EBM,heart_failure_followup_survival,0,0,239,12,28.66,2,complete,0.340649,0.911425,0.214526,0.85,1.552683
+EBM,heart_failure_followup_survival,0,0,239,12,28.66,2,random30,0.366015,0.917843,0.226449,0.85,1.883797
+EBM,heart_failure_followup_survival,0,0,239,12,28.66,2,random60,0.503498,0.767651,0.334102,0.766667,1.375518
+EBM,heart_failure_followup_survival,0,0,239,12,28.66,2,conditional30,0.449989,0.825417,0.297561,0.8,1.094024
+EBM,hepatitis_survival_prediction,0,0,124,19,37.06,2,complete,0.480375,0.84,0.303328,0.774194,2.915337
+EBM,hepatitis_survival_prediction,0,0,124,19,37.06,2,random30,0.404212,0.793333,0.251251,0.806452,1.064101
+EBM,hepatitis_survival_prediction,0,0,124,19,37.06,2,random60,0.41694,0.773333,0.263575,0.774194,1.079475
+EBM,hepatitis_survival_prediction,0,0,124,19,37.06,2,conditional30,0.43464,0.72,0.2706,0.741935,0.822482
+EBM,horse_colic_survival,0,0,275,20,63.76,3,complete,0.625728,0.882492,0.361797,0.724638,
+EBM,horse_colic_survival,0,0,275,20,63.76,3,random30,0.696794,0.829591,0.406044,0.681159,
+EBM,horse_colic_survival,0,0,275,20,63.76,3,random60,0.806993,0.748835,0.469729,0.623188,
+EBM,horse_colic_survival,0,0,275,20,63.76,3,conditional30,0.723568,0.797167,0.418148,0.666667,
+EBM,ljubljana_breast_cancer,0,0,228,9,31.39,2,complete,0.564269,0.703013,0.379037,0.706897,1.849463
+EBM,ljubljana_breast_cancer,0,0,228,9,31.39,2,random30,0.561747,0.661406,0.37563,0.741379,1.156421
+EBM,ljubljana_breast_cancer,0,0,228,9,31.39,2,random60,0.582244,0.646341,0.395369,0.689655,1.286671
+EBM,ljubljana_breast_cancer,0,0,228,9,31.39,2,conditional30,0.584389,0.637016,0.39934,0.689655,0.856177
+EBM,south_africa_coronary_heart_disease,0,0,369,9,61.27,2,complete,0.598092,0.690574,0.410054,0.666667,0.742499
+EBM,south_africa_coronary_heart_disease,0,0,369,9,61.27,2,random30,0.636543,0.628586,0.441265,0.623656,0.537471
+EBM,south_africa_coronary_heart_disease,0,0,369,9,61.27,2,random60,0.624837,0.61373,0.433632,0.655914,0.792396
+EBM,south_africa_coronary_heart_disease,0,0,369,9,61.27,2,conditional30,0.636174,0.608094,0.439918,0.666667,0.552086
+EBM,splice,0,0,2552,60,163.14,3,complete,0.087582,0.997069,0.044696,0.974922,
+EBM,splice,0,0,2552,60,163.14,3,random30,0.187227,0.988707,0.101567,0.932602,
+EBM,splice,0,0,2552,60,163.14,3,random60,0.439419,0.942712,0.261326,0.808777,
+EBM,splice,0,0,2552,60,163.14,3,conditional30,0.211761,0.986892,0.12466,0.910658,
+EBM,thyroid_discordant,0,0,2968,26,110.79,2,complete,0.035352,0.959074,0.0178,0.989233,1.18771
+EBM,thyroid_discordant,0,0,2968,26,110.79,2,random30,0.043627,0.95269,0.020716,0.987887,1.223127
+EBM,thyroid_discordant,0,0,2968,26,110.79,2,random60,0.063375,0.829001,0.027259,0.983849,1.041073
+EBM,thyroid_discordant,0,0,2968,26,110.79,2,conditional30,0.043221,0.954856,0.022043,0.985195,1.183758
+EVIDA order 1,churn,0,0,3000,19,11.14,2,complete,0.180485,0.919841,0.092562,0.938667,0.97531
+EVIDA order 1,churn,0,0,3000,19,11.14,2,random30,0.264679,0.853393,0.149983,0.906667,0.890626
+EVIDA order 1,churn,0,0,3000,19,11.14,2,random60,0.322038,0.776266,0.185894,0.884,0.915076
+EVIDA order 1,churn,0,0,3000,19,11.14,2,conditional30,0.257898,0.871133,0.148304,0.904,0.882361
+EVIDA order 1,coil_2000,0,0,3000,85,8.55,2,complete,0.210565,0.718484,0.108232,0.941333,0.71792
+EVIDA order 1,coil_2000,0,0,3000,85,8.55,2,random30,0.20726,0.730717,0.107089,0.941333,0.822518
+EVIDA order 1,coil_2000,0,0,3000,85,8.55,2,random60,0.205233,0.739795,0.106809,0.941333,0.985534
+EVIDA order 1,coil_2000,0,0,3000,85,8.55,2,conditional30,0.209294,0.710147,0.107317,0.941333,0.787012
+EVIDA order 1,credit_approval,0,0,552,15,4.18,2,complete,0.317845,0.932936,0.19747,0.84058,1.045741
+EVIDA order 1,credit_approval,0,0,552,15,4.18,2,random30,0.401824,0.896956,0.253159,0.818841,0.985673
+EVIDA order 1,credit_approval,0,0,552,15,4.18,2,random60,0.428599,0.880562,0.27222,0.804348,1.06905
+EVIDA order 1,credit_approval,0,0,552,15,4.18,2,conditional30,0.3606,0.917607,0.222672,0.84058,1.124844
+EVIDA order 1,credit_g,0,0,800,20,2.23,2,complete,0.522831,0.760595,0.348622,0.76,0.863235
+EVIDA order 1,credit_g,0,0,800,20,2.23,2,random30,0.55335,0.713571,0.375688,0.72,0.807228
+EVIDA order 1,credit_g,0,0,800,20,2.23,2,random60,0.584149,0.642143,0.403798,0.69,0.685805
+EVIDA order 1,credit_g,0,0,800,20,2.23,2,conditional30,0.535107,0.742738,0.359518,0.745,0.922527
+EVIDA order 1,early_stage_diabetes_risk_prediction,0,0,200,16,1.39,2,complete,0.327108,0.9375,0.228071,0.843137,0.625777
+EVIDA order 1,early_stage_diabetes_risk_prediction,0,0,200,16,1.39,2,random30,0.410575,0.908929,0.261583,0.803922,0.551204
+EVIDA order 1,early_stage_diabetes_risk_prediction,0,0,200,16,1.39,2,random60,0.435983,0.875,0.287116,0.784314,0.610788
+EVIDA order 1,early_stage_diabetes_risk_prediction,0,0,200,16,1.39,2,conditional30,0.679047,0.835714,0.392756,0.745098,0.345319
+EVIDA order 1,ecoli_proteins,0,0,261,6,3.88,5,complete,0.436669,0.96335,0.236918,0.848485,
+EVIDA order 1,ecoli_proteins,0,0,261,6,3.88,5,random30,0.537635,0.943478,0.299666,0.787879,
+EVIDA order 1,ecoli_proteins,0,0,261,6,3.88,5,random60,0.931624,0.861397,0.466725,0.636364,
+EVIDA order 1,ecoli_proteins,0,0,261,6,3.88,5,conditional30,0.576332,0.93944,0.28833,0.848485,
+EVIDA order 1,heart_disease_cleveland,0,0,242,13,2.1,2,complete,0.517666,0.866883,0.321774,0.754098,0.656877
+EVIDA order 1,heart_disease_cleveland,0,0,242,13,2.1,2,random30,0.536612,0.847403,0.345122,0.754098,0.694387
+EVIDA order 1,heart_disease_cleveland,0,0,242,13,2.1,2,random60,0.453572,0.895022,0.304083,0.786885,1.09
+EVIDA order 1,heart_disease_cleveland,0,0,242,13,2.1,2,conditional30,0.481691,0.866883,0.292695,0.803279,0.816669
+EVIDA order 1,heart_disease_hungary,0,0,235,12,1.44,2,complete,0.308948,0.931078,0.183821,0.898305,1.25454
+EVIDA order 1,heart_disease_hungary,0,0,235,12,1.44,2,random30,0.351237,0.893484,0.208499,0.881356,1.173982
+EVIDA order 1,heart_disease_hungary,0,0,235,12,1.44,2,random60,0.406615,0.883459,0.247505,0.830508,1.328695
+EVIDA order 1,heart_disease_hungary,0,0,235,12,1.44,2,conditional30,0.337245,0.913534,0.193142,0.881356,1.378856
+EVIDA order 1,heart_disease_va_long_beach,0,0,160,12,1.52,2,complete,0.519034,0.736667,0.350217,0.725,0.771856
+EVIDA order 1,heart_disease_va_long_beach,0,0,160,12,1.52,2,random30,0.521151,0.7,0.346346,0.75,0.874651
+EVIDA order 1,heart_disease_va_long_beach,0,0,160,12,1.52,2,random60,0.510748,0.733333,0.336237,0.75,1.606832
+EVIDA order 1,heart_disease_va_long_beach,0,0,160,12,1.52,2,conditional30,0.483507,0.78,0.320071,0.725,1.594818
+EVIDA order 1,heart_failure_followup_survival,0,0,239,12,1.88,2,complete,0.30452,0.939666,0.191962,0.866667,1.379443
+EVIDA order 1,heart_failure_followup_survival,0,0,239,12,1.88,2,random30,0.337815,0.928113,0.212087,0.833333,1.685764
+EVIDA order 1,heart_failure_followup_survival,0,0,239,12,1.88,2,random60,0.43427,0.861361,0.27586,0.816667,1.706787
+EVIDA order 1,heart_failure_followup_survival,0,0,239,12,1.88,2,conditional30,0.408489,0.870347,0.266287,0.783333,1.249248
+EVIDA order 1,hepatitis_survival_prediction,0,0,124,19,2.2,2,complete,0.354985,0.88,0.238359,0.806452,0.708617
+EVIDA order 1,hepatitis_survival_prediction,0,0,124,19,2.2,2,random30,0.377264,0.846667,0.241891,0.83871,0.710426
+EVIDA order 1,hepatitis_survival_prediction,0,0,124,19,2.2,2,random60,0.374563,0.84,0.22456,0.83871,0.738715
+EVIDA order 1,hepatitis_survival_prediction,0,0,124,19,2.2,2,conditional30,0.369371,0.846667,0.234899,0.806452,0.72756
+EVIDA order 1,horse_colic_survival,0,0,275,20,7.08,3,complete,0.596306,0.885468,0.342414,0.768116,
+EVIDA order 1,horse_colic_survival,0,0,275,20,7.08,3,random30,0.645426,0.852677,0.370568,0.724638,
+EVIDA order 1,horse_colic_survival,0,0,275,20,7.08,3,random60,0.745467,0.792969,0.428813,0.681159,
+EVIDA order 1,horse_colic_survival,0,0,275,20,7.08,3,conditional30,0.77721,0.775996,0.438105,0.695652,
+EVIDA order 1,ljubljana_breast_cancer,0,0,228,9,0.86,2,complete,0.55544,0.681492,0.367627,0.775862,0.868071
+EVIDA order 1,ljubljana_breast_cancer,0,0,228,9,0.86,2,random30,0.559569,0.66858,0.369572,0.741379,0.806023
+EVIDA order 1,ljubljana_breast_cancer,0,0,228,9,0.86,2,random60,0.567815,0.675036,0.38384,0.758621,0.910978
+EVIDA order 1,ljubljana_breast_cancer,0,0,228,9,0.86,2,conditional30,0.580395,0.655667,0.392692,0.706897,0.710684
+EVIDA order 1,south_africa_coronary_heart_disease,0,0,369,9,1.54,2,complete,0.617414,0.693648,0.419392,0.645161,0.55886
+EVIDA order 1,south_africa_coronary_heart_disease,0,0,369,9,1.54,2,random30,0.646456,0.649078,0.442972,0.602151,0.45328
+EVIDA order 1,south_africa_coronary_heart_disease,0,0,369,9,1.54,2,random60,0.641246,0.632172,0.444125,0.634409,0.481023
+EVIDA order 1,south_africa_coronary_heart_disease,0,0,369,9,1.54,2,conditional30,0.629985,0.663422,0.431338,0.666667,0.537406
+EVIDA order 1,splice,0,0,2552,60,65.95,3,complete,0.10074,0.996759,0.051458,0.971787,
+EVIDA order 1,splice,0,0,2552,60,65.95,3,random30,0.201196,0.988283,0.107356,0.929467,
+EVIDA order 1,splice,0,0,2552,60,65.95,3,random60,0.425407,0.947724,0.251954,0.827586,
+EVIDA order 1,splice,0,0,2552,60,65.95,3,conditional30,0.235881,0.984486,0.135949,0.899687,
+EVIDA order 1,thyroid_discordant,0,0,2968,26,5.52,2,complete,0.034053,0.987802,0.020384,0.985195,1.247935
+EVIDA order 1,thyroid_discordant,0,0,2968,26,5.52,2,random30,0.044619,0.956566,0.021901,0.986541,1.177805
+EVIDA order 1,thyroid_discordant,0,0,2968,26,5.52,2,random60,0.055761,0.947446,0.026876,0.985195,1.395594
+EVIDA order 1,thyroid_discordant,0,0,2968,26,5.52,2,conditional30,0.044854,0.959758,0.023052,0.983849,1.170579
+EVIDA order 2,churn,0,0,3000,19,10.65,2,complete,0.180726,0.919665,0.092743,0.936,0.977734
+EVIDA order 2,churn,0,0,3000,19,10.65,2,random30,0.264338,0.853525,0.149751,0.905333,0.904495
+EVIDA order 2,churn,0,0,3000,19,10.65,2,random60,0.323307,0.774596,0.186809,0.886667,0.93572
+EVIDA order 2,churn,0,0,3000,19,10.65,2,conditional30,0.2566,0.872422,0.147456,0.904,0.904211
+EVIDA order 2,coil_2000,0,0,3000,85,9.14,2,complete,0.210677,0.718388,0.108301,0.941333,0.711074
+EVIDA order 2,coil_2000,0,0,3000,85,9.14,2,random30,0.207087,0.732488,0.107142,0.941333,0.818952
+EVIDA order 2,coil_2000,0,0,3000,85,9.14,2,random60,0.205017,0.740471,0.106817,0.941333,0.982056
+EVIDA order 2,coil_2000,0,0,3000,85,9.14,2,conditional30,0.209192,0.711177,0.107302,0.941333,0.784233
+EVIDA order 2,credit_approval,0,0,552,15,3.9,2,complete,0.322244,0.930594,0.194289,0.862319,0.96468
+EVIDA order 2,credit_approval,0,0,552,15,3.9,2,random30,0.403242,0.897168,0.245881,0.818841,0.946059
+EVIDA order 2,credit_approval,0,0,552,15,3.9,2,random60,0.428387,0.87673,0.27927,0.782609,1.113599
+EVIDA order 2,credit_approval,0,0,552,15,3.9,2,conditional30,0.37168,0.908878,0.223009,0.847826,1.031315
+EVIDA order 2,credit_g,0,0,800,20,2.11,2,complete,0.524098,0.758929,0.349176,0.765,0.846902
+EVIDA order 2,credit_g,0,0,800,20,2.11,2,random30,0.554046,0.712857,0.376118,0.735,0.796335
+EVIDA order 2,credit_g,0,0,800,20,2.11,2,random60,0.585456,0.640952,0.40492,0.695,0.673885
+EVIDA order 2,credit_g,0,0,800,20,2.11,2,conditional30,0.534517,0.745119,0.358567,0.75,0.918196
+EVIDA order 2,early_stage_diabetes_risk_prediction,0,0,200,16,0.99,2,complete,0.258261,0.946429,0.184475,0.823529,0.909857
+EVIDA order 2,early_stage_diabetes_risk_prediction,0,0,200,16,0.99,2,random30,0.357048,0.910714,0.232455,0.784314,0.710114
+EVIDA order 2,early_stage_diabetes_risk_prediction,0,0,200,16,0.99,2,random60,0.384399,0.878571,0.263665,0.803922,0.809278
+EVIDA order 2,early_stage_diabetes_risk_prediction,0,0,200,16,0.99,2,conditional30,0.491095,0.867857,0.327002,0.764706,0.51163
+EVIDA order 2,ecoli_proteins,0,0,261,6,2.1,5,complete,0.416975,0.965089,0.232673,0.848485,
+EVIDA order 2,ecoli_proteins,0,0,261,6,2.1,5,random30,0.521202,0.944105,0.294389,0.772727,
+EVIDA order 2,ecoli_proteins,0,0,261,6,2.1,5,random60,0.932121,0.860963,0.467048,0.636364,
+EVIDA order 2,ecoli_proteins,0,0,261,6,2.1,5,conditional30,0.560583,0.943254,0.279588,0.848485,
+EVIDA order 2,heart_disease_cleveland,0,0,242,13,1.87,2,complete,0.517438,0.869048,0.319887,0.770492,0.653936
+EVIDA order 2,heart_disease_cleveland,0,0,242,13,1.87,2,random30,0.533125,0.848485,0.343418,0.754098,0.698783
+EVIDA order 2,heart_disease_cleveland,0,0,242,13,1.87,2,random60,0.452059,0.893939,0.302979,0.786885,1.088773
+EVIDA order 2,heart_disease_cleveland,0,0,242,13,1.87,2,conditional30,0.481875,0.869048,0.292571,0.786885,0.814034
+EVIDA order 2,heart_disease_hungary,0,0,235,12,1.55,2,complete,0.309636,0.933584,0.184242,0.898305,1.2573
+EVIDA order 2,heart_disease_hungary,0,0,235,12,1.55,2,random30,0.352345,0.888471,0.209379,0.881356,1.170791
+EVIDA order 2,heart_disease_hungary,0,0,235,12,1.55,2,random60,0.408372,0.884712,0.248765,0.830508,1.322036
+EVIDA order 2,heart_disease_hungary,0,0,235,12,1.55,2,conditional30,0.337815,0.91604,0.193114,0.881356,1.384243
+EVIDA order 2,heart_disease_va_long_beach,0,0,160,12,1.52,2,complete,0.526085,0.726667,0.354835,0.725,0.731689
+EVIDA order 2,heart_disease_va_long_beach,0,0,160,12,1.52,2,random30,0.523082,0.7,0.347911,0.725,0.871736
+EVIDA order 2,heart_disease_va_long_beach,0,0,160,12,1.52,2,random60,0.509966,0.736667,0.334927,0.75,1.584751
+EVIDA order 2,heart_disease_va_long_beach,0,0,160,12,1.52,2,conditional30,0.483055,0.776667,0.319253,0.725,1.631264
+EVIDA order 2,heart_failure_followup_survival,0,0,239,12,1.81,2,complete,0.303807,0.939666,0.191793,0.866667,1.378906
+EVIDA order 2,heart_failure_followup_survival,0,0,239,12,1.81,2,random30,0.338112,0.928113,0.212491,0.833333,1.678406
+EVIDA order 2,heart_failure_followup_survival,0,0,239,12,1.81,2,random60,0.433496,0.860077,0.275203,0.816667,1.71737
+EVIDA order 2,heart_failure_followup_survival,0,0,239,12,1.81,2,conditional30,0.408038,0.869063,0.266149,0.783333,1.247257
+EVIDA order 2,hepatitis_survival_prediction,0,0,124,19,1.93,2,complete,0.367137,0.866667,0.244257,0.806452,0.668792
+EVIDA order 2,hepatitis_survival_prediction,0,0,124,19,1.93,2,random30,0.389722,0.833333,0.248639,0.806452,0.666524
+EVIDA order 2,hepatitis_survival_prediction,0,0,124,19,1.93,2,random60,0.380412,0.84,0.225433,0.83871,0.716211
+EVIDA order 2,hepatitis_survival_prediction,0,0,124,19,1.93,2,conditional30,0.377553,0.84,0.238939,0.806452,0.700021
+EVIDA order 2,horse_colic_survival,0,0,275,20,6.48,3,complete,0.600373,0.884431,0.345113,0.768116,
+EVIDA order 2,horse_colic_survival,0,0,275,20,6.48,3,random30,0.644722,0.854485,0.370124,0.724638,
+EVIDA order 2,horse_colic_survival,0,0,275,20,6.48,3,random60,0.751227,0.786313,0.432275,0.652174,
+EVIDA order 2,horse_colic_survival,0,0,275,20,6.48,3,conditional30,0.78376,0.770764,0.442223,0.666667,
+EVIDA order 2,ljubljana_breast_cancer,0,0,228,9,0.75,2,complete,0.555608,0.685796,0.367108,0.775862,0.865491
+EVIDA order 2,ljubljana_breast_cancer,0,0,228,9,0.75,2,random30,0.560484,0.664275,0.369884,0.741379,0.799024
+EVIDA order 2,ljubljana_breast_cancer,0,0,228,9,0.75,2,random60,0.568286,0.676471,0.384138,0.758621,0.90527
+EVIDA order 2,ljubljana_breast_cancer,0,0,228,9,0.75,2,conditional30,0.580484,0.661406,0.392041,0.706897,0.712203
+EVIDA order 2,south_africa_coronary_heart_disease,0,0,369,9,1.48,2,complete,0.624979,0.68084,0.42641,0.655914,0.541266
+EVIDA order 2,south_africa_coronary_heart_disease,0,0,369,9,1.48,2,random30,0.646363,0.644467,0.443843,0.634409,0.455928
+EVIDA order 2,south_africa_coronary_heart_disease,0,0,369,9,1.48,2,random60,0.64473,0.620389,0.447735,0.634409,0.461166
+EVIDA order 2,south_africa_coronary_heart_disease,0,0,369,9,1.48,2,conditional30,0.636261,0.647541,0.437112,0.666667,0.512512
+EVIDA order 2,splice,0,0,2552,60,66.57,3,complete,0.097293,0.996065,0.048996,0.973354,
+EVIDA order 2,splice,0,0,2552,60,66.57,3,random30,0.208226,0.986079,0.111081,0.923197,
+EVIDA order 2,splice,0,0,2552,60,66.57,3,random60,0.433129,0.943035,0.260061,0.804075,
+EVIDA order 2,splice,0,0,2552,60,66.57,3,conditional30,0.231715,0.984428,0.135297,0.904389,
+EVIDA order 2,thyroid_discordant,0,0,2968,26,5.24,2,complete,0.034011,0.987574,0.020404,0.985195,1.261817
+EVIDA order 2,thyroid_discordant,0,0,2968,26,5.24,2,random30,0.044476,0.957478,0.02196,0.986541,1.19188
+EVIDA order 2,thyroid_discordant,0,0,2968,26,5.24,2,random60,0.055694,0.945508,0.026791,0.985195,1.405839
+EVIDA order 2,thyroid_discordant,0,0,2968,26,5.24,2,conditional30,0.044702,0.961126,0.023235,0.983849,1.164677
+EVIDA order 6,churn,0,0,3000,19,11.58,2,complete,0.180169,0.919533,0.091468,0.941333,0.950226
+EVIDA order 6,churn,0,0,3000,19,11.58,2,random30,0.27261,0.845585,0.155376,0.9,0.865217
+EVIDA order 6,churn,0,0,3000,19,11.58,2,random60,0.335572,0.755435,0.194498,0.881333,0.867299
+EVIDA order 6,churn,0,0,3000,19,11.58,2,conditional30,0.268319,0.86372,0.155292,0.893333,0.851179
+EVIDA order 6,coil_2000,0,0,3000,85,8.26,2,complete,0.21096,0.718903,0.108456,0.941333,0.697763
+EVIDA order 6,coil_2000,0,0,3000,85,8.26,2,random30,0.206822,0.736898,0.107223,0.941333,0.811679
+EVIDA order 6,coil_2000,0,0,3000,85,8.26,2,random60,0.204782,0.742242,0.106853,0.941333,0.97003
+EVIDA order 6,coil_2000,0,0,3000,85,8.26,2,conditional30,0.209177,0.712561,0.107303,0.941333,0.776159
+EVIDA order 6,credit_approval,0,0,552,15,3.68,2,complete,0.320254,0.929104,0.192491,0.855072,1.063552
+EVIDA order 6,credit_approval,0,0,552,15,3.68,2,random30,0.404609,0.896956,0.247907,0.833333,0.974226
+EVIDA order 6,credit_approval,0,0,552,15,3.68,2,random60,0.422155,0.887801,0.27208,0.789855,1.081803
+EVIDA order 6,credit_approval,0,0,552,15,3.68,2,conditional30,0.371537,0.908239,0.224984,0.847826,1.061285
+EVIDA order 6,credit_g,0,0,800,20,2.2,2,complete,0.522592,0.762738,0.346159,0.77,0.846284
+EVIDA order 6,credit_g,0,0,800,20,2.2,2,random30,0.553156,0.715714,0.374648,0.73,0.793841
+EVIDA order 6,credit_g,0,0,800,20,2.2,2,random60,0.586567,0.642143,0.405735,0.695,0.666632
+EVIDA order 6,credit_g,0,0,800,20,2.2,2,conditional30,0.532013,0.750952,0.355471,0.75,0.930669
+EVIDA order 6,early_stage_diabetes_risk_prediction,0,0,200,16,1.03,2,complete,0.260144,0.935714,0.187546,0.803922,0.919523
+EVIDA order 6,early_stage_diabetes_risk_prediction,0,0,200,16,1.03,2,random30,0.330084,0.926786,0.221647,0.803922,0.829497
+EVIDA order 6,early_stage_diabetes_risk_prediction,0,0,200,16,1.03,2,random60,0.346875,0.907143,0.233769,0.803922,1.054929
+EVIDA order 6,early_stage_diabetes_risk_prediction,0,0,200,16,1.03,2,conditional30,0.438231,0.880357,0.301583,0.745098,0.613138
+EVIDA order 6,ecoli_proteins,0,0,261,6,2.52,5,complete,0.401332,0.964335,0.212386,0.863636,
+EVIDA order 6,ecoli_proteins,0,0,261,6,2.52,5,random30,0.532453,0.946435,0.292569,0.818182,
+EVIDA order 6,ecoli_proteins,0,0,261,6,2.52,5,random60,0.974076,0.852435,0.485699,0.636364,
+EVIDA order 6,ecoli_proteins,0,0,261,6,2.52,5,conditional30,0.584652,0.942831,0.285066,0.848485,
+EVIDA order 6,heart_disease_cleveland,0,0,242,13,2.21,2,complete,0.517817,0.869048,0.318324,0.770492,0.647073
+EVIDA order 6,heart_disease_cleveland,0,0,242,13,2.21,2,random30,0.530566,0.851732,0.343092,0.754098,0.69897
+EVIDA order 6,heart_disease_cleveland,0,0,242,13,2.21,2,random60,0.451048,0.893939,0.302223,0.803279,1.083081
+EVIDA order 6,heart_disease_cleveland,0,0,242,13,2.21,2,conditional30,0.483328,0.871212,0.294218,0.786885,0.805183
+EVIDA order 6,heart_disease_hungary,0,0,235,12,1.2,2,complete,0.310551,0.932331,0.185132,0.898305,1.268399
+EVIDA order 6,heart_disease_hungary,0,0,235,12,1.2,2,random30,0.354015,0.890977,0.210966,0.881356,1.163426
+EVIDA order 6,heart_disease_hungary,0,0,235,12,1.2,2,random60,0.411219,0.880952,0.250772,0.830508,1.310848
+EVIDA order 6,heart_disease_hungary,0,0,235,12,1.2,2,conditional30,0.339732,0.919799,0.193756,0.881356,1.389499
+EVIDA order 6,heart_disease_va_long_beach,0,0,160,12,1.39,2,complete,0.541484,0.69,0.364181,0.7,0.652721
+EVIDA order 6,heart_disease_va_long_beach,0,0,160,12,1.39,2,random30,0.520344,0.71,0.34566,0.725,0.970534
+EVIDA order 6,heart_disease_va_long_beach,0,0,160,12,1.39,2,random60,0.508358,0.723333,0.331667,0.75,1.608365
+EVIDA order 6,heart_disease_va_long_beach,0,0,160,12,1.39,2,conditional30,0.490067,0.76,0.32324,0.725,1.541733
+EVIDA order 6,heart_failure_followup_survival,0,0,239,12,1.41,2,complete,0.303275,0.939666,0.192787,0.866667,1.379233
+EVIDA order 6,heart_failure_followup_survival,0,0,239,12,1.41,2,random30,0.339063,0.93068,0.21421,0.816667,1.652732
+EVIDA order 6,heart_failure_followup_survival,0,0,239,12,1.41,2,random60,0.43114,0.869063,0.273396,0.816667,1.75073
+EVIDA order 6,heart_failure_followup_survival,0,0,239,12,1.41,2,conditional30,0.408202,0.87163,0.267405,0.783333,1.224589
+EVIDA order 6,hepatitis_survival_prediction,0,0,124,19,1.85,2,complete,0.396736,0.866667,0.259285,0.806452,0.592903
+EVIDA order 6,hepatitis_survival_prediction,0,0,124,19,1.85,2,random30,0.41634,0.813333,0.263145,0.83871,0.593175
+EVIDA order 6,hepatitis_survival_prediction,0,0,124,19,1.85,2,random60,0.386309,0.833333,0.22584,0.83871,0.692399
+EVIDA order 6,hepatitis_survival_prediction,0,0,124,19,1.85,2,conditional30,0.397357,0.82,0.250181,0.806452,0.645014
+EVIDA order 6,horse_colic_survival,0,0,275,20,6.21,3,complete,0.635104,0.853618,0.369005,0.724638,
+EVIDA order 6,horse_colic_survival,0,0,275,20,6.21,3,random30,0.67016,0.835159,0.387271,0.724638,
+EVIDA order 6,horse_colic_survival,0,0,275,20,6.21,3,random60,0.770092,0.772894,0.445024,0.652174,
+EVIDA order 6,horse_colic_survival,0,0,275,20,6.21,3,conditional30,0.796711,0.75303,0.44559,0.695652,
+EVIDA order 6,ljubljana_breast_cancer,0,0,228,9,0.98,2,complete,0.557074,0.680057,0.367344,0.775862,0.852007
+EVIDA order 6,ljubljana_breast_cancer,0,0,228,9,0.98,2,random30,0.562555,0.661406,0.370945,0.741379,0.782926
+EVIDA order 6,ljubljana_breast_cancer,0,0,228,9,0.98,2,random60,0.569003,0.670732,0.384618,0.758621,0.89719
+EVIDA order 6,ljubljana_breast_cancer,0,0,228,9,0.98,2,conditional30,0.581721,0.661406,0.392022,0.706897,0.704124
+EVIDA order 6,south_africa_coronary_heart_disease,0,0,369,9,1.59,2,complete,0.625141,0.681865,0.427516,0.655914,0.53889
+EVIDA order 6,south_africa_coronary_heart_disease,0,0,369,9,1.59,2,random30,0.646469,0.639344,0.444208,0.634409,0.453851
+EVIDA order 6,south_africa_coronary_heart_disease,0,0,369,9,1.59,2,random60,0.642597,0.626025,0.446931,0.634409,0.474647
+EVIDA order 6,south_africa_coronary_heart_disease,0,0,369,9,1.59,2,conditional30,0.632699,0.654713,0.434395,0.645161,0.530161
+EVIDA order 6,splice,0,0,2552,60,64.72,3,complete,0.109545,0.995561,0.056963,0.960815,
+EVIDA order 6,splice,0,0,2552,60,64.72,3,random30,0.21476,0.986358,0.114593,0.924765,
+EVIDA order 6,splice,0,0,2552,60,64.72,3,random60,0.437398,0.944234,0.260103,0.819749,
+EVIDA order 6,splice,0,0,2552,60,64.72,3,conditional30,0.251135,0.982186,0.146311,0.89185,
+EVIDA order 6,thyroid_discordant,0,0,2968,26,5.06,2,complete,0.034927,0.987688,0.021631,0.981157,1.300463
+EVIDA order 6,thyroid_discordant,0,0,2968,26,5.06,2,random30,0.045683,0.957022,0.022893,0.985195,1.218621
+EVIDA order 6,thyroid_discordant,0,0,2968,26,5.06,2,random60,0.055974,0.948016,0.026985,0.983849,1.478606
+EVIDA order 6,thyroid_discordant,0,0,2968,26,5.06,2,conditional30,0.044876,0.961924,0.023721,0.983849,1.2199
+EVIDA,churn,0,0,3000,19,10.56,2,complete,0.175585,0.925949,0.090616,0.941333,0.998298
+EVIDA,churn,0,0,3000,19,10.56,2,random30,0.262833,0.858857,0.149258,0.905333,0.884952
+EVIDA,churn,0,0,3000,19,10.56,2,random60,0.318823,0.783004,0.184111,0.882667,0.894871
+EVIDA,churn,0,0,3000,19,10.56,2,conditional30,0.253135,0.876743,0.145541,0.904,0.887284
+EVIDA,coil_2000,0,0,3000,85,9.02,2,complete,0.209769,0.71739,0.107942,0.941333,0.746499
+EVIDA,coil_2000,0,0,3000,85,9.02,2,random30,0.207277,0.726532,0.106877,0.941333,0.839021
+EVIDA,coil_2000,0,0,3000,85,9.02,2,random60,0.205594,0.73693,0.106777,0.941333,0.993635
+EVIDA,coil_2000,0,0,3000,85,9.02,2,conditional30,0.209247,0.706219,0.107257,0.941333,0.80115
+EVIDA,credit_approval,0,0,552,15,3.87,2,complete,0.3171,0.932936,0.196473,0.84058,1.074324
+EVIDA,credit_approval,0,0,552,15,3.87,2,random30,0.399728,0.898446,0.252187,0.811594,1.010699
+EVIDA,credit_approval,0,0,552,15,3.87,2,random60,0.434303,0.874175,0.277814,0.804348,1.062439
+EVIDA,credit_approval,0,0,552,15,3.87,2,conditional30,0.361552,0.916755,0.222309,0.833333,1.14701
+EVIDA,credit_g,0,0,800,20,2.48,2,complete,0.520516,0.762143,0.347317,0.77,0.891609
+EVIDA,credit_g,0,0,800,20,2.48,2,random30,0.552123,0.71369,0.37489,0.72,0.825721
+EVIDA,credit_g,0,0,800,20,2.48,2,random60,0.582084,0.646429,0.40207,0.68,0.704701
+EVIDA,credit_g,0,0,800,20,2.48,2,conditional30,0.535903,0.738333,0.360841,0.73,0.930667
+EVIDA,early_stage_diabetes_risk_prediction,0,0,200,16,1.58,2,complete,0.32014,0.939286,0.225679,0.843137,0.642946
+EVIDA,early_stage_diabetes_risk_prediction,0,0,200,16,1.58,2,random30,0.395906,0.910714,0.255783,0.803922,0.56843
+EVIDA,early_stage_diabetes_risk_prediction,0,0,200,16,1.58,2,random60,0.43545,0.878571,0.286897,0.784314,0.609099
+EVIDA,early_stage_diabetes_risk_prediction,0,0,200,16,1.58,2,conditional30,0.679826,0.8375,0.394568,0.745098,0.345126
+EVIDA,ecoli_proteins,0,0,261,6,3.85,5,complete,0.443119,0.962759,0.237407,0.848485,
+EVIDA,ecoli_proteins,0,0,261,6,3.85,5,random30,0.54375,0.942993,0.299984,0.787879,
+EVIDA,ecoli_proteins,0,0,261,6,3.85,5,random60,0.930537,0.86121,0.466601,0.636364,
+EVIDA,ecoli_proteins,0,0,261,6,3.85,5,conditional30,0.583018,0.938329,0.290104,0.848485,
+EVIDA,heart_disease_cleveland,0,0,242,13,2.23,2,complete,0.515112,0.871212,0.32429,0.770492,0.672076
+EVIDA,heart_disease_cleveland,0,0,242,13,2.23,2,random30,0.543368,0.843074,0.348829,0.754098,0.691359
+EVIDA,heart_disease_cleveland,0,0,242,13,2.23,2,random60,0.459753,0.88961,0.308659,0.754098,1.080387
+EVIDA,heart_disease_cleveland,0,0,242,13,2.23,2,conditional30,0.47758,0.864719,0.290866,0.819672,0.834379
+EVIDA,heart_disease_hungary,0,0,235,12,1.32,2,complete,0.307635,0.931078,0.183419,0.898305,1.259132
+EVIDA,heart_disease_hungary,0,0,235,12,1.32,2,random30,0.348909,0.898496,0.207022,0.881356,1.186678
+EVIDA,heart_disease_hungary,0,0,235,12,1.32,2,random60,0.403497,0.885965,0.245159,0.830508,1.347355
+EVIDA,heart_disease_hungary,0,0,235,12,1.32,2,conditional30,0.336696,0.91604,0.193278,0.881356,1.376724
+EVIDA,heart_disease_va_long_beach,0,0,160,12,1.57,2,complete,0.510586,0.753333,0.345025,0.7,0.816196
+EVIDA,heart_disease_va_long_beach,0,0,160,12,1.57,2,random30,0.519339,0.7,0.344963,0.725,0.870378
+EVIDA,heart_disease_va_long_beach,0,0,160,12,1.57,2,random60,0.512012,0.74,0.337688,0.75,1.616232
+EVIDA,heart_disease_va_long_beach,0,0,160,12,1.57,2,conditional30,0.484602,0.793333,0.321302,0.7,1.539851
+EVIDA,heart_failure_followup_survival,0,0,239,12,1.94,2,complete,0.306645,0.939666,0.193065,0.866667,1.375875
+EVIDA,heart_failure_followup_survival,0,0,239,12,1.94,2,random30,0.337774,0.928113,0.21196,0.833333,1.68832
+EVIDA,heart_failure_followup_survival,0,0,239,12,1.94,2,random60,0.435162,0.85751,0.27666,0.816667,1.693423
+EVIDA,heart_failure_followup_survival,0,0,239,12,1.94,2,conditional30,0.410095,0.862644,0.267349,0.8,1.245066
+EVIDA,hepatitis_survival_prediction,0,0,124,19,2.41,2,complete,0.341749,0.88,0.232535,0.806452,0.762781
+EVIDA,hepatitis_survival_prediction,0,0,124,19,2.41,2,random30,0.364464,0.846667,0.236334,0.83871,0.773157
+EVIDA,hepatitis_survival_prediction,0,0,124,19,2.41,2,random60,0.364557,0.853333,0.222814,0.83871,0.779901
+EVIDA,hepatitis_survival_prediction,0,0,124,19,2.41,2,conditional30,0.360942,0.84,0.231373,0.806452,0.763761
+EVIDA,horse_colic_survival,0,0,275,20,7.51,3,complete,0.596426,0.880371,0.343342,0.73913,
+EVIDA,horse_colic_survival,0,0,275,20,7.51,3,random30,0.648418,0.854227,0.37274,0.724638,
+EVIDA,horse_colic_survival,0,0,275,20,7.51,3,random60,0.739045,0.797,0.425251,0.681159,
+EVIDA,horse_colic_survival,0,0,275,20,7.51,3,conditional30,0.768554,0.777704,0.433544,0.695652,
+EVIDA,ljubljana_breast_cancer,0,0,228,9,1.06,2,complete,0.555972,0.694405,0.369201,0.758621,0.865387
+EVIDA,ljubljana_breast_cancer,0,0,228,9,1.06,2,random30,0.558341,0.671449,0.369363,0.741379,0.815441
+EVIDA,ljubljana_breast_cancer,0,0,228,9,1.06,2,random60,0.566937,0.675036,0.383325,0.758621,0.92132
+EVIDA,ljubljana_breast_cancer,0,0,228,9,1.06,2,conditional30,0.580891,0.667145,0.394363,0.689655,0.701984
+EVIDA,south_africa_coronary_heart_disease,0,0,369,9,1.44,2,complete,0.617396,0.691086,0.419338,0.655914,0.559508
+EVIDA,south_africa_coronary_heart_disease,0,0,369,9,1.44,2,random30,0.64813,0.652152,0.44396,0.612903,0.446964
+EVIDA,south_africa_coronary_heart_disease,0,0,369,9,1.44,2,random60,0.643763,0.630123,0.445548,0.645161,0.465237
+EVIDA,south_africa_coronary_heart_disease,0,0,369,9,1.44,2,conditional30,0.63344,0.657275,0.434027,0.666667,0.518867
+EVIDA,splice,0,0,2552,60,61.38,3,complete,0.095834,0.997316,0.048729,0.971787,
+EVIDA,splice,0,0,2552,60,61.38,3,random30,0.194295,0.989386,0.10365,0.931034,
+EVIDA,splice,0,0,2552,60,61.38,3,random60,0.421337,0.948738,0.249334,0.824451,
+EVIDA,splice,0,0,2552,60,61.38,3,conditional30,0.227071,0.985786,0.129817,0.910658,
+EVIDA,thyroid_discordant,0,0,2968,26,5.18,2,complete,0.033821,0.987802,0.020301,0.985195,1.244629
+EVIDA,thyroid_discordant,0,0,2968,26,5.18,2,random30,0.044326,0.956338,0.021734,0.989233,1.166075
+EVIDA,thyroid_discordant,0,0,2968,26,5.18,2,random60,0.055512,0.946078,0.026784,0.985195,1.379734
+EVIDA,thyroid_discordant,0,0,2968,26,5.18,2,conditional30,0.044908,0.959302,0.023084,0.983849,1.14192
+FlagGAM,churn,0,0,3000,19,0.91,2,complete,0.292016,0.862666,0.175133,0.882667,1.047519
+FlagGAM,churn,0,0,3000,19,0.91,2,random30,0.355561,0.746191,0.213028,0.862667,0.857269
+FlagGAM,churn,0,0,3000,19,0.91,2,random60,0.360891,0.722211,0.215219,0.868,1.029598
+FlagGAM,churn,0,0,3000,19,0.91,2,conditional30,0.339563,0.78581,0.205413,0.868,0.994555
+FlagGAM,coil_2000,0,0,3000,85,1.23,2,complete,0.201313,0.749308,0.105337,0.94,0.90921
+FlagGAM,coil_2000,0,0,3000,85,1.23,2,random30,0.201814,0.746491,0.103947,0.941333,1.239009
+FlagGAM,coil_2000,0,0,3000,85,1.23,2,random60,0.209073,0.718163,0.106611,0.941333,1.680716
+FlagGAM,coil_2000,0,0,3000,85,1.23,2,conditional30,0.205483,0.717004,0.105328,0.941333,1.105535
+FlagGAM,credit_approval,0,0,552,15,0.48,2,complete,0.334706,0.925059,0.203625,0.833333,1.034989
+FlagGAM,credit_approval,0,0,552,15,0.48,2,random30,0.454799,0.868001,0.296572,0.768116,0.914037
+FlagGAM,credit_approval,0,0,552,15,0.48,2,random60,0.49982,0.829359,0.335312,0.731884,1.107153
+FlagGAM,credit_approval,0,0,552,15,0.48,2,conditional30,0.436515,0.876517,0.278087,0.789855,0.875943
+FlagGAM,credit_g,0,0,800,20,0.48,2,complete,0.534494,0.751964,0.357265,0.755,0.739742
+FlagGAM,credit_g,0,0,800,20,0.48,2,random30,0.576028,0.686667,0.391526,0.71,0.633001
+FlagGAM,credit_g,0,0,800,20,0.48,2,random60,0.589845,0.64631,0.404776,0.675,0.630336
+FlagGAM,credit_g,0,0,800,20,0.48,2,conditional30,0.545656,0.726429,0.370793,0.725,0.786523
+FlagGAM,early_stage_diabetes_risk_prediction,0,0,200,16,0.14,2,complete,0.269819,0.935714,0.174996,0.882353,1.044853
+FlagGAM,early_stage_diabetes_risk_prediction,0,0,200,16,0.14,2,random30,0.334332,0.926786,0.23032,0.803922,0.888339
+FlagGAM,early_stage_diabetes_risk_prediction,0,0,200,16,0.14,2,random60,0.443531,0.841071,0.30196,0.764706,0.866956
+FlagGAM,early_stage_diabetes_risk_prediction,0,0,200,16,0.14,2,conditional30,0.355662,0.910714,0.250856,0.823529,0.81809
+FlagGAM,ecoli_proteins,0,0,261,6,0.7,5,complete,0.366309,0.968372,0.203271,0.878788,
+FlagGAM,ecoli_proteins,0,0,261,6,0.7,5,random30,0.5916,0.936248,0.328691,0.757576,
+FlagGAM,ecoli_proteins,0,0,261,6,0.7,5,random60,0.848225,0.868549,0.458206,0.666667,
+FlagGAM,ecoli_proteins,0,0,261,6,0.7,5,conditional30,0.562676,0.942911,0.280419,0.772727,
+FlagGAM,heart_disease_cleveland,0,0,242,13,0.3,2,complete,0.479136,0.871212,0.304037,0.803279,0.728646
+FlagGAM,heart_disease_cleveland,0,0,242,13,0.3,2,random30,0.54591,0.837662,0.36145,0.737705,0.675466
+FlagGAM,heart_disease_cleveland,0,0,242,13,0.3,2,random60,0.521186,0.820887,0.351893,0.721311,1.030619
+FlagGAM,heart_disease_cleveland,0,0,242,13,0.3,2,conditional30,0.489831,0.859307,0.294575,0.819672,0.786418
+FlagGAM,heart_disease_hungary,0,0,235,12,0.2,2,complete,0.389795,0.885965,0.232837,0.864407,1.118333
+FlagGAM,heart_disease_hungary,0,0,235,12,0.2,2,random30,0.390642,0.882206,0.231553,0.881356,1.359427
+FlagGAM,heart_disease_hungary,0,0,235,12,0.2,2,random60,0.438746,0.878446,0.270429,0.847458,1.706408
+FlagGAM,heart_disease_hungary,0,0,235,12,0.2,2,conditional30,0.386461,0.893484,0.231885,0.864407,1.438842
+FlagGAM,heart_disease_va_long_beach,0,0,160,12,0.2,2,complete,0.477949,0.831667,0.313213,0.75,3.716968
+FlagGAM,heart_disease_va_long_beach,0,0,160,12,0.2,2,random30,0.536488,0.74,0.356016,0.75,4.110517
+FlagGAM,heart_disease_va_long_beach,0,0,160,12,0.2,2,random60,0.53928,0.758333,0.357085,0.75,7.791712
+FlagGAM,heart_disease_va_long_beach,0,0,160,12,0.2,2,conditional30,0.538177,0.723333,0.357654,0.75,4.218844
+FlagGAM,heart_failure_followup_survival,0,0,239,12,0.26,2,complete,0.326429,0.919127,0.203297,0.85,1.481511
+FlagGAM,heart_failure_followup_survival,0,0,239,12,0.26,2,random30,0.483874,0.844673,0.323592,0.733333,1.473087
+FlagGAM,heart_failure_followup_survival,0,0,239,12,0.26,2,random60,0.549981,0.735558,0.377234,0.716667,1.148928
+FlagGAM,heart_failure_followup_survival,0,0,239,12,0.26,2,conditional30,0.498419,0.800385,0.336111,0.75,1.088733
+FlagGAM,hepatitis_survival_prediction,0,0,124,19,0.3,2,complete,0.367164,0.853333,0.251282,0.774194,1.258519
+FlagGAM,hepatitis_survival_prediction,0,0,124,19,0.3,2,random30,0.388594,0.793333,0.240632,0.806452,0.956422
+FlagGAM,hepatitis_survival_prediction,0,0,124,19,0.3,2,random60,0.376115,0.853333,0.232543,0.870968,1.41747
+FlagGAM,hepatitis_survival_prediction,0,0,124,19,0.3,2,conditional30,0.343901,0.9,0.223184,0.83871,1.197911
+FlagGAM,horse_colic_survival,0,0,275,20,0.92,3,complete,0.673542,0.849716,0.390272,0.695652,
+FlagGAM,horse_colic_survival,0,0,275,20,0.92,3,random30,0.712086,0.834657,0.411343,0.666667,
+FlagGAM,horse_colic_survival,0,0,275,20,0.92,3,random60,0.804834,0.758084,0.467919,0.623188,
+FlagGAM,horse_colic_survival,0,0,275,20,0.92,3,conditional30,0.762219,0.786198,0.441374,0.681159,
+FlagGAM,ljubljana_breast_cancer,0,0,228,9,0.19,2,complete,0.55544,0.700861,0.372238,0.758621,1.038038
+FlagGAM,ljubljana_breast_cancer,0,0,228,9,0.19,2,random30,0.562269,0.66858,0.376109,0.741379,0.871735
+FlagGAM,ljubljana_breast_cancer,0,0,228,9,0.19,2,random60,0.572442,0.664993,0.388128,0.724138,1.21276
+FlagGAM,ljubljana_breast_cancer,0,0,228,9,0.19,2,conditional30,0.586039,0.642755,0.401229,0.706897,0.656612
+FlagGAM,south_africa_coronary_heart_disease,0,0,369,9,0.24,2,complete,0.590845,0.723873,0.393761,0.709677,0.739116
+FlagGAM,south_africa_coronary_heart_disease,0,0,369,9,0.24,2,random30,0.63115,0.680072,0.425627,0.688172,0.544739
+FlagGAM,south_africa_coronary_heart_disease,0,0,369,9,0.24,2,random60,0.614257,0.640625,0.425491,0.666667,0.872422
+FlagGAM,south_africa_coronary_heart_disease,0,0,369,9,0.24,2,conditional30,0.626979,0.650615,0.426666,0.677419,0.593287
+FlagGAM,splice,0,0,2552,60,8.71,3,complete,0.096946,0.997081,0.0502,0.970219,
+FlagGAM,splice,0,0,2552,60,8.71,3,random30,0.227031,0.983982,0.123529,0.916928,
+FlagGAM,splice,0,0,2552,60,8.71,3,random60,0.470877,0.934627,0.277281,0.799373,
+FlagGAM,splice,0,0,2552,60,8.71,3,conditional30,0.237678,0.983933,0.136347,0.904389,
+FlagGAM,thyroid_discordant,0,0,2968,26,1.01,2,complete,0.054377,0.962665,0.028444,0.983849,1.453962
+FlagGAM,thyroid_discordant,0,0,2968,26,1.01,2,random30,0.063376,0.925388,0.02968,0.983849,1.608753
+FlagGAM,thyroid_discordant,0,0,2968,26,1.01,2,random60,0.070138,0.803352,0.030007,0.983849,1.696732
+FlagGAM,thyroid_discordant,0,0,2968,26,1.01,2,conditional30,0.064588,0.894152,0.029574,0.983849,1.483895
+GAM,churn,0,0,3000,19,56.63,2,complete,0.275314,0.876655,0.163638,0.889333,1.04668
+GAM,churn,0,0,3000,19,56.63,2,random30,0.328581,0.787824,0.191475,0.874667,0.89203
+GAM,churn,0,0,3000,19,56.63,2,random60,0.343088,0.741445,0.19801,0.876,0.940766
+GAM,churn,0,0,3000,19,56.63,2,conditional30,0.313323,0.824329,0.184703,0.874667,1.004862
+GAM,coil_2000,0,0,3000,85,120.11,2,complete,0.207922,0.725985,0.107697,0.94,1.033046
+GAM,coil_2000,0,0,3000,85,120.11,2,random30,0.208317,0.729075,0.108937,0.94,0.831896
+GAM,coil_2000,0,0,3000,85,120.11,2,random60,0.21041,0.711531,0.108745,0.941333,0.830651
+GAM,coil_2000,0,0,3000,85,120.11,2,conditional30,0.213228,0.687226,0.109085,0.94,0.72888
+GAM,credit_approval,0,0,552,15,5.88,2,complete,0.357262,0.915691,0.213059,0.869565,0.967178
+GAM,credit_approval,0,0,552,15,5.88,2,random30,0.436588,0.883117,0.265122,0.826087,0.992762
+GAM,credit_approval,0,0,552,15,5.88,2,random60,0.499265,0.831382,0.334231,0.746377,0.995771
+GAM,credit_approval,0,0,552,15,5.88,2,conditional30,0.410762,0.890994,0.258394,0.797101,0.988836
+GAM,credit_g,0,0,800,20,18.81,2,complete,0.506638,0.773452,0.333386,0.765,0.94964
+GAM,credit_g,0,0,800,20,18.81,2,random30,0.555084,0.711429,0.373592,0.71,0.835104
+GAM,credit_g,0,0,800,20,18.81,2,random60,0.585905,0.658095,0.39851,0.705,0.739823
+GAM,credit_g,0,0,800,20,18.81,2,conditional30,0.536131,0.732857,0.359099,0.735,0.983092
+GAM,early_stage_diabetes_risk_prediction,0,0,200,16,2.59,2,complete,0.231859,0.958929,0.146755,0.901961,1.404568
+GAM,early_stage_diabetes_risk_prediction,0,0,200,16,2.59,2,random30,0.335588,0.917857,0.216451,0.862745,0.972265
+GAM,early_stage_diabetes_risk_prediction,0,0,200,16,2.59,2,random60,0.457868,0.833929,0.31765,0.72549,0.817272
+GAM,early_stage_diabetes_risk_prediction,0,0,200,16,2.59,2,conditional30,0.314428,0.933929,0.203721,0.843137,1.211622
+GAM,ecoli_proteins,0,0,261,6,2.83,5,complete,0.430159,0.960011,0.231834,0.848485,
+GAM,ecoli_proteins,0,0,261,6,2.83,5,random30,0.604659,0.93323,0.326043,0.757576,
+GAM,ecoli_proteins,0,0,261,6,2.83,5,random60,0.794393,0.894193,0.391867,0.757576,
+GAM,ecoli_proteins,0,0,261,6,2.83,5,conditional30,0.512072,0.946707,0.274523,0.818182,
+GAM,heart_disease_cleveland,0,0,242,13,5.39,2,complete,0.514767,0.872294,0.299022,0.786885,0.639875
+GAM,heart_disease_cleveland,0,0,242,13,5.39,2,random30,0.506733,0.850649,0.334708,0.754098,0.857193
+GAM,heart_disease_cleveland,0,0,242,13,5.39,2,random60,0.457371,0.884199,0.298633,0.786885,1.388155
+GAM,heart_disease_cleveland,0,0,242,13,5.39,2,conditional30,0.455138,0.869048,0.281695,0.819672,0.952309
+GAM,heart_disease_hungary,0,0,235,12,3.44,2,complete,0.318478,0.937343,0.188491,0.898305,1.525897
+GAM,heart_disease_hungary,0,0,235,12,3.44,2,random30,0.365048,0.898496,0.215484,0.898305,1.352762
+GAM,heart_disease_hungary,0,0,235,12,3.44,2,random60,0.357381,0.923559,0.218502,0.830508,1.409027
+GAM,heart_disease_hungary,0,0,235,12,3.44,2,conditional30,0.347233,0.914787,0.20174,0.864407,1.453322
+GAM,heart_disease_va_long_beach,0,0,160,12,4.59,2,complete,0.532064,0.79,0.351993,0.75,7.029173
+GAM,heart_disease_va_long_beach,0,0,160,12,4.59,2,random30,0.51557,0.753333,0.33819,0.75,2.492811
+GAM,heart_disease_va_long_beach,0,0,160,12,4.59,2,random60,0.514339,0.793333,0.337696,0.75,4.455634
+GAM,heart_disease_va_long_beach,0,0,160,12,4.59,2,conditional30,0.528245,0.71,0.350169,0.75,1.90935
+GAM,heart_failure_followup_survival,0,0,239,12,1.13,2,complete,0.380228,0.893453,0.249277,0.8,0.988076
+GAM,heart_failure_followup_survival,0,0,239,12,1.13,2,random30,0.395806,0.884467,0.243577,0.833333,1.70484
+GAM,heart_failure_followup_survival,0,0,239,12,1.13,2,random60,0.518883,0.757381,0.348113,0.75,0.932273
+GAM,heart_failure_followup_survival,0,0,239,12,1.13,2,conditional30,0.467777,0.806162,0.310025,0.766667,1.113895
+GAM,hepatitis_survival_prediction,0,0,124,19,6.08,2,complete,0.395179,0.833333,0.259582,0.806452,1.135738
+GAM,hepatitis_survival_prediction,0,0,124,19,6.08,2,random30,0.345203,0.886667,0.224962,0.870968,1.227656
+GAM,hepatitis_survival_prediction,0,0,124,19,6.08,2,random60,0.415373,0.793333,0.266359,0.806452,0.714219
+GAM,hepatitis_survival_prediction,0,0,124,19,6.08,2,conditional30,0.38338,0.833333,0.244389,0.870968,0.937703
+GAM,horse_colic_survival,0,0,275,20,22.52,3,complete,0.656953,0.878764,0.380549,0.710145,
+GAM,horse_colic_survival,0,0,275,20,22.52,3,random30,0.690535,0.834249,0.393113,0.73913,
+GAM,horse_colic_survival,0,0,275,20,22.52,3,random60,0.822224,0.70934,0.475618,0.652174,
+GAM,horse_colic_survival,0,0,275,20,22.52,3,conditional30,0.721573,0.799519,0.4179,0.695652,
+GAM,ljubljana_breast_cancer,0,0,228,9,4.36,2,complete,0.545217,0.715925,0.36458,0.741379,1.23232
+GAM,ljubljana_breast_cancer,0,0,228,9,4.36,2,random30,0.557685,0.6901,0.372647,0.724138,1.355199
+GAM,ljubljana_breast_cancer,0,0,228,9,4.36,2,random60,0.575018,0.676471,0.390744,0.689655,1.198283
+GAM,ljubljana_breast_cancer,0,0,228,9,4.36,2,conditional30,0.572999,0.685796,0.389889,0.724138,1.233263
+GAM,south_africa_coronary_heart_disease,0,0,369,9,2.54,2,complete,0.590423,0.691086,0.404405,0.645161,0.740124
+GAM,south_africa_coronary_heart_disease,0,0,369,9,2.54,2,random30,0.608969,0.664447,0.423027,0.612903,0.68086
+GAM,south_africa_coronary_heart_disease,0,0,369,9,2.54,2,random60,0.614953,0.653689,0.423744,0.666667,0.670462
+GAM,south_africa_coronary_heart_disease,0,0,369,9,2.54,2,conditional30,0.613157,0.640369,0.425935,0.645161,0.690191
+GAM,splice,0,0,2552,60,250.59,3,complete,0.126388,0.994614,0.066045,0.95768,
+GAM,splice,0,0,2552,60,250.59,3,random30,0.235522,0.983558,0.126304,0.910658,
+GAM,splice,0,0,2552,60,250.59,3,random60,0.45624,0.93878,0.261969,0.816614,
+GAM,splice,0,0,2552,60,250.59,3,conditional30,0.25463,0.981894,0.14395,0.896552,
+GAM,thyroid_discordant,0,0,2968,26,28.91,2,complete,0.046834,0.923849,0.023001,0.983849,1.300094
+GAM,thyroid_discordant,0,0,2968,26,28.91,2,random30,0.056975,0.917465,0.027309,0.985195,1.334655
+GAM,thyroid_discordant,0,0,2968,26,28.91,2,random60,0.061024,0.870497,0.028305,0.983849,1.191356
+GAM,thyroid_discordant,0,0,2968,26,28.91,2,conditional30,0.049053,0.966712,0.026158,0.983849,1.711804
+LightGBM,churn,0,0,3000,19,16.93,2,complete,0.167552,0.906715,0.077119,0.958667,1.05853
+LightGBM,churn,0,0,3000,19,16.93,2,random30,0.266806,0.842098,0.146401,0.910667,1.126603
+LightGBM,churn,0,0,3000,19,16.93,2,random60,0.324629,0.773849,0.186792,0.884,1.178971
+LightGBM,churn,0,0,3000,19,16.93,2,conditional30,0.256686,0.867046,0.14277,0.908,1.133914
+LightGBM,coil_2000,0,0,3000,85,14.37,2,complete,0.204206,0.758305,0.10561,0.941333,1.358201
+LightGBM,coil_2000,0,0,3000,85,14.37,2,random30,0.205386,0.714203,0.105134,0.941333,1.075499
+LightGBM,coil_2000,0,0,3000,85,14.37,2,random60,0.209724,0.726725,0.107539,0.941333,1.454738
+LightGBM,coil_2000,0,0,3000,85,14.37,2,conditional30,0.207391,0.71211,0.106551,0.941333,1.024453
+LightGBM,credit_approval,0,0,552,15,4.29,2,complete,0.302279,0.941878,0.169726,0.891304,0.99572
+LightGBM,credit_approval,0,0,552,15,4.29,2,random30,0.425237,0.884394,0.275072,0.789855,0.921647
+LightGBM,credit_approval,0,0,552,15,4.29,2,random60,0.473359,0.852246,0.31335,0.768116,1.124389
+LightGBM,credit_approval,0,0,552,15,4.29,2,conditional30,0.373134,0.90973,0.229131,0.826087,1.036313
+LightGBM,credit_g,0,0,800,20,4.3,2,complete,0.527476,0.753571,0.347736,0.72,0.815931
+LightGBM,credit_g,0,0,800,20,4.3,2,random30,0.572104,0.680238,0.391789,0.705,0.719689
+LightGBM,credit_g,0,0,800,20,4.3,2,random60,0.584604,0.63244,0.403573,0.705,0.743147
+LightGBM,credit_g,0,0,800,20,4.3,2,conditional30,0.526857,0.755357,0.354881,0.735,1.032761
+LightGBM,early_stage_diabetes_risk_prediction,0,0,200,16,1.72,2,complete,0.250553,0.960714,0.160379,0.901961,0.832671
+LightGBM,early_stage_diabetes_risk_prediction,0,0,200,16,1.72,2,random30,0.339678,0.926786,0.219011,0.843137,0.897909
+LightGBM,early_stage_diabetes_risk_prediction,0,0,200,16,1.72,2,random60,0.429516,0.860714,0.29215,0.784314,0.966099
+LightGBM,early_stage_diabetes_risk_prediction,0,0,200,16,1.72,2,conditional30,0.333925,0.932143,0.22028,0.843137,0.849799
+LightGBM,ecoli_proteins,0,0,261,6,7.9,5,complete,0.488434,0.958071,0.266886,0.833333,
+LightGBM,ecoli_proteins,0,0,261,6,7.9,5,random30,0.561595,0.941539,0.317239,0.787879,
+LightGBM,ecoli_proteins,0,0,261,6,7.9,5,random60,0.876512,0.87648,0.442848,0.651515,
+LightGBM,ecoli_proteins,0,0,261,6,7.9,5,conditional30,0.566284,0.941651,0.300957,0.80303,
+LightGBM,heart_disease_cleveland,0,0,242,13,2.49,2,complete,0.581056,0.84632,0.367644,0.704918,0.584641
+LightGBM,heart_disease_cleveland,0,0,242,13,2.49,2,random30,0.527117,0.840909,0.350357,0.770492,0.840734
+LightGBM,heart_disease_cleveland,0,0,242,13,2.49,2,random60,0.473465,0.868506,0.308919,0.786885,1.485236
+LightGBM,heart_disease_cleveland,0,0,242,13,2.49,2,conditional30,0.473406,0.87013,0.293941,0.819672,0.953353
+LightGBM,heart_disease_hungary,0,0,235,12,1.73,2,complete,0.413706,0.883459,0.250095,0.864407,1.572315
+LightGBM,heart_disease_hungary,0,0,235,12,1.73,2,random30,0.398903,0.893484,0.248277,0.79661,1.439346
+LightGBM,heart_disease_hungary,0,0,235,12,1.73,2,random60,0.43627,0.885965,0.275291,0.79661,1.701184
+LightGBM,heart_disease_hungary,0,0,235,12,1.73,2,conditional30,0.370005,0.907268,0.221508,0.847458,1.553641
+LightGBM,heart_disease_va_long_beach,0,0,160,12,1.45,2,complete,0.506954,0.756667,0.333352,0.75,2.098745
+LightGBM,heart_disease_va_long_beach,0,0,160,12,1.45,2,random30,0.567921,0.556667,0.380451,0.75,0.47002
+LightGBM,heart_disease_va_long_beach,0,0,160,12,1.45,2,random60,0.51839,0.763333,0.337527,0.75,3.929986
+LightGBM,heart_disease_va_long_beach,0,0,160,12,1.45,2,conditional30,0.534611,0.656667,0.352242,0.75,1.964244
+LightGBM,heart_failure_followup_survival,0,0,239,12,2.42,2,complete,0.294236,0.952503,0.176151,0.866667,1.803422
+LightGBM,heart_failure_followup_survival,0,0,239,12,2.42,2,random30,0.368514,0.913992,0.225172,0.866667,1.593355
+LightGBM,heart_failure_followup_survival,0,0,239,12,2.42,2,random60,0.502031,0.771502,0.334659,0.783333,1.376372
+LightGBM,heart_failure_followup_survival,0,0,239,12,2.42,2,conditional30,0.432952,0.852375,0.276022,0.783333,1.2414
+LightGBM,hepatitis_survival_prediction,0,0,124,19,2.15,2,complete,0.41351,0.813333,0.290646,0.709677,0.689291
+LightGBM,hepatitis_survival_prediction,0,0,124,19,2.15,2,random30,0.438588,0.76,0.281215,0.806452,0.715775
+LightGBM,hepatitis_survival_prediction,0,0,124,19,2.15,2,random60,0.457809,0.726667,0.30201,0.806452,0.692265
+LightGBM,hepatitis_survival_prediction,0,0,124,19,2.15,2,conditional30,0.401459,0.813333,0.270113,0.709677,0.940522
+LightGBM,horse_colic_survival,0,0,275,20,4.87,3,complete,0.646736,0.869879,0.372964,0.73913,
+LightGBM,horse_colic_survival,0,0,275,20,4.87,3,random30,0.689072,0.860873,0.399031,0.695652,
+LightGBM,horse_colic_survival,0,0,275,20,4.87,3,random60,0.81731,0.738918,0.479398,0.637681,
+LightGBM,horse_colic_survival,0,0,275,20,4.87,3,conditional30,0.764026,0.784375,0.443457,0.681159,
+LightGBM,ljubljana_breast_cancer,0,0,228,9,2.24,2,complete,0.540381,0.713773,0.359665,0.775862,1.172706
+LightGBM,ljubljana_breast_cancer,0,0,228,9,2.24,2,random30,0.543386,0.700143,0.360477,0.758621,1.236486
+LightGBM,ljubljana_breast_cancer,0,0,228,9,2.24,2,random60,0.567137,0.686514,0.382289,0.741379,1.632611
+LightGBM,ljubljana_breast_cancer,0,0,228,9,2.24,2,conditional30,0.580417,0.649928,0.397149,0.724138,0.803545
+LightGBM,south_africa_coronary_heart_disease,0,0,369,9,2.58,2,complete,0.61742,0.654201,0.426958,0.677419,0.669056
+LightGBM,south_africa_coronary_heart_disease,0,0,369,9,2.58,2,random30,0.635842,0.624744,0.440024,0.634409,0.541274
+LightGBM,south_africa_coronary_heart_disease,0,0,369,9,2.58,2,random60,0.630137,0.591189,0.439068,0.645161,0.694447
+LightGBM,south_africa_coronary_heart_disease,0,0,369,9,2.58,2,conditional30,0.630824,0.616035,0.436022,0.666667,0.615108
+LightGBM,splice,0,0,2552,60,28.58,3,complete,0.081695,0.997445,0.040583,0.978056,
+LightGBM,splice,0,0,2552,60,28.58,3,random30,0.185454,0.988893,0.101628,0.931034,
+LightGBM,splice,0,0,2552,60,28.58,3,random60,0.433656,0.943539,0.25841,0.811912,
+LightGBM,splice,0,0,2552,60,28.58,3,conditional30,0.211754,0.986959,0.125933,0.905956,
+LightGBM,thyroid_discordant,0,0,2968,26,13.07,2,complete,0.033643,0.990652,0.019123,0.985195,1.185293
+LightGBM,thyroid_discordant,0,0,2968,26,13.07,2,random30,0.044945,0.948358,0.020763,0.989233,1.474084
+LightGBM,thyroid_discordant,0,0,2968,26,13.07,2,random60,0.053919,0.936845,0.025858,0.985195,1.330303
+LightGBM,thyroid_discordant,0,0,2968,26,13.07,2,conditional30,0.046031,0.931772,0.021784,0.987887,1.205478
+Logistic regression,churn,0,0,3000,19,46.67,2,complete,0.297123,0.864145,0.180578,0.86,1.022753
+Logistic regression,churn,0,0,3000,19,46.67,2,random30,0.33908,0.779488,0.20211,0.858667,0.939403
+Logistic regression,churn,0,0,3000,19,46.67,2,random60,0.358455,0.733564,0.209635,0.862667,0.945148
+Logistic regression,churn,0,0,3000,19,46.67,2,conditional30,0.324007,0.817898,0.193081,0.861333,1.065699
+Logistic regression,coil_2000,0,0,3000,85,101.72,2,complete,0.206725,0.730524,0.107062,0.94,1.173673
+Logistic regression,coil_2000,0,0,3000,85,101.72,2,random30,0.207296,0.723635,0.107924,0.94,0.883719
+Logistic regression,coil_2000,0,0,3000,85,101.72,2,random60,0.208948,0.712722,0.107799,0.941333,0.977722
+Logistic regression,coil_2000,0,0,3000,85,101.72,2,conditional30,0.211211,0.68919,0.108127,0.941333,0.799372
+Logistic regression,credit_approval,0,0,552,15,4.13,2,complete,0.343247,0.925271,0.202102,0.869565,1.028418
+Logistic regression,credit_approval,0,0,552,15,4.13,2,random30,0.446034,0.87822,0.280536,0.826087,1.026813
+Logistic regression,credit_approval,0,0,552,15,4.13,2,random60,0.525004,0.81584,0.347956,0.753623,0.92675
+Logistic regression,credit_approval,0,0,552,15,4.13,2,conditional30,0.437785,0.878433,0.279179,0.797101,0.999078
+Logistic regression,credit_g,0,0,800,20,15.44,2,complete,0.510905,0.774286,0.337781,0.735,0.93041
+Logistic regression,credit_g,0,0,800,20,15.44,2,random30,0.559511,0.71381,0.377618,0.715,0.732311
+Logistic regression,credit_g,0,0,800,20,15.44,2,random60,0.576759,0.674405,0.391823,0.71,0.748294
+Logistic regression,credit_g,0,0,800,20,15.44,2,conditional30,0.537802,0.730357,0.361929,0.725,0.866338
+Logistic regression,early_stage_diabetes_risk_prediction,0,0,200,16,2.17,2,complete,0.232576,0.958929,0.14722,0.901961,1.388907
+Logistic regression,early_stage_diabetes_risk_prediction,0,0,200,16,2.17,2,random30,0.328475,0.926786,0.216278,0.862745,1.043765
+Logistic regression,early_stage_diabetes_risk_prediction,0,0,200,16,2.17,2,random60,0.418809,0.851786,0.292651,0.745098,0.912258
+Logistic regression,early_stage_diabetes_risk_prediction,0,0,200,16,2.17,2,conditional30,0.310205,0.941071,0.202736,0.843137,1.207559
+Logistic regression,ecoli_proteins,0,0,261,6,2.18,5,complete,0.504993,0.940351,0.230439,0.848485,
+Logistic regression,ecoli_proteins,0,0,261,6,2.18,5,random30,0.640596,0.92759,0.35171,0.727273,
+Logistic regression,ecoli_proteins,0,0,261,6,2.18,5,random60,0.818406,0.891303,0.407903,0.727273,
+Logistic regression,ecoli_proteins,0,0,261,6,2.18,5,conditional30,0.554722,0.939527,0.294653,0.772727,
+Logistic regression,heart_disease_cleveland,0,0,242,13,4.66,2,complete,0.489675,0.887446,0.305064,0.754098,0.658964
+Logistic regression,heart_disease_cleveland,0,0,242,13,4.66,2,random30,0.484394,0.862554,0.330798,0.754098,0.891424
+Logistic regression,heart_disease_cleveland,0,0,242,13,4.66,2,random60,0.463847,0.876623,0.306107,0.786885,1.210042
+Logistic regression,heart_disease_cleveland,0,0,242,13,4.66,2,conditional30,0.422981,0.890693,0.25355,0.852459,1.032404
+Logistic regression,heart_disease_hungary,0,0,235,12,2.76,2,complete,0.30919,0.941103,0.188528,0.864407,1.371044
+Logistic regression,heart_disease_hungary,0,0,235,12,2.76,2,random30,0.332258,0.921053,0.194865,0.898305,1.450714
+Logistic regression,heart_disease_hungary,0,0,235,12,2.76,2,random60,0.366969,0.911028,0.220246,0.881356,1.365073
+Logistic regression,heart_disease_hungary,0,0,235,12,2.76,2,conditional30,0.330462,0.923559,0.191381,0.864407,1.493339
+Logistic regression,heart_disease_va_long_beach,0,0,160,12,3.74,2,complete,0.49001,0.81,0.320058,0.75,3.135576
+Logistic regression,heart_disease_va_long_beach,0,0,160,12,3.74,2,random30,0.529304,0.756667,0.349687,0.75,4.497342
+Logistic regression,heart_disease_va_long_beach,0,0,160,12,3.74,2,random60,0.530793,0.823333,0.350668,0.75,9.410886
+Logistic regression,heart_disease_va_long_beach,0,0,160,12,3.74,2,conditional30,0.537511,0.71,0.356623,0.75,3.858241
+Logistic regression,heart_failure_followup_survival,0,0,239,12,0.71,2,complete,0.437977,0.849807,0.281384,0.8,0.925168
+Logistic regression,heart_failure_followup_survival,0,0,239,12,0.71,2,random30,0.469725,0.816431,0.300526,0.783333,1.744244
+Logistic regression,heart_failure_followup_survival,0,0,239,12,0.71,2,random60,0.569207,0.682927,0.383414,0.733333,0.801339
+Logistic regression,heart_failure_followup_survival,0,0,239,12,0.71,2,conditional30,0.519536,0.780488,0.346018,0.766667,1.180476
+Logistic regression,hepatitis_survival_prediction,0,0,124,19,4.99,2,complete,0.395677,0.853333,0.26066,0.870968,0.915126
+Logistic regression,hepatitis_survival_prediction,0,0,124,19,4.99,2,random30,0.337101,0.873333,0.216192,0.870968,1.451724
+Logistic regression,hepatitis_survival_prediction,0,0,124,19,4.99,2,random60,0.396461,0.813333,0.253927,0.83871,0.848456
+Logistic regression,hepatitis_survival_prediction,0,0,124,19,4.99,2,conditional30,0.36808,0.866667,0.233884,0.870968,1.01874
+Logistic regression,horse_colic_survival,0,0,275,20,19.63,3,complete,0.648463,0.858949,0.374044,0.724638,
+Logistic regression,horse_colic_survival,0,0,275,20,19.63,3,random30,0.678307,0.843065,0.389527,0.710145,
+Logistic regression,horse_colic_survival,0,0,275,20,19.63,3,random60,0.83461,0.714514,0.490907,0.623188,
+Logistic regression,horse_colic_survival,0,0,275,20,19.63,3,conditional30,0.737713,0.77844,0.421963,0.695652,
+Logistic regression,ljubljana_breast_cancer,0,0,228,9,3.55,2,complete,0.562002,0.708752,0.378419,0.724138,1.311181
+Logistic regression,ljubljana_breast_cancer,0,0,228,9,3.55,2,random30,0.559782,0.66858,0.37115,0.793103,0.912783
+Logistic regression,ljubljana_breast_cancer,0,0,228,9,3.55,2,random60,0.580637,0.650646,0.393954,0.706897,0.762116
+Logistic regression,ljubljana_breast_cancer,0,0,228,9,3.55,2,conditional30,0.579485,0.667145,0.395786,0.689655,0.761183
+Logistic regression,south_africa_coronary_heart_disease,0,0,369,9,1.94,2,complete,0.589575,0.706455,0.405964,0.677419,0.680092
+Logistic regression,south_africa_coronary_heart_disease,0,0,369,9,1.94,2,random30,0.613448,0.672131,0.428358,0.612903,0.619793
+Logistic regression,south_africa_coronary_heart_disease,0,0,369,9,1.94,2,random60,0.621523,0.639857,0.429644,0.666667,0.617161
+Logistic regression,south_africa_coronary_heart_disease,0,0,369,9,1.94,2,conditional30,0.61078,0.663422,0.419766,0.666667,0.649464
+Logistic regression,splice,0,0,2552,60,181.26,3,complete,0.126388,0.994614,0.066045,0.95768,
+Logistic regression,splice,0,0,2552,60,181.26,3,random30,0.241471,0.98263,0.129487,0.913793,
+Logistic regression,splice,0,0,2552,60,181.26,3,random60,0.460308,0.937556,0.267415,0.81348,
+Logistic regression,splice,0,0,2552,60,181.26,3,conditional30,0.254156,0.982177,0.143695,0.899687,
+Logistic regression,thyroid_discordant,0,0,2968,26,24.7,2,complete,0.063862,0.917123,0.02983,0.983849,2.019653
+Logistic regression,thyroid_discordant,0,0,2968,26,24.7,2,random30,0.069465,0.900479,0.030678,0.983849,2.026037
+Logistic regression,thyroid_discordant,0,0,2968,26,24.7,2,random60,0.071567,0.882581,0.030923,0.983849,2.148854
+Logistic regression,thyroid_discordant,0,0,2968,26,24.7,2,conditional30,0.066667,0.945622,0.030439,0.983849,2.287755
+M-GAM,churn,0,0,3000,19,138.32,2,complete,0.282227,0.87686,0.167884,0.88,0.991578
+M-GAM,churn,0,0,3000,19,138.32,2,random30,0.342958,0.771556,0.202876,0.866667,0.88919
+M-GAM,churn,0,0,3000,19,138.32,2,random60,0.365606,0.715348,0.216556,0.861333,0.886603
+M-GAM,churn,0,0,3000,19,138.32,2,conditional30,0.320144,0.826988,0.193297,0.857333,1.055017
+M-GAM,coil_2000,0,0,3000,85,258.77,2,complete,0.207669,0.711515,0.106487,0.941333,0.875285
+M-GAM,coil_2000,0,0,3000,85,258.77,2,random30,0.209872,0.686486,0.107061,0.941333,1.205528
+M-GAM,coil_2000,0,0,3000,85,258.77,2,random60,0.220924,0.582217,0.109976,0.941333,0.662587
+M-GAM,coil_2000,0,0,3000,85,258.77,2,conditional30,0.217143,0.627511,0.108976,0.941333,0.79938
+M-GAM,credit_approval,0,0,552,15,17.35,2,complete,0.385236,0.906855,0.23052,0.826087,0.838585
+M-GAM,credit_approval,0,0,552,15,17.35,2,random30,0.481377,0.85363,0.31313,0.753623,0.89995
+M-GAM,credit_approval,0,0,552,15,17.35,2,random60,0.536119,0.79934,0.364727,0.710145,1.033071
+M-GAM,credit_approval,0,0,552,15,17.35,2,conditional30,0.439115,0.874814,0.280635,0.811594,1.039433
+M-GAM,credit_g,0,0,800,20,17.05,2,complete,0.556677,0.732202,0.374519,0.74,0.717824
+M-GAM,credit_g,0,0,800,20,17.05,2,random30,0.602492,0.625238,0.415744,0.665,0.562025
+M-GAM,credit_g,0,0,800,20,17.05,2,random60,0.580936,0.66494,0.398836,0.67,0.867043
+M-GAM,credit_g,0,0,800,20,17.05,2,conditional30,0.568961,0.695357,0.385817,0.715,0.855771
+M-GAM,early_stage_diabetes_risk_prediction,0,0,200,16,5.12,2,complete,0.243738,0.958036,0.144443,0.921569,1.024076
+M-GAM,early_stage_diabetes_risk_prediction,0,0,200,16,5.12,2,random30,0.406367,0.880357,0.277607,0.764706,0.949846
+M-GAM,early_stage_diabetes_risk_prediction,0,0,200,16,5.12,2,random60,0.407495,0.876786,0.257348,0.843137,1.466839
+M-GAM,early_stage_diabetes_risk_prediction,0,0,200,16,5.12,2,conditional30,0.33429,0.926786,0.215357,0.823529,1.25331
+M-GAM,heart_disease_cleveland,0,0,242,13,23.31,2,complete,0.52885,0.876623,0.341853,0.754098,0.666295
+M-GAM,heart_disease_cleveland,0,0,242,13,23.31,2,random30,0.523531,0.832792,0.360903,0.704918,0.979056
+M-GAM,heart_disease_cleveland,0,0,242,13,23.31,2,random60,0.50735,0.843615,0.338548,0.754098,1.429508
+M-GAM,heart_disease_cleveland,0,0,242,13,23.31,2,conditional30,0.479879,0.866883,0.309199,0.786885,1.321865
+M-GAM,heart_disease_hungary,0,0,235,12,14.44,2,complete,0.452203,0.839599,0.291889,0.79661,1.157343
+M-GAM,heart_disease_hungary,0,0,235,12,14.44,2,random30,0.487739,0.81391,0.311559,0.79661,1.2117
+M-GAM,heart_disease_hungary,0,0,235,12,14.44,2,random60,0.504672,0.806391,0.327292,0.79661,1.449456
+M-GAM,heart_disease_hungary,0,0,235,12,14.44,2,conditional30,0.455146,0.852757,0.290161,0.830508,1.62251
+M-GAM,heart_disease_va_long_beach,0,0,160,12,6.07,2,complete,0.562446,0.5,0.375084,0.75,1.017142
+M-GAM,heart_disease_va_long_beach,0,0,160,12,6.07,2,random30,0.562446,0.5,0.375084,0.75,1.017142
+M-GAM,heart_disease_va_long_beach,0,0,160,12,6.07,2,random60,0.562446,0.5,0.375084,0.75,1.017142
+M-GAM,heart_disease_va_long_beach,0,0,160,12,6.07,2,conditional30,0.562446,0.5,0.375084,0.75,1.017142
+M-GAM,heart_failure_followup_survival,0,0,239,12,16.43,2,complete,0.313776,0.931322,0.192383,0.866667,1.43726
+M-GAM,heart_failure_followup_survival,0,0,239,12,16.43,2,random30,0.369598,0.920411,0.220404,0.866667,2.100618
+M-GAM,heart_failure_followup_survival,0,0,239,12,16.43,2,random60,0.52132,0.706675,0.334387,0.8,1.190052
+M-GAM,heart_failure_followup_survival,0,0,239,12,16.43,2,conditional30,0.487786,0.77086,0.310358,0.816667,1.097314
+M-GAM,hepatitis_survival_prediction,0,0,124,19,5.06,2,complete,0.492167,0.5,0.312721,0.806452,1.04935
+M-GAM,hepatitis_survival_prediction,0,0,124,19,5.06,2,random30,0.492167,0.5,0.312721,0.806452,1.04935
+M-GAM,hepatitis_survival_prediction,0,0,124,19,5.06,2,random60,0.492167,0.5,0.312721,0.806452,1.04935
+M-GAM,hepatitis_survival_prediction,0,0,124,19,5.06,2,conditional30,0.492167,0.5,0.312721,0.806452,1.04935
+M-GAM,ljubljana_breast_cancer,0,0,228,9,3.78,2,complete,0.551488,0.645624,0.365278,0.775862,1.119069
+M-GAM,ljubljana_breast_cancer,0,0,228,9,3.78,2,random30,0.557479,0.672884,0.371057,0.741379,1.126263
+M-GAM,ljubljana_breast_cancer,0,0,228,9,3.78,2,random60,0.606737,0.557389,0.415808,0.706897,0.524355
+M-GAM,ljubljana_breast_cancer,0,0,228,9,3.78,2,conditional30,0.578645,0.634146,0.389222,0.706897,0.703249
+M-GAM,south_africa_coronary_heart_disease,0,0,369,9,8.76,2,complete,0.57576,0.730277,0.390373,0.72043,0.909272
+M-GAM,south_africa_coronary_heart_disease,0,0,369,9,8.76,2,random30,0.659369,0.615779,0.454756,0.645161,0.39785
+M-GAM,south_africa_coronary_heart_disease,0,0,369,9,8.76,2,random60,0.634058,0.612449,0.443242,0.634409,0.668699
+M-GAM,south_africa_coronary_heart_disease,0,0,369,9,8.76,2,conditional30,0.696714,0.51793,0.496076,0.612903,0.123985
+M-GAM,thyroid_discordant,0,0,2968,26,407.69,2,complete,0.062587,0.91661,0.032434,0.983849,0.726713
+M-GAM,thyroid_discordant,0,0,2968,26,407.69,2,random30,0.058643,0.909029,0.02857,0.983849,1.38547
+M-GAM,thyroid_discordant,0,0,2968,26,407.69,2,random60,0.070218,0.757125,0.029987,0.983849,1.146935
+M-GAM,thyroid_discordant,0,0,2968,26,407.69,2,conditional30,0.060759,0.865424,0.028637,0.983849,1.311197
+NeuMiss,churn,0,0,3000,19,141.91,2,complete,0.240221,0.891861,0.133933,0.917333,0.990533
+NeuMiss,churn,0,0,3000,19,141.91,2,random30,0.325876,0.783239,0.186912,0.876,0.900491
+NeuMiss,churn,0,0,3000,19,141.91,2,random60,0.359926,0.713334,0.205194,0.876,0.962724
+NeuMiss,churn,0,0,3000,19,141.91,2,conditional30,0.321114,0.804113,0.187274,0.884,0.881748
+NeuMiss,coil_2000,0,0,3000,85,200.5,2,complete,0.20214,0.755376,0.105958,0.941333,0.979523
+NeuMiss,coil_2000,0,0,3000,85,200.5,2,random30,0.208263,0.707443,0.106157,0.941333,0.866378
+NeuMiss,coil_2000,0,0,3000,85,200.5,2,random60,0.211787,0.7049,0.106963,0.941333,1.110185
+NeuMiss,coil_2000,0,0,3000,85,200.5,2,conditional30,0.20974,0.697367,0.106169,0.941333,0.853619
+NeuMiss,credit_approval,0,0,552,15,33.08,2,complete,0.358323,0.913136,0.22176,0.862319,0.941982
+NeuMiss,credit_approval,0,0,552,15,33.08,2,random30,0.451092,0.865659,0.293672,0.811594,0.950054
+NeuMiss,credit_approval,0,0,552,15,33.08,2,random60,0.562584,0.77475,0.382503,0.717391,0.916071
+NeuMiss,credit_approval,0,0,552,15,33.08,2,conditional30,0.460877,0.869065,0.287304,0.797101,0.777591
+NeuMiss,credit_g,0,0,800,20,29.03,2,complete,0.50971,0.7725,0.336264,0.75,1.043854
+NeuMiss,credit_g,0,0,800,20,29.03,2,random30,0.564529,0.701429,0.38022,0.69,0.718542
+NeuMiss,credit_g,0,0,800,20,29.03,2,random60,0.588075,0.63881,0.403299,0.69,0.712049
+NeuMiss,credit_g,0,0,800,20,29.03,2,conditional30,0.554063,0.714881,0.372855,0.725,0.779421
+NeuMiss,early_stage_diabetes_risk_prediction,0,0,200,16,15.12,2,complete,0.237009,0.969643,0.141969,0.882353,1.926092
+NeuMiss,early_stage_diabetes_risk_prediction,0,0,200,16,15.12,2,random30,0.305738,0.939286,0.201949,0.843137,1.006965
+NeuMiss,early_stage_diabetes_risk_prediction,0,0,200,16,15.12,2,random60,0.448067,0.855357,0.297118,0.803922,0.924658
+NeuMiss,early_stage_diabetes_risk_prediction,0,0,200,16,15.12,2,conditional30,0.325527,0.926786,0.218644,0.843137,0.970341
+NeuMiss,ecoli_proteins,0,0,261,6,29.95,5,complete,0.481604,0.957,0.269254,0.818182,
+NeuMiss,ecoli_proteins,0,0,261,6,29.95,5,random30,0.78419,0.922537,0.354725,0.772727,
+NeuMiss,ecoli_proteins,0,0,261,6,29.95,5,random60,0.899665,0.879888,0.441842,0.651515,
+NeuMiss,ecoli_proteins,0,0,261,6,29.95,5,conditional30,0.746598,0.922161,0.329942,0.772727,
+NeuMiss,heart_disease_cleveland,0,0,242,13,18.87,2,complete,0.443127,0.900433,0.263017,0.803279,0.774815
+NeuMiss,heart_disease_cleveland,0,0,242,13,18.87,2,random30,0.500874,0.857143,0.338875,0.737705,0.690688
+NeuMiss,heart_disease_cleveland,0,0,242,13,18.87,2,random60,0.503572,0.839827,0.341124,0.721311,1.094576
+NeuMiss,heart_disease_cleveland,0,0,242,13,18.87,2,conditional30,0.52065,0.880952,0.30031,0.786885,0.689748
+NeuMiss,heart_disease_hungary,0,0,235,12,16.09,2,complete,0.351343,0.923559,0.211681,0.847458,1.521644
+NeuMiss,heart_disease_hungary,0,0,235,12,16.09,2,random30,0.369787,0.890977,0.216295,0.898305,1.110348
+NeuMiss,heart_disease_hungary,0,0,235,12,16.09,2,random60,0.430299,0.879699,0.263534,0.847458,1.314626
+NeuMiss,heart_disease_hungary,0,0,235,12,16.09,2,conditional30,0.392084,0.890977,0.236845,0.847458,1.0969
+NeuMiss,heart_disease_va_long_beach,0,0,160,12,11.94,2,complete,0.492004,0.783333,0.318807,0.775,2.285897
+NeuMiss,heart_disease_va_long_beach,0,0,160,12,11.94,2,random30,0.491862,0.826667,0.316138,0.75,2.7776
+NeuMiss,heart_disease_va_long_beach,0,0,160,12,11.94,2,random60,0.520717,0.746667,0.33924,0.775,3.672774
+NeuMiss,heart_disease_va_long_beach,0,0,160,12,11.94,2,conditional30,0.492517,0.813333,0.317859,0.75,3.171445
+NeuMiss,heart_failure_followup_survival,0,0,239,12,18.55,2,complete,0.437016,0.85751,0.290618,0.8,0.683951
+NeuMiss,heart_failure_followup_survival,0,0,239,12,18.55,2,random30,0.434425,0.824134,0.286142,0.783333,1.233717
+NeuMiss,heart_failure_followup_survival,0,0,239,12,18.55,2,random60,0.56785,0.693196,0.388482,0.7,0.678413
+NeuMiss,heart_failure_followup_survival,0,0,239,12,18.55,2,conditional30,0.47432,0.818999,0.319912,0.766667,0.847096
+NeuMiss,hepatitis_survival_prediction,0,0,124,19,11.97,2,complete,0.437981,0.82,0.307131,0.741935,0.547877
+NeuMiss,hepatitis_survival_prediction,0,0,124,19,11.97,2,random30,0.438623,0.78,0.290002,0.774194,0.549187
+NeuMiss,hepatitis_survival_prediction,0,0,124,19,11.97,2,random60,0.396732,0.8,0.247455,0.870968,0.917567
+NeuMiss,hepatitis_survival_prediction,0,0,124,19,11.97,2,conditional30,0.493941,0.8,0.311658,0.774194,0.437904
+NeuMiss,horse_colic_survival,0,0,275,20,10.73,3,complete,0.693949,0.814508,0.402998,0.724638,
+NeuMiss,horse_colic_survival,0,0,275,20,10.73,3,random30,0.704909,0.806567,0.408215,0.652174,
+NeuMiss,horse_colic_survival,0,0,275,20,10.73,3,random60,0.814587,0.745947,0.470065,0.652174,
+NeuMiss,horse_colic_survival,0,0,275,20,10.73,3,conditional30,0.735603,0.794164,0.421975,0.695652,
+NeuMiss,ljubljana_breast_cancer,0,0,228,9,15.79,2,complete,0.55481,0.670014,0.366899,0.775862,0.907048
+NeuMiss,ljubljana_breast_cancer,0,0,228,9,15.79,2,random30,0.554133,0.667145,0.364713,0.793103,0.885429
+NeuMiss,ljubljana_breast_cancer,0,0,228,9,15.79,2,random60,0.568901,0.662123,0.382366,0.741379,1.042995
+NeuMiss,ljubljana_breast_cancer,0,0,228,9,15.79,2,conditional30,0.589681,0.657102,0.400859,0.706897,0.582561
+NeuMiss,south_africa_coronary_heart_disease,0,0,369,9,21.35,2,complete,0.617901,0.656762,0.426008,0.612903,0.639255
+NeuMiss,south_africa_coronary_heart_disease,0,0,369,9,21.35,2,random30,0.653851,0.609631,0.453786,0.602151,0.408594
+NeuMiss,south_africa_coronary_heart_disease,0,0,369,9,21.35,2,random60,0.636219,0.604508,0.443372,0.666667,0.600316
+NeuMiss,south_africa_coronary_heart_disease,0,0,369,9,21.35,2,conditional30,0.642246,0.591189,0.447331,0.634409,0.488947
+NeuMiss,splice,0,0,2552,60,220.45,3,complete,0.092442,0.99765,0.048641,0.970219,
+NeuMiss,splice,0,0,2552,60,220.45,3,random30,0.23934,0.982577,0.131386,0.916928,
+NeuMiss,splice,0,0,2552,60,220.45,3,random60,0.484635,0.929846,0.286619,0.797806,
+NeuMiss,splice,0,0,2552,60,220.45,3,conditional30,0.257612,0.980328,0.15072,0.888715,
+NeuMiss,thyroid_discordant,0,0,2968,26,175.18,2,complete,0.048647,0.962266,0.025417,0.982503,1.361724
+NeuMiss,thyroid_discordant,0,0,2968,26,175.18,2,random30,0.063691,0.872549,0.029271,0.983849,1.122418
+NeuMiss,thyroid_discordant,0,0,2968,26,175.18,2,random60,0.073354,0.754332,0.030186,0.983849,1.082727
+NeuMiss,thyroid_discordant,0,0,2968,26,175.18,2,conditional30,0.058896,0.929321,0.028772,0.983849,1.181026
+Random forest,churn,0,0,3000,19,233.95,2,complete,0.17506,0.919401,0.073629,0.957333,0.96735
+Random forest,churn,0,0,3000,19,233.95,2,random30,0.259151,0.845687,0.140618,0.92,1.130152
+Random forest,churn,0,0,3000,19,233.95,2,random60,0.312348,0.791515,0.179628,0.896,1.142468
+Random forest,churn,0,0,3000,19,233.95,2,conditional30,0.23814,0.885708,0.132307,0.92,1.231204
+Random forest,coil_2000,0,0,3000,85,235.4,2,complete,0.199929,0.753123,0.104649,0.941333,1.085889
+Random forest,coil_2000,0,0,3000,85,235.4,2,random30,0.204006,0.739248,0.105417,0.941333,1.358742
+Random forest,coil_2000,0,0,3000,85,235.4,2,random60,0.208336,0.728013,0.106954,0.941333,1.594066
+Random forest,coil_2000,0,0,3000,85,235.4,2,conditional30,0.206102,0.71269,0.106065,0.941333,1.152479
+Random forest,credit_approval,0,0,552,15,32.1,2,complete,0.356322,0.934958,0.187891,0.898551,0.915736
+Random forest,credit_approval,0,0,552,15,32.1,2,random30,0.452523,0.881839,0.277439,0.804348,0.866856
+Random forest,credit_approval,0,0,552,15,32.1,2,random60,0.496441,0.842666,0.324705,0.753623,0.92131
+Random forest,credit_approval,0,0,552,15,32.1,2,conditional30,0.379222,0.918246,0.217661,0.869565,1.020294
+Random forest,credit_g,0,0,800,20,37.46,2,complete,0.535106,0.750893,0.352658,0.745,0.744649
+Random forest,credit_g,0,0,800,20,37.46,2,random30,0.547472,0.719405,0.371829,0.695,0.8282
+Random forest,credit_g,0,0,800,20,37.46,2,random60,0.574796,0.657262,0.398574,0.69,0.72234
+Random forest,credit_g,0,0,800,20,37.46,2,conditional30,0.547029,0.724643,0.369808,0.72,0.822
+Random forest,early_stage_diabetes_risk_prediction,0,0,200,16,13.0,2,complete,0.204724,0.973214,0.134948,0.901961,0.984541
+Random forest,early_stage_diabetes_risk_prediction,0,0,200,16,13.0,2,random30,0.298748,0.942857,0.185114,0.882353,1.021977
+Random forest,early_stage_diabetes_risk_prediction,0,0,200,16,13.0,2,random60,0.368588,0.885714,0.248833,0.784314,1.270437
+Random forest,early_stage_diabetes_risk_prediction,0,0,200,16,13.0,2,conditional30,0.312791,0.942857,0.206575,0.843137,0.903712
+Random forest,ecoli_proteins,0,0,261,6,25.25,5,complete,0.422377,0.959648,0.240637,0.863636,
+Random forest,ecoli_proteins,0,0,261,6,25.25,5,random30,0.607352,0.931404,0.330747,0.772727,
+Random forest,ecoli_proteins,0,0,261,6,25.25,5,random60,0.857808,0.873723,0.43711,0.69697,
+Random forest,ecoli_proteins,0,0,261,6,25.25,5,conditional30,0.548142,0.934384,0.292007,0.833333,
+Random forest,heart_disease_cleveland,0,0,242,13,19.11,2,complete,0.524796,0.852273,0.343366,0.754098,0.62684
+Random forest,heart_disease_cleveland,0,0,242,13,19.11,2,random30,0.527593,0.837662,0.357913,0.770492,0.775572
+Random forest,heart_disease_cleveland,0,0,242,13,19.11,2,random60,0.480678,0.853896,0.31719,0.770492,1.174763
+Random forest,heart_disease_cleveland,0,0,242,13,19.11,2,conditional30,0.443564,0.872294,0.279741,0.852459,0.975166
+Random forest,heart_disease_hungary,0,0,235,12,15.0,2,complete,0.33828,0.93985,0.207265,0.864407,1.669724
+Random forest,heart_disease_hungary,0,0,235,12,15.0,2,random30,0.401988,0.888471,0.250195,0.79661,1.282306
+Random forest,heart_disease_hungary,0,0,235,12,15.0,2,random60,0.422194,0.850877,0.263537,0.847458,1.287998
+Random forest,heart_disease_hungary,0,0,235,12,15.0,2,conditional30,0.376084,0.908521,0.216046,0.864407,1.407579
+Random forest,heart_disease_va_long_beach,0,0,160,12,15.35,2,complete,0.485466,0.803333,0.316934,0.75,2.544114
+Random forest,heart_disease_va_long_beach,0,0,160,12,15.35,2,random30,0.522372,0.703333,0.346894,0.8,1.264413
+Random forest,heart_disease_va_long_beach,0,0,160,12,15.35,2,random60,0.50467,0.816667,0.321322,0.775,2.480937
+Random forest,heart_disease_va_long_beach,0,0,160,12,15.35,2,conditional30,0.494189,0.773333,0.321398,0.75,1.899839
+Random forest,heart_failure_followup_survival,0,0,239,12,18.81,2,complete,0.283809,0.944801,0.171633,0.9,1.430234
+Random forest,heart_failure_followup_survival,0,0,239,12,18.81,2,random30,0.372495,0.903723,0.228665,0.85,1.565839
+Random forest,heart_failure_followup_survival,0,0,239,12,18.81,2,random60,0.48933,0.790757,0.319215,0.8,1.284366
+Random forest,heart_failure_followup_survival,0,0,239,12,18.81,2,conditional30,0.452002,0.843389,0.287832,0.766667,1.125922
+Random forest,hepatitis_survival_prediction,0,0,124,19,18.05,2,complete,0.379613,0.84,0.261771,0.774194,0.805283
+Random forest,hepatitis_survival_prediction,0,0,124,19,18.05,2,random30,0.401153,0.793333,0.256425,0.806452,0.816103
+Random forest,hepatitis_survival_prediction,0,0,124,19,18.05,2,random60,0.421301,0.79,0.262238,0.806452,0.755863
+Random forest,hepatitis_survival_prediction,0,0,124,19,18.05,2,conditional30,0.37112,0.856667,0.248276,0.806452,0.993077
+Random forest,horse_colic_survival,0,0,275,20,22.37,3,complete,0.653186,0.858425,0.379147,0.768116,
+Random forest,horse_colic_survival,0,0,275,20,22.37,3,random30,0.673963,0.866839,0.39131,0.695652,
+Random forest,horse_colic_survival,0,0,275,20,22.37,3,random60,0.838916,0.68778,0.47708,0.637681,
+Random forest,horse_colic_survival,0,0,275,20,22.37,3,conditional30,0.743155,0.78434,0.434234,0.652174,
+Random forest,ljubljana_breast_cancer,0,0,228,9,18.84,2,complete,0.547025,0.708752,0.367484,0.775862,1.139127
+Random forest,ljubljana_breast_cancer,0,0,228,9,18.84,2,random30,0.558879,0.682927,0.374072,0.741379,0.832051
+Random forest,ljubljana_breast_cancer,0,0,228,9,18.84,2,random60,0.581549,0.631994,0.392485,0.706897,0.877175
+Random forest,ljubljana_breast_cancer,0,0,228,9,18.84,2,conditional30,0.574798,0.652798,0.393989,0.741379,0.736657
+Random forest,south_africa_coronary_heart_disease,0,0,369,9,21.9,2,complete,0.645319,0.657275,0.430393,0.655914,0.445217
+Random forest,south_africa_coronary_heart_disease,0,0,369,9,21.9,2,random30,0.66954,0.620389,0.454063,0.623656,0.346735
+Random forest,south_africa_coronary_heart_disease,0,0,369,9,21.9,2,random60,0.62965,0.620389,0.438828,0.655914,0.593234
+Random forest,south_africa_coronary_heart_disease,0,0,369,9,21.9,2,conditional30,0.655619,0.610656,0.445358,0.645161,0.392838
+Random forest,splice,0,0,2552,60,233.44,3,complete,0.132612,0.993375,0.065303,0.962382,
+Random forest,splice,0,0,2552,60,233.44,3,random30,0.273876,0.976852,0.147221,0.894984,
+Random forest,splice,0,0,2552,60,233.44,3,random60,0.587555,0.897633,0.357215,0.719436,
+Random forest,splice,0,0,2552,60,233.44,3,conditional30,0.329703,0.96741,0.188801,0.871473,
+Random forest,thyroid_discordant,0,0,2968,26,72.77,2,complete,0.035718,0.984724,0.020456,0.985195,1.371992
+Random forest,thyroid_discordant,0,0,2968,26,72.77,2,random30,0.050992,0.915185,0.024362,0.983849,1.453105
+Random forest,thyroid_discordant,0,0,2968,26,72.77,2,random60,0.058875,0.929435,0.028222,0.983849,1.294896
+Random forest,thyroid_discordant,0,0,2968,26,72.77,2,conditional30,0.05008,0.924647,0.024728,0.982503,1.256826
+RealMLP,churn,0,0,3000,19,2332.41,2,complete,0.18064,0.912208,0.081973,0.950667,0.928667
+RealMLP,churn,0,0,3000,19,2332.41,2,random30,0.276993,0.837586,0.155881,0.898667,0.964777
+RealMLP,churn,0,0,3000,19,2332.41,2,random60,0.32589,0.764883,0.185944,0.893333,1.12221
+RealMLP,churn,0,0,3000,19,2332.41,2,conditional30,0.268338,0.859106,0.15219,0.905333,0.97826
+RealMLP,coil_2000,0,0,3000,85,4619.91,2,complete,0.203444,0.74295,0.105746,0.941333,0.879213
+RealMLP,coil_2000,0,0,3000,85,4619.91,2,random30,0.208514,0.701069,0.106177,0.941333,1.373491
+RealMLP,coil_2000,0,0,3000,85,4619.91,2,random60,0.213505,0.693085,0.107883,0.941333,1.93289
+RealMLP,coil_2000,0,0,3000,85,4619.91,2,conditional30,0.209866,0.675251,0.106127,0.941333,1.269816
+RealMLP,credit_approval,0,0,552,15,253.29,2,complete,0.295783,0.93911,0.178606,0.869565,1.086329
+RealMLP,credit_approval,0,0,552,15,253.29,2,random30,0.41992,0.885459,0.271077,0.775362,1.0036
+RealMLP,credit_approval,0,0,552,15,253.29,2,random60,0.487428,0.83862,0.322653,0.76087,1.048165
+RealMLP,credit_approval,0,0,552,15,253.29,2,conditional30,0.373328,0.909304,0.231941,0.833333,1.040555
+RealMLP,credit_g,0,0,800,20,412.19,2,complete,0.518625,0.761786,0.341746,0.755,0.822509
+RealMLP,credit_g,0,0,800,20,412.19,2,random30,0.580422,0.686786,0.391299,0.725,0.623534
+RealMLP,credit_g,0,0,800,20,412.19,2,random60,0.599549,0.632262,0.411863,0.69,0.556251
+RealMLP,credit_g,0,0,800,20,412.19,2,conditional30,0.548223,0.73,0.368165,0.73,0.774486
+RealMLP,early_stage_diabetes_risk_prediction,0,0,200,16,126.99,2,complete,0.17636,0.985714,0.10048,0.921569,2.901735
+RealMLP,early_stage_diabetes_risk_prediction,0,0,200,16,126.99,2,random30,0.3415,0.917857,0.236147,0.823529,0.870279
+RealMLP,early_stage_diabetes_risk_prediction,0,0,200,16,126.99,2,random60,0.447376,0.833929,0.306922,0.764706,0.852011
+RealMLP,early_stage_diabetes_risk_prediction,0,0,200,16,126.99,2,conditional30,0.311197,0.930357,0.213227,0.843137,1.059556
+RealMLP,ecoli_proteins,0,0,261,6,127.47,5,complete,0.466815,0.957451,0.247292,0.863636,
+RealMLP,ecoli_proteins,0,0,261,6,127.47,5,random30,0.619688,0.941305,0.330977,0.772727,
+RealMLP,ecoli_proteins,0,0,261,6,127.47,5,random60,0.840189,0.886541,0.42953,0.69697,
+RealMLP,ecoli_proteins,0,0,261,6,127.47,5,conditional30,0.573757,0.940145,0.305161,0.787879,
+RealMLP,heart_disease_cleveland,0,0,242,13,137.82,2,complete,0.514905,0.873377,0.303741,0.786885,0.630379
+RealMLP,heart_disease_cleveland,0,0,242,13,137.82,2,random30,0.491143,0.857143,0.314628,0.786885,0.879689
+RealMLP,heart_disease_cleveland,0,0,242,13,137.82,2,random60,0.462269,0.877706,0.304478,0.737705,1.705255
+RealMLP,heart_disease_cleveland,0,0,242,13,137.82,2,conditional30,0.471051,0.875541,0.277918,0.852459,0.842142
+RealMLP,heart_disease_hungary,0,0,235,12,157.54,2,complete,0.439139,0.914787,0.265121,0.915254,2.31349
+RealMLP,heart_disease_hungary,0,0,235,12,157.54,2,random30,0.421488,0.863409,0.233205,0.864407,0.864213
+RealMLP,heart_disease_hungary,0,0,235,12,157.54,2,random60,0.385329,0.902256,0.237117,0.847458,1.229584
+RealMLP,heart_disease_hungary,0,0,235,12,157.54,2,conditional30,0.350884,0.912281,0.209707,0.864407,1.077427
+RealMLP,heart_disease_va_long_beach,0,0,160,12,151.2,2,complete,0.508734,0.753333,0.339933,0.725,1.20637
+RealMLP,heart_disease_va_long_beach,0,0,160,12,151.2,2,random30,0.55065,0.72,0.366222,0.725,1.577759
+RealMLP,heart_disease_va_long_beach,0,0,160,12,151.2,2,random60,0.49237,0.77,0.310953,0.85,2.898336
+RealMLP,heart_disease_va_long_beach,0,0,160,12,151.2,2,conditional30,0.50066,0.793333,0.321976,0.825,3.397446
+RealMLP,heart_failure_followup_survival,0,0,239,12,106.71,2,complete,0.374087,0.898588,0.240538,0.816667,1.23569
+RealMLP,heart_failure_followup_survival,0,0,239,12,106.71,2,random30,0.370272,0.91656,0.225439,0.833333,2.157094
+RealMLP,heart_failure_followup_survival,0,0,239,12,106.71,2,random60,0.540813,0.71887,0.362837,0.733333,0.897857
+RealMLP,heart_failure_followup_survival,0,0,239,12,106.71,2,conditional30,0.40608,0.884467,0.262408,0.766667,1.540045
+RealMLP,hepatitis_survival_prediction,0,0,124,19,107.45,2,complete,0.461247,0.753333,0.314337,0.741935,0.645816
+RealMLP,hepatitis_survival_prediction,0,0,124,19,107.45,2,random30,0.417983,0.786667,0.278422,0.774194,0.801661
+RealMLP,hepatitis_survival_prediction,0,0,124,19,107.45,2,random60,0.465282,0.746667,0.306216,0.774194,0.618593
+RealMLP,hepatitis_survival_prediction,0,0,124,19,107.45,2,conditional30,0.455473,0.786667,0.308045,0.741935,0.601033
+RealMLP,horse_colic_survival,0,0,275,20,204.56,3,complete,0.676772,0.840055,0.399497,0.681159,
+RealMLP,horse_colic_survival,0,0,275,20,204.56,3,random30,0.718928,0.809949,0.41623,0.623188,
+RealMLP,horse_colic_survival,0,0,275,20,204.56,3,random60,0.854905,0.717052,0.492892,0.666667,
+RealMLP,horse_colic_survival,0,0,275,20,204.56,3,conditional30,0.785843,0.746077,0.448754,0.637681,
+RealMLP,ljubljana_breast_cancer,0,0,228,9,96.83,2,complete,0.579968,0.638451,0.388213,0.724138,0.699001
+RealMLP,ljubljana_breast_cancer,0,0,228,9,96.83,2,random30,0.600787,0.631277,0.408698,0.724138,0.515093
+RealMLP,ljubljana_breast_cancer,0,0,228,9,96.83,2,random60,0.610776,0.550215,0.41884,0.724138,0.456066
+RealMLP,ljubljana_breast_cancer,0,0,228,9,96.83,2,conditional30,0.607626,0.595409,0.425831,0.672414,0.472289
+RealMLP,south_africa_coronary_heart_disease,0,0,369,9,292.16,2,complete,0.604926,0.71209,0.40151,0.677419,0.570735
+RealMLP,south_africa_coronary_heart_disease,0,0,369,9,292.16,2,random30,0.637302,0.650615,0.431141,0.645161,0.499751
+RealMLP,south_africa_coronary_heart_disease,0,0,369,9,292.16,2,random60,0.626336,0.625,0.433658,0.677419,0.701113
+RealMLP,south_africa_coronary_heart_disease,0,0,369,9,292.16,2,conditional30,0.65061,0.608607,0.439103,0.698925,0.412256
+RealMLP,splice,0,0,2552,60,2303.35,3,complete,0.097304,0.99785,0.050303,0.970219,
+RealMLP,splice,0,0,2552,60,2303.35,3,random30,0.230603,0.984002,0.127087,0.915361,
+RealMLP,splice,0,0,2552,60,2303.35,3,random60,0.468574,0.935556,0.276594,0.786834,
+RealMLP,splice,0,0,2552,60,2303.35,3,conditional30,0.233253,0.985329,0.131081,0.901254,
+RealMLP,thyroid_discordant,0,0,2968,26,2321.31,2,complete,0.038548,0.98404,0.022037,0.986541,0.961707
+RealMLP,thyroid_discordant,0,0,2968,26,2321.31,2,random30,0.046383,0.94813,0.023008,0.983849,1.615148
+RealMLP,thyroid_discordant,0,0,2968,26,2321.31,2,random60,0.070271,0.804036,0.029841,0.983849,1.020923
+RealMLP,thyroid_discordant,0,0,2968,26,2321.31,2,conditional30,0.050627,0.94585,0.026091,0.983849,1.362104
+TabICL,churn,0,0,3000,19,82.05,2,complete,0.140885,0.943162,0.070161,0.957333,0.894838
+TabICL,churn,0,0,3000,19,82.05,2,random30,0.271414,0.846215,0.150664,0.912,0.993758
+TabICL,churn,0,0,3000,19,82.05,2,random60,0.326023,0.786447,0.188491,0.889333,1.183983
+TabICL,churn,0,0,3000,19,82.05,2,conditional30,0.250077,0.872334,0.13936,0.917333,1.034121
+TabICL,coil_2000,0,0,3000,85,154.14,2,complete,0.203843,0.747843,0.106476,0.941333,0.846579
+TabICL,coil_2000,0,0,3000,85,154.14,2,random30,0.20177,0.742693,0.10444,0.941333,1.037229
+TabICL,coil_2000,0,0,3000,85,154.14,2,random60,0.203096,0.75309,0.105473,0.941333,1.474931
+TabICL,coil_2000,0,0,3000,85,154.14,2,conditional30,0.20466,0.722219,0.105553,0.941333,0.974578
+TabICL,credit_approval,0,0,552,15,13.15,2,complete,0.298083,0.937407,0.179774,0.862319,0.960287
+TabICL,credit_approval,0,0,552,15,13.15,2,random30,0.436963,0.884607,0.277765,0.811594,0.933204
+TabICL,credit_approval,0,0,552,15,13.15,2,random60,0.501523,0.827124,0.333658,0.746377,0.903807
+TabICL,credit_approval,0,0,552,15,13.15,2,conditional30,0.391875,0.901852,0.234514,0.833333,0.928875
+TabICL,credit_g,0,0,800,20,27.09,2,complete,0.530928,0.76381,0.343755,0.76,0.689623
+TabICL,credit_g,0,0,800,20,27.09,2,random30,0.577359,0.700595,0.393615,0.7,0.602893
+TabICL,credit_g,0,0,800,20,27.09,2,random60,0.610549,0.625357,0.423897,0.67,0.487372
+TabICL,credit_g,0,0,800,20,27.09,2,conditional30,0.553253,0.727381,0.371753,0.69,0.67619
+TabICL,early_stage_diabetes_risk_prediction,0,0,200,16,7.36,2,complete,0.144929,0.992857,0.085239,0.960784,4.071659
+TabICL,early_stage_diabetes_risk_prediction,0,0,200,16,7.36,2,random30,0.317215,0.932143,0.203116,0.862745,1.173415
+TabICL,early_stage_diabetes_risk_prediction,0,0,200,16,7.36,2,random60,0.45586,0.844643,0.304316,0.784314,1.027662
+TabICL,early_stage_diabetes_risk_prediction,0,0,200,16,7.36,2,conditional30,0.31779,0.930357,0.210947,0.843137,1.170003
+TabICL,ecoli_proteins,0,0,261,6,6.42,5,complete,0.370757,0.964282,0.196099,0.863636,
+TabICL,ecoli_proteins,0,0,261,6,6.42,5,random30,0.590297,0.939536,0.320217,0.787879,
+TabICL,ecoli_proteins,0,0,261,6,6.42,5,random60,0.901937,0.864434,0.463954,0.681818,
+TabICL,ecoli_proteins,0,0,261,6,6.42,5,conditional30,0.535849,0.953873,0.269057,0.787879,
+TabICL,heart_disease_cleveland,0,0,242,13,7.08,2,complete,0.492789,0.885281,0.301509,0.786885,0.662815
+TabICL,heart_disease_cleveland,0,0,242,13,7.08,2,random30,0.503609,0.857143,0.325644,0.819672,0.801292
+TabICL,heart_disease_cleveland,0,0,242,13,7.08,2,random60,0.463305,0.91342,0.307193,0.770492,1.626544
+TabICL,heart_disease_cleveland,0,0,242,13,7.08,2,conditional30,0.425169,0.891775,0.255977,0.852459,1.060922
+TabICL,heart_disease_hungary,0,0,235,12,5.9,2,complete,0.297738,0.946115,0.175009,0.915254,1.485348
+TabICL,heart_disease_hungary,0,0,235,12,5.9,2,random30,0.371223,0.884712,0.22838,0.881356,1.303709
+TabICL,heart_disease_hungary,0,0,235,12,5.9,2,random60,0.431376,0.874687,0.275049,0.830508,1.525059
+TabICL,heart_disease_hungary,0,0,235,12,5.9,2,conditional30,0.330542,0.929825,0.187679,0.864407,1.537567
+TabICL,heart_disease_va_long_beach,0,0,160,12,3.83,2,complete,0.42617,0.843333,0.277862,0.775,1.807627
+TabICL,heart_disease_va_long_beach,0,0,160,12,3.83,2,random30,0.544715,0.623333,0.362407,0.75,1.056878
+TabICL,heart_disease_va_long_beach,0,0,160,12,3.83,2,random60,0.572967,0.566667,0.379251,0.75,0.203811
+TabICL,heart_disease_va_long_beach,0,0,160,12,3.83,2,conditional30,0.519607,0.686667,0.336825,0.75,1.633152
+TabICL,heart_failure_followup_survival,0,0,239,12,8.42,2,complete,0.23577,0.974326,0.140582,0.9,2.008012
+TabICL,heart_failure_followup_survival,0,0,239,12,8.42,2,random30,0.39642,0.870347,0.243633,0.816667,1.103129
+TabICL,heart_failure_followup_survival,0,0,239,12,8.42,2,random60,0.475997,0.817715,0.309498,0.783333,0.94924
+TabICL,heart_failure_followup_survival,0,0,239,12,8.42,2,conditional30,0.430895,0.867779,0.279852,0.8,0.968052
+TabICL,hepatitis_survival_prediction,0,0,124,19,5.65,2,complete,0.432074,0.8,0.301823,0.774194,0.567339
+TabICL,hepatitis_survival_prediction,0,0,124,19,5.65,2,random30,0.382594,0.806667,0.250902,0.806452,0.996015
+TabICL,hepatitis_survival_prediction,0,0,124,19,5.65,2,random60,0.38298,0.853333,0.244294,0.83871,1.228182
+TabICL,hepatitis_survival_prediction,0,0,124,19,5.65,2,conditional30,0.38497,0.84,0.257716,0.741935,0.880365
+TabICL,horse_colic_survival,0,0,275,20,11.92,3,complete,0.611552,0.874574,0.366854,0.73913,
+TabICL,horse_colic_survival,0,0,275,20,11.92,3,random30,0.693302,0.866564,0.407849,0.652174,
+TabICL,horse_colic_survival,0,0,275,20,11.92,3,random60,0.78824,0.757452,0.463533,0.623188,
+TabICL,horse_colic_survival,0,0,275,20,11.92,3,conditional30,0.757178,0.796191,0.442176,0.666667,
+TabICL,ljubljana_breast_cancer,0,0,228,9,4.33,2,complete,0.563028,0.697274,0.368223,0.775862,0.710492
+TabICL,ljubljana_breast_cancer,0,0,228,9,4.33,2,random30,0.537478,0.713056,0.35574,0.741379,0.884235
+TabICL,ljubljana_breast_cancer,0,0,228,9,4.33,2,random60,0.606579,0.580344,0.410683,0.724138,0.548778
+TabICL,ljubljana_breast_cancer,0,0,228,9,4.33,2,conditional30,0.586786,0.687231,0.405218,0.672414,0.611108
+TabICL,south_africa_coronary_heart_disease,0,0,369,9,10.37,2,complete,0.619853,0.683402,0.419307,0.645161,0.539157
+TabICL,south_africa_coronary_heart_disease,0,0,369,9,10.37,2,random30,0.675815,0.629098,0.457168,0.612903,0.342734
+TabICL,south_africa_coronary_heart_disease,0,0,369,9,10.37,2,random60,0.629529,0.632172,0.439775,0.623656,0.583629
+TabICL,south_africa_coronary_heart_disease,0,0,369,9,10.37,2,conditional30,0.682373,0.592213,0.468262,0.591398,0.284397
+TabICL,splice,0,0,2552,60,139.18,3,complete,0.065293,0.998493,0.034427,0.978056,
+TabICL,splice,0,0,2552,60,139.18,3,random30,0.179491,0.989623,0.096644,0.937304,
+TabICL,splice,0,0,2552,60,139.18,3,random60,0.430123,0.943847,0.257755,0.805643,
+TabICL,splice,0,0,2552,60,139.18,3,conditional30,0.199162,0.987836,0.117641,0.920063,
+TabICL,thyroid_discordant,0,0,2968,26,106.1,2,complete,0.021238,0.996466,0.012506,0.991925,1.394648
+TabICL,thyroid_discordant,0,0,2968,26,106.1,2,random30,0.058804,0.886343,0.027054,0.983849,1.19963
+TabICL,thyroid_discordant,0,0,2968,26,106.1,2,random60,0.065807,0.870839,0.029356,0.983849,1.393045
+TabICL,thyroid_discordant,0,0,2968,26,106.1,2,conditional30,0.056192,0.928865,0.027385,0.982503,1.13095
+Weighted naive Bayes,churn,0,0,3000,19,10.37,2,complete,0.276464,0.891832,0.162505,0.890667,1.022264
+Weighted naive Bayes,churn,0,0,3000,19,10.37,2,random30,0.325072,0.813679,0.192113,0.872,0.940373
+Weighted naive Bayes,churn,0,0,3000,19,10.37,2,random60,0.348656,0.770289,0.208235,0.862667,0.976214
+Weighted naive Bayes,churn,0,0,3000,19,10.37,2,conditional30,0.311235,0.84349,0.189973,0.865333,0.99929
+Weighted naive Bayes,coil_2000,0,0,3000,85,17.0,2,complete,0.226264,0.715652,0.119436,0.936,0.563698
+Weighted naive Bayes,coil_2000,0,0,3000,85,17.0,2,random30,0.21826,0.700393,0.113607,0.94,0.614867
+Weighted naive Bayes,coil_2000,0,0,3000,85,17.0,2,random60,0.2158,0.688578,0.109317,0.941333,0.871901
+Weighted naive Bayes,coil_2000,0,0,3000,85,17.0,2,conditional30,0.231177,0.642609,0.117878,0.934667,0.445868
+Weighted naive Bayes,credit_approval,0,0,552,15,1.98,2,complete,0.340342,0.924207,0.211768,0.84058,1.053112
+Weighted naive Bayes,credit_approval,0,0,552,15,1.98,2,random30,0.441317,0.875027,0.288982,0.804348,0.889051
+Weighted naive Bayes,credit_approval,0,0,552,15,1.98,2,random60,0.454088,0.866511,0.298754,0.775362,1.274224
+Weighted naive Bayes,credit_approval,0,0,552,15,1.98,2,conditional30,0.396214,0.896317,0.245456,0.833333,0.967154
+Weighted naive Bayes,credit_g,0,0,800,20,2.42,2,complete,0.534226,0.753929,0.355735,0.745,0.78586
+Weighted naive Bayes,credit_g,0,0,800,20,2.42,2,random30,0.571467,0.697976,0.389464,0.705,0.66496
+Weighted naive Bayes,credit_g,0,0,800,20,2.42,2,random60,0.592317,0.65619,0.408081,0.675,0.626012
+Weighted naive Bayes,credit_g,0,0,800,20,2.42,2,conditional30,0.545513,0.731786,0.370587,0.71,0.786303
+Weighted naive Bayes,early_stage_diabetes_risk_prediction,0,0,200,16,0.4,2,complete,0.309707,0.926786,0.206029,0.823529,1.065845
+Weighted naive Bayes,early_stage_diabetes_risk_prediction,0,0,200,16,0.4,2,random30,0.337661,0.926786,0.227827,0.823529,0.869563
+Weighted naive Bayes,early_stage_diabetes_risk_prediction,0,0,200,16,0.4,2,random60,0.413311,0.869643,0.277431,0.764706,0.942294
+Weighted naive Bayes,early_stage_diabetes_risk_prediction,0,0,200,16,0.4,2,conditional30,0.382094,0.910714,0.267398,0.803922,0.744906
+Weighted naive Bayes,ecoli_proteins,0,0,261,6,0.53,5,complete,0.372311,0.971723,0.224629,0.848485,
+Weighted naive Bayes,ecoli_proteins,0,0,261,6,0.53,5,random30,0.571887,0.94288,0.333709,0.742424,
+Weighted naive Bayes,ecoli_proteins,0,0,261,6,0.53,5,random60,0.817517,0.889818,0.436461,0.69697,
+Weighted naive Bayes,ecoli_proteins,0,0,261,6,0.53,5,conditional30,0.505986,0.952226,0.289304,0.80303,
+Weighted naive Bayes,heart_disease_cleveland,0,0,242,13,0.76,2,complete,0.46381,0.88961,0.295761,0.786885,0.78828
+Weighted naive Bayes,heart_disease_cleveland,0,0,242,13,0.76,2,random30,0.498503,0.847403,0.328982,0.770492,0.905192
+Weighted naive Bayes,heart_disease_cleveland,0,0,242,13,0.76,2,random60,0.469517,0.874459,0.305992,0.754098,1.607313
+Weighted naive Bayes,heart_disease_cleveland,0,0,242,13,0.76,2,conditional30,0.444534,0.882035,0.274076,0.836066,1.075442
+Weighted naive Bayes,heart_disease_hungary,0,0,235,12,0.48,2,complete,0.340533,0.926065,0.20375,0.864407,1.558707
+Weighted naive Bayes,heart_disease_hungary,0,0,235,12,0.48,2,random30,0.374368,0.888471,0.226709,0.847458,1.232182
+Weighted naive Bayes,heart_disease_hungary,0,0,235,12,0.48,2,random60,0.442157,0.882206,0.274166,0.830508,1.746712
+Weighted naive Bayes,heart_disease_hungary,0,0,235,12,0.48,2,conditional30,0.373987,0.890977,0.230348,0.830508,1.372384
+Weighted naive Bayes,heart_disease_va_long_beach,0,0,160,12,0.47,2,complete,0.506992,0.866667,0.32644,0.825,5.293901
+Weighted naive Bayes,heart_disease_va_long_beach,0,0,160,12,0.47,2,random30,0.52551,0.81,0.341881,0.825,3.308169
+Weighted naive Bayes,heart_disease_va_long_beach,0,0,160,12,0.47,2,random60,0.523733,0.836667,0.339276,0.8,4.502804
+Weighted naive Bayes,heart_disease_va_long_beach,0,0,160,12,0.47,2,conditional30,0.551062,0.73,0.368109,0.725,2.086287
+Weighted naive Bayes,heart_failure_followup_survival,0,0,239,12,0.61,2,complete,0.37056,0.893453,0.229898,0.816667,1.26025
+Weighted naive Bayes,heart_failure_followup_survival,0,0,239,12,0.61,2,random30,0.381211,0.897304,0.237657,0.833333,1.75791
+Weighted naive Bayes,heart_failure_followup_survival,0,0,239,12,0.61,2,random60,0.517229,0.759949,0.346986,0.766667,1.117171
+Weighted naive Bayes,heart_failure_followup_survival,0,0,239,12,0.61,2,conditional30,0.460376,0.816431,0.301933,0.783333,1.105741
+Weighted naive Bayes,hepatitis_survival_prediction,0,0,124,19,0.6,2,complete,0.367853,0.846667,0.243743,0.83871,0.886709
+Weighted naive Bayes,hepatitis_survival_prediction,0,0,124,19,0.6,2,random30,0.424421,0.793333,0.256985,0.83871,0.715168
+Weighted naive Bayes,hepatitis_survival_prediction,0,0,124,19,0.6,2,random60,0.365144,0.813333,0.213125,0.903226,1.234706
+Weighted naive Bayes,hepatitis_survival_prediction,0,0,124,19,0.6,2,conditional30,0.380086,0.846667,0.251287,0.774194,0.883601
+Weighted naive Bayes,horse_colic_survival,0,0,275,20,0.98,3,complete,0.65929,0.876515,0.378086,0.724638,
+Weighted naive Bayes,horse_colic_survival,0,0,275,20,0.98,3,random30,0.69318,0.842389,0.396819,0.710145,
+Weighted naive Bayes,horse_colic_survival,0,0,275,20,0.98,3,random60,0.810857,0.749785,0.468787,0.681159,
+Weighted naive Bayes,horse_colic_survival,0,0,275,20,0.98,3,conditional30,0.715755,0.799929,0.413545,0.695652,
+Weighted naive Bayes,ljubljana_breast_cancer,0,0,228,9,0.53,2,complete,0.556385,0.721664,0.375677,0.741379,1.401014
+Weighted naive Bayes,ljubljana_breast_cancer,0,0,228,9,0.53,2,random30,0.552677,0.682927,0.368555,0.793103,1.091267
+Weighted naive Bayes,ljubljana_breast_cancer,0,0,228,9,0.53,2,random60,0.5722,0.667862,0.386247,0.706897,1.608363
+Weighted naive Bayes,ljubljana_breast_cancer,0,0,228,9,0.53,2,conditional30,0.574618,0.670014,0.394292,0.655172,0.836834
+Weighted naive Bayes,south_africa_coronary_heart_disease,0,0,369,9,0.49,2,complete,0.609456,0.685195,0.413819,0.634409,0.646465
+Weighted naive Bayes,south_africa_coronary_heart_disease,0,0,369,9,0.49,2,random30,0.659995,0.645492,0.446963,0.655914,0.406259
+Weighted naive Bayes,south_africa_coronary_heart_disease,0,0,369,9,0.49,2,random60,0.620153,0.629611,0.430662,0.666667,0.70791
+Weighted naive Bayes,south_africa_coronary_heart_disease,0,0,369,9,0.49,2,conditional30,0.65276,0.620902,0.450256,0.645161,0.431483
+Weighted naive Bayes,splice,0,0,2552,60,31.87,3,complete,0.105725,0.996656,0.055412,0.962382,
+Weighted naive Bayes,splice,0,0,2552,60,31.87,3,random30,0.201004,0.988389,0.109703,0.9279,
+Weighted naive Bayes,splice,0,0,2552,60,31.87,3,random60,0.439631,0.943346,0.261724,0.808777,
+Weighted naive Bayes,splice,0,0,2552,60,31.87,3,conditional30,0.224694,0.985834,0.129329,0.905956,
+Weighted naive Bayes,thyroid_discordant,0,0,2968,26,6.63,2,complete,0.044939,0.951778,0.023601,0.983849,1.368738
+Weighted naive Bayes,thyroid_discordant,0,0,2968,26,6.63,2,random30,0.053857,0.946876,0.027631,0.983849,1.477006
+Weighted naive Bayes,thyroid_discordant,0,0,2968,26,6.63,2,random60,0.066216,0.832535,0.028809,0.983849,1.340283
+Weighted naive Bayes,thyroid_discordant,0,0,2968,26,6.63,2,conditional30,0.053488,0.94699,0.027501,0.983849,1.456655
+XGBoost,churn,0,0,3000,19,20.67,2,complete,0.152526,0.932366,0.074463,0.957333,1.047606
+XGBoost,churn,0,0,3000,19,20.67,2,random30,0.250937,0.864467,0.137354,0.918667,1.182805
+XGBoost,churn,0,0,3000,19,20.67,2,random60,0.316228,0.789347,0.182414,0.893333,1.217504
+XGBoost,churn,0,0,3000,19,20.67,2,conditional30,0.240888,0.887378,0.134321,0.92,1.208106
+XGBoost,coil_2000,0,0,3000,85,16.27,2,complete,0.201311,0.751143,0.104967,0.941333,1.046368
+XGBoost,coil_2000,0,0,3000,85,16.27,2,random30,0.20416,0.729945,0.10517,0.941333,1.155504
+XGBoost,coil_2000,0,0,3000,85,16.27,2,random60,0.209698,0.729108,0.107172,0.941333,1.604934
+XGBoost,coil_2000,0,0,3000,85,16.27,2,conditional30,0.206667,0.711982,0.106139,0.941333,1.110653
+XGBoost,credit_approval,0,0,552,15,6.08,2,complete,0.318259,0.930488,0.19557,0.847826,0.981718
+XGBoost,credit_approval,0,0,552,15,6.08,2,random30,0.431554,0.882904,0.27875,0.797101,0.911594
+XGBoost,credit_approval,0,0,552,15,6.08,2,random60,0.463614,0.85544,0.307104,0.768116,1.15725
+XGBoost,credit_approval,0,0,552,15,6.08,2,conditional30,0.355544,0.919097,0.211903,0.855072,1.159278
+XGBoost,credit_g,0,0,800,20,5.12,2,complete,0.516622,0.765,0.340022,0.75,0.85278
+XGBoost,credit_g,0,0,800,20,5.12,2,random30,0.561708,0.70381,0.382346,0.71,0.74162
+XGBoost,credit_g,0,0,800,20,5.12,2,random60,0.577402,0.654286,0.397233,0.69,0.766599
+XGBoost,credit_g,0,0,800,20,5.12,2,conditional30,0.547701,0.721786,0.371103,0.725,0.842115
+XGBoost,early_stage_diabetes_risk_prediction,0,0,200,16,2.08,2,complete,0.223686,0.964286,0.149928,0.882353,0.954799
+XGBoost,early_stage_diabetes_risk_prediction,0,0,200,16,2.08,2,random30,0.342934,0.923214,0.223756,0.843137,0.858469
+XGBoost,early_stage_diabetes_risk_prediction,0,0,200,16,2.08,2,random60,0.396123,0.876786,0.272726,0.764706,0.963262
+XGBoost,early_stage_diabetes_risk_prediction,0,0,200,16,2.08,2,conditional30,0.317163,0.941071,0.211977,0.823529,0.902272
+XGBoost,ecoli_proteins,0,0,261,6,8.81,5,complete,0.532339,0.938971,0.264976,0.848485,
+XGBoost,ecoli_proteins,0,0,261,6,8.81,5,random30,0.571488,0.943326,0.326371,0.772727,
+XGBoost,ecoli_proteins,0,0,261,6,8.81,5,random60,0.849329,0.883406,0.43883,0.69697,
+XGBoost,ecoli_proteins,0,0,261,6,8.81,5,conditional30,0.560697,0.939137,0.290202,0.848485,
+XGBoost,heart_disease_cleveland,0,0,242,13,3.4,2,complete,0.52323,0.869048,0.329769,0.770492,0.643708
+XGBoost,heart_disease_cleveland,0,0,242,13,3.4,2,random30,0.526862,0.832251,0.351316,0.737705,0.813515
+XGBoost,heart_disease_cleveland,0,0,242,13,3.4,2,random60,0.471028,0.867424,0.305251,0.786885,1.420819
+XGBoost,heart_disease_cleveland,0,0,242,13,3.4,2,conditional30,0.459187,0.872294,0.289193,0.786885,0.96849
+XGBoost,heart_disease_hungary,0,0,235,12,2.37,2,complete,0.369864,0.904762,0.225835,0.864407,1.348121
+XGBoost,heart_disease_hungary,0,0,235,12,2.37,2,random30,0.38258,0.897243,0.2363,0.864407,1.373066
+XGBoost,heart_disease_hungary,0,0,235,12,2.37,2,random60,0.418902,0.892231,0.259395,0.813559,1.732686
+XGBoost,heart_disease_hungary,0,0,235,12,2.37,2,conditional30,0.353986,0.908521,0.212156,0.847458,1.458402
+XGBoost,heart_disease_va_long_beach,0,0,160,12,2.03,2,complete,0.492568,0.81,0.321317,0.725,2.64255
+XGBoost,heart_disease_va_long_beach,0,0,160,12,2.03,2,random30,0.527679,0.706667,0.347157,0.725,1.594277
+XGBoost,heart_disease_va_long_beach,0,0,160,12,2.03,2,random60,0.507617,0.821667,0.328571,0.75,5.295768
+XGBoost,heart_disease_va_long_beach,0,0,160,12,2.03,2,conditional30,0.513485,0.786667,0.335595,0.75,2.209351
+XGBoost,heart_failure_followup_survival,0,0,239,12,3.04,2,complete,0.301245,0.956354,0.179727,0.9,1.87443
+XGBoost,heart_failure_followup_survival,0,0,239,12,3.04,2,random30,0.364993,0.920411,0.22217,0.866667,1.702942
+XGBoost,heart_failure_followup_survival,0,0,239,12,3.04,2,random60,0.495778,0.775353,0.329439,0.75,1.467257
+XGBoost,heart_failure_followup_survival,0,0,239,12,3.04,2,conditional30,0.433387,0.848524,0.277863,0.816667,1.230463
+XGBoost,hepatitis_survival_prediction,0,0,124,19,3.14,2,complete,0.398558,0.866667,0.276641,0.741935,0.717733
+XGBoost,hepatitis_survival_prediction,0,0,124,19,3.14,2,random30,0.463901,0.713333,0.297914,0.774194,0.633923
+XGBoost,hepatitis_survival_prediction,0,0,124,19,3.14,2,random60,0.442905,0.746667,0.291413,0.806452,0.946972
+XGBoost,hepatitis_survival_prediction,0,0,124,19,3.14,2,conditional30,0.445485,0.786667,0.296517,0.709677,0.751516
+XGBoost,horse_colic_survival,0,0,275,20,6.48,3,complete,0.689582,0.841699,0.413033,0.637681,
+XGBoost,horse_colic_survival,0,0,275,20,6.48,3,random30,0.72969,0.817456,0.426691,0.666667,
+XGBoost,horse_colic_survival,0,0,275,20,6.48,3,random60,0.830998,0.713588,0.487278,0.637681,
+XGBoost,horse_colic_survival,0,0,275,20,6.48,3,conditional30,0.773068,0.763285,0.453285,0.666667,
+XGBoost,ljubljana_breast_cancer,0,0,228,9,2.67,2,complete,0.540921,0.730273,0.359181,0.758621,1.422491
+XGBoost,ljubljana_breast_cancer,0,0,228,9,2.67,2,random30,0.544129,0.697274,0.360481,0.793103,1.251973
+XGBoost,ljubljana_breast_cancer,0,0,228,9,2.67,2,random60,0.566529,0.684362,0.381444,0.741379,1.550017
+XGBoost,ljubljana_breast_cancer,0,0,228,9,2.67,2,conditional30,0.572978,0.667145,0.389534,0.724138,0.945909
+XGBoost,south_africa_coronary_heart_disease,0,0,369,9,4.11,2,complete,0.625206,0.646516,0.42859,0.677419,0.616776
+XGBoost,south_africa_coronary_heart_disease,0,0,369,9,4.11,2,random30,0.644734,0.617316,0.446497,0.623656,0.47775
+XGBoost,south_africa_coronary_heart_disease,0,0,369,9,4.11,2,random60,0.62672,0.598361,0.436726,0.677419,0.787243
+XGBoost,south_africa_coronary_heart_disease,0,0,369,9,4.11,2,conditional30,0.642571,0.594775,0.445834,0.655914,0.49849
+XGBoost,splice,0,0,2552,60,28.33,3,complete,0.093601,0.996943,0.047447,0.970219,
+XGBoost,splice,0,0,2552,60,28.33,3,random30,0.193386,0.987944,0.106505,0.934169,
+XGBoost,splice,0,0,2552,60,28.33,3,random60,0.44977,0.940795,0.268955,0.808777,
+XGBoost,splice,0,0,2552,60,28.33,3,conditional30,0.224017,0.984896,0.131211,0.902821,
+XGBoost,thyroid_discordant,0,0,2968,26,12.3,2,complete,0.031082,0.984724,0.015286,0.990579,1.208613
+XGBoost,thyroid_discordant,0,0,2968,26,12.3,2,random30,0.046268,0.936275,0.022006,0.986541,1.554777
+XGBoost,thyroid_discordant,0,0,2968,26,12.3,2,random60,0.056506,0.940948,0.02656,0.985195,1.521557
+XGBoost,thyroid_discordant,0,0,2968,26,12.3,2,conditional30,0.045899,0.927839,0.022303,0.986541,1.299881

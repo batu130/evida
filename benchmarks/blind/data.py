@@ -119,6 +119,6 @@ if __name__ == "__main__":  # loading check: sizes only, no method is run
     for name in listed().index:
         try:
             X, y = load(name)
-            print(name, "rows", len(X), "features", X.shape[1], "nominal", len(nominal(X)), "classes", int(y.max()) + 1, "missing %.3f" % X.isna().mean().mean(), flush=True)
+            print(name, "rows", len(X), "features", X.shape[1], "nominal", sum(isinstance(t, pd.CategoricalDtype) for t in X.dtypes), "classes", int(y.max()) + 1, "missing %.3f" % X.isna().mean().mean(), flush=True)
         except Exception as e:
             print("FAILED", name, repr(e)[:300], flush=True)

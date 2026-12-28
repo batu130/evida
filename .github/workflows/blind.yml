@@ -10,7 +10,7 @@ on:
         default: demo
       groups:
         description: groups of methods, as a JSON list
-        default: '["evida classic neumiss dnamite", "ebm", "realmlp", "tabicl", "mgam"]'
+        default: '["evida classic neumiss", "ebm", "realmlp", "dnamite", "tabicl", "mgam"]'
 permissions:
   contents: read
 jobs:
@@ -65,7 +65,7 @@ jobs:
           OMP_NUM_THREADS: ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '4' || '1' }}
         run: |
           python -c "import evida; assert evida.BACKEND == 'c'"
-          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || '4' }} ${{ inputs.stage == 'used' && '--first 1' || '' }}
+          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || contains(fromJSON('["realmlp", "dnamite"]'), matrix.group) && '5' || '4' }} ${{ inputs.stage == 'used' && '--first 1' || '' }}
       - uses: actions/cache/save@v6
         if: always()
         with:

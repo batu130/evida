@@ -46,7 +46,7 @@ EVIDA is fitted once, to the training rows as published. The rivals are fitted t
 
 **RealMLP.** The authors' package with its tuned defaults or one of five draws from the authors' search space, without label smoothing, best epoch by cross-entropy; the final model is the average of five starts; medians and indicators for missing numbers.
 
-**Two-class rivals (secondary).** M-GAM (authors' solver) and DNAMite (authors' package) are run on the sets with two classes. M-GAM is left out where its 0/1 design would need more than 9 GB.
+**Two-class rivals (secondary).** M-GAM (authors' solver) and DNAMite (authors' package, as a purely additive model: its pairs of features would multiply its time by about ten) are run on the sets with two classes. M-GAM is left out where its 0/1 design would need more than 9 GB.
 
 **Pretrained models (secondary).** TabICL v2 and TabPFN 3.5 (main weights `tabpfn-v3.5-20260909`), without tuning. For incomplete persons their context holds every training row once, a random third each as published, with 30% and with 60% hidden.
 

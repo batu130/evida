@@ -204,17 +204,31 @@ def neumiss(K, copies, **a):
     return NeuMiss(K, copies, **a)
 
 
-class DNAMite:
-    """DNAMite (Van Ness and Udell), a neural additive model with a bin of its own for missing values; two classes."""
+class Writable(pd.DataFrame):
+    """DNAMite 1.0.8 writes into DataFrame.values, which is read-only from pandas 3 on."""
 
-    def __init__(self, K, copies, learning_rate, num_pairs, starts=1):
+    @property
+    def _constructor(self):
+        return Writable
+
+    @property
+    def values(self):
+        return super().values.copy()
+
+
+class DNAMite:
+    """DNAMite (Van Ness and Udell), a neural additive model with a bin of its own for missing values; two classes.
+
+    Without pairs of features, which multiply its time by about ten."""
+
+    def __init__(self, K, copies, learning_rate, starts=1):
         if K != 2:
             raise ValueError("the classifier of DNAMite handles two classes")
-        self.copies, self.a = copies, dict(learning_rate=learning_rate, num_pairs=num_pairs, n_val_splits=starts, random_state=0)
+        self.copies, self.a = copies, dict(learning_rate=learning_rate, n_val_splits=starts, random_state=0)
 
     @staticmethod
     def _names(X):
-        return X.assign(**{c: X[c].astype(object).where(X[c].notna(), np.nan) for c in nominal(X)})
+        return Writable(X.assign(**{c: X[c].astype(object).where(X[c].notna(), np.nan) for c in nominal(X)}))
 
     def fit(self, X, y):
         import dnamite.models.base_model as base
@@ -228,8 +242,7 @@ class DNAMite:
             return D[~v], D[v], t[~v], t[v]
 
         base.train_test_split = by_row
-        a = dict(self.a, num_pairs=min(self.a["num_pairs"], X.shape[1] * (X.shape[1] - 1) // 2))
-        self.model = DNAMiteBinaryClassifier(**a)
+        self.model = DNAMiteBinaryClassifier(**self.a)
         self.model.fit(self._names(X), y)
         return self
 
@@ -365,7 +378,7 @@ METHODS = {
     "NeuMiss": tuned(neumiss, neumiss_settings, final=dict(starts=5)),
     "RealMLP": tuned(RealMLP, grid(setting=[0, 1, 2, 3, 4, 5]), matrix=False, final=dict(starts=5)),
     "M-GAM": retrained(mgam, matrix=True),
-    "DNAMite": tuned(DNAMite, grid(learning_rate=[5e-4, 2e-3], num_pairs=[0, 10]), matrix=False, final=dict(starts=5)),
+    "DNAMite": tuned(DNAMite, grid(learning_rate=[5e-4, 1e-3, 2e-3, 5e-3]), matrix=False, final=dict(starts=5)),
     "TabICL": pretrained(tabicl),
     "TabPFN 3.5": pretrained(TabPFN),
 }

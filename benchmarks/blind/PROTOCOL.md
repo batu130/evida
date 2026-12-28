@@ -46,7 +46,7 @@ EVIDA is fitted once, to the training rows as published. The rivals are fitted t
 
 **RealMLP.** The authors' package with its tuned defaults or one of five draws from the authors' search space, without label smoothing, best epoch by cross-entropy; the final model is the average of five starts; medians and indicators for missing numbers.
 
-**Two-class rivals (secondary).** M-GAM (authors' solver) and DNAMite (authors' package, as a purely additive model: its pairs of features would multiply its time by about ten) are run on the sets with two classes. M-GAM is left out where its 0/1 design would need more than 9 GB.
+**Two-class rivals (secondary).** M-GAM (authors' solver) and DNAMite (authors' package) are run on the sets with two classes. M-GAM is left out where its 0/1 design would need more than 9 GB.
 
 **Pretrained models (secondary).** TabICL v2 and TabPFN 3.5 (main weights `tabpfn-v3.5-20260909`), without tuning. For incomplete persons their context holds every training row once, a random third each as published, with 30% and with 60% hidden.
 
@@ -63,7 +63,7 @@ The measure is log loss (probabilities clipped at 1e-6), averaged over the folds
 - **Size.** Hodges-Lehmann estimate with 95% confidence interval, as a percentage. Mean losses below 0.001 are set to 0.001 before ratios are formed.
 - **Secondary.** The two-class rivals, the pretrained models and the higher orders with the same estimates; each incomplete situation alone; the medical sets alone; the primary comparisons without the two sets that the author had used; AUC, Brier score, accuracy and calibration slope. No claim of superiority or equivalence will be based on these analyses alone.
 
-**Margin.** In the first study, the typical log loss of tuned XGBoost was 3.0% above that of TabPFN 3.5 with complete data (Hodges-Lehmann estimate, 110 sets, 95% CI 1.9 to 5.2). The margin is half of this step, 1.5%: less than half of what the field regards as progress from tuned boosting to a foundation model.
+**Margin.** In the first study, the typical log loss of tuned XGBoost was 3.0% above that of TabPFN 3.5 with complete data (Hodges-Lehmann estimate, 110 sets, 95% CI 1.9 to 5.2). The field regards this step, from tuned boosting to a foundation model, as progress. The margin is half of it, 1.5%.
 
 **Expected power.** If the differences of the first study hold, 41 sets drawn from its results (one fewer than registered) give a power of at least 0.99 for each comparison of family A (without correction) and of 0.81 to 0.96 for each comparison of family B (Bonferroni level 0.05/11), estimated from 400 draws for the eight rivals common to both studies. This is optimistic for H1: in the first study LightGBM and XGBoost had drawn level with EVIDA near 3,000 training rows, and 24 of the 42 sets will have 3,000 training rows.
 

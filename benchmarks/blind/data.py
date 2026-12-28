@@ -113,3 +113,12 @@ def fold_data(X, y, name, repeat, fold, a, b):
     known = Xa.notna().to_numpy()
     copies = pd.concat([Xa, Xa.where(hide_at_random(known, 0.3, s)), Xa.where(hide_at_random(known, 0.6, s))], ignore_index=True)
     return dict(X=Xa, y=y[a], copies=copies, test=test, y_test=y[b], K=int(y.max()) + 1)
+
+
+if __name__ == "__main__":  # loading check: sizes only, no method is run
+    for name in listed().index:
+        try:
+            X, y = load(name)
+            print(name, "rows", len(X), "features", X.shape[1], "nominal", len(nominal(X)), "classes", int(y.max()) + 1, "missing %.3f" % X.isna().mean().mean(), flush=True)
+        except Exception as e:
+            print("FAILED", name, repr(e)[:300], flush=True)

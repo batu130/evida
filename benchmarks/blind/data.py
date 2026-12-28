@@ -17,6 +17,14 @@ def listed():
     return pd.read_csv(HERE / "datasets.csv", index_col="name")
 
 
+def _uuid(name):
+    for f in ("datasets.csv", "used.csv"):  # used.csv: sets of the suite that had been used before, for checks of the programs
+        T = pd.read_csv(HERE / f, index_col="name")
+        if name in T.index:
+            return T.loc[name, "uuid"]
+    raise KeyError(name)
+
+
 def _file(path):
     from huggingface_hub import hf_hub_download
 
@@ -27,7 +35,7 @@ def load(name):
     """Table X (numbers as float, names as category) and class codes y."""
     if name.startswith("demo"):
         return demo(name)
-    folder = f"{name}/{listed().loc[name, 'uuid']}"
+    folder = f"{name}/{_uuid(name)}"
     types = json.loads(Path(_file(f"{folder}/dtypes.json")).read_text())
     target = json.loads(Path(_file(f"{folder}/task_metadata.predictive-ml-task-mold-v1.json")).read_text())["target_column_name"]
     return clean(pd.read_parquet(_file(f"{folder}/dataset.parquet")), types, target)

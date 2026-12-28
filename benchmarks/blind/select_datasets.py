@@ -1,4 +1,4 @@
-"""Rule that gives datasets.csv. It reads only the published description of BeyondArena, never the data.
+"""Rule that gives datasets.csv (and used.csv, the sets left out because they had been used before). It reads only the published description of BeyondArena, never the data.
 
     pip download --no-deps tabarena==0.1.0 data-foundry==0.0.5      # metadata of the suite (wheels are zip files)
     python select_datasets.py tabarena-0.1.0-py3-none-any.whl data_foundry-0.0.5-py3-none-any.whl
@@ -41,6 +41,7 @@ def main(suite, foundry):
     out.index.name = "name"
     out["missing"] = out["missing"].round(4)
     out.sort_index().to_csv("datasets.csv")
+    pd.DataFrame({"uuid": [ids[n] for n in sorted(USED)]}, index=pd.Index(sorted(USED), name="name")).to_csv("used.csv")
 
 
 if __name__ == "__main__":

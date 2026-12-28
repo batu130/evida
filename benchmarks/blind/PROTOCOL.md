@@ -71,7 +71,7 @@ The measure is log loss (probabilities clipped at 1e-6), averaged over the folds
 
 ## 6. Computing
 
-Public GitHub runners (4 CPU cores, one core per fit); the workflow is `.github/workflows/blind.yml`. Before the blind sets are opened, the same workflow runs once on two demonstration tables made from scikit-learn data. TabPFN 3.5 may be run by the author on another machine, because its weights are licensed to the user. Its outputs are kept in a separate file, because its licence does not allow commercial use. The raw probabilities of all methods are kept.
+Public GitHub runners (4 CPU cores, one core per fit); the workflow is `.github/workflows/blind.yml`. Before the blind sets are opened, the same workflow runs on two demonstration tables made from scikit-learn data and, for one fold, on the 16 sets of the suite that had been used before (`used.csv`), to check the programs on the file format of the suite. TabPFN 3.5 may be run by the author on another machine, because its weights are licensed to the user. Its outputs are kept in a separate file, because its licence does not allow commercial use. The raw probabilities of all methods are kept.
 
 ## 7. Changes
 

@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       stage:
-        description: demo = two harmless tables, blind = the 42 registered data sets
+        description: demo = two harmless tables, used = 16 sets that had been used before (one fold), blind = the 42 registered data sets
         type: choice
-        options: [demo, blind]
+        options: [demo, used, blind]
         default: demo
       groups:
         description: groups of methods, as a JSON list
@@ -23,7 +23,7 @@ jobs:
       - id: names
         run: |
           if [ "${{ inputs.stage }}" = demo ]; then echo 'names=["demo2","demo3"]' >> "$GITHUB_OUTPUT"
-          else echo "names=$(tail -n +2 benchmarks/blind/datasets.csv | cut -d, -f1 | python3 -c 'import sys, json; print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"; fi
+          else F=$([ "${{ inputs.stage }}" = used ] && echo used.csv || echo datasets.csv); echo "names=$(tail -n +2 benchmarks/blind/$F | cut -d, -f1 | python3 -c 'import sys, json; print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"; fi
   run:
     needs: list
     strategy:
@@ -65,7 +65,7 @@ jobs:
           OMP_NUM_THREADS: ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '4' || '1' }}
         run: |
           python -c "import evida; assert evida.BACKEND == 'c'"
-          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || '4' }}
+          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || '4' }} ${{ inputs.stage == 'used' && '--first 1' || '' }}
       - uses: actions/cache/save@v6
         if: always()
         with:

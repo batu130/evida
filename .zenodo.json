@@ -1,0 +1,10 @@
+{
+  "title": "EVIDA: EVIdence with Dependence Adjustment",
+  "description": "Python package of the EVIDA classifier: class probabilities for tabular data with missing values, the whole evidence of every feature, and the overlap between features as a number of its own. The archive also holds the frozen files of the algorithm and the protocol and programs of the benchmark.",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    { "name": "Akben, Selahaddin Batuhan", "affiliation": "Osmaniye Korkut Ata University", "orcid": "0000-0001-9894-746X" }
+  ],
+  "keywords": ["interpretable machine learning", "missing values", "weight of evidence", "tabular data", "classification"]
+}

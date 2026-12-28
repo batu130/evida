@@ -1,0 +1,13 @@
+*.egg-info/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+__pycache__/
+benchmarks/blind/results/
+benchmarks/blind/tables.txt
+benchmarks/blind/tables/
+build/
+catboost_info/
+dist/
+wheelhouse/

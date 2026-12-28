@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: "EVIDA: EVIdence with Dependence Adjustment"
+abstract: Inherently interpretable classification of tabular data with missing values.
+version: 1.2.0
+license: Apache-2.0
+authors:
+  - family-names: Akben
+    given-names: Selahaddin Batuhan
+    affiliation: Osmaniye Korkut Ata University
+    orcid: "https://orcid.org/0000-0001-9894-746X"
+repository-code: "https://github.com/batu130/evida"

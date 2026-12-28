@@ -1,0 +1,108 @@
+name: blind test
+run-name: "blind test: ${{ inputs.stage }} ${{ inputs.groups }}"
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: demo = two harmless tables, blind = the 42 registered data sets
+        type: choice
+        options: [demo, blind]
+        default: demo
+      groups:
+        description: groups of methods, as a JSON list
+        default: '["evida classic neumiss dnamite", "ebm", "realmlp", "tabicl", "mgam"]'
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      names: ${{ steps.names.outputs.names }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: names
+        run: |
+          if [ "${{ inputs.stage }}" = demo ]; then echo 'names=["demo2","demo3"]' >> "$GITHUB_OUTPUT"
+          else echo "names=$(tail -n +2 benchmarks/blind/datasets.csv | cut -d, -f1 | python3 -c 'import sys, json; print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"; fi
+  run:
+    needs: list
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        name: ${{ fromJSON(needs.list.outputs.names) }}
+        group: ${{ fromJSON(inputs.groups) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+      - id: slug
+        run: echo "slug=${{ matrix.name }}-$(echo '${{ matrix.group }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.group == 'mgam' && '3.11' || '3.13' }}
+          cache: pip
+          cache-dependency-path: benchmarks/blind/requirements*.txt
+      - run: |
+          if [ "${{ matrix.group }}" = mgam ]; then pip install -q -r benchmarks/blind/requirements-mgam.txt
+          else pip install -q -r benchmarks/blind/requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu; fi
+          if [ "${{ matrix.group }}" = tabpfn ]; then pip install -q tabpfn==10.5.0; fi
+          pip install -q .
+      - name: Earlier results of this job, when it is run again
+        uses: actions/cache/restore@v6
+        with:
+          path: benchmarks/blind/results
+          key: res-${{ github.run_id }}-${{ steps.slug.outputs.slug }}-${{ github.run_attempt }}
+          restore-keys: res-${{ github.run_id }}-${{ steps.slug.outputs.slug }}-
+      - name: Weights of TabPFN 3.5 (licensed to the owner of the token)
+        if: matrix.group == 'tabpfn'
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+        run: |
+          python -c "from huggingface_hub import hf_hub_download as h; print('TABPFN_WEIGHTS=' + h('Prior-Labs/tabpfn_3_5', 'tabpfn-v3.5-20260909.safetensors'))" >> "$GITHUB_ENV"
+      - name: Run
+        working-directory: benchmarks/blind
+        env:
+          OMP_NUM_THREADS: ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '4' || '1' }}
+        run: |
+          python -c "import evida; assert evida.BACKEND == 'c'"
+          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || '4' }}
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: benchmarks/blind/results
+          key: res-${{ github.run_id }}-${{ steps.slug.outputs.slug }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: res-${{ steps.slug.outputs.slug }}-${{ github.run_attempt }}
+          path: benchmarks/blind/results
+          retention-days: 90
+  scores:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.3 scipy==1.18.1 pandas==3.0.5 scikit-learn==1.9.1
+      - uses: actions/download-artifact@v8
+        with: { pattern: "res-*", merge-multiple: true, path: benchmarks/blind/results }
+      - working-directory: benchmarks/blind
+        run: |
+          python analyse.py results --out tables | tee tables.txt
+          { echo '```'; cat tables.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with: { name: tables, path: "benchmarks/blind/tables*", retention-days: 90 }
+      - name: Keep scores and tables on the branch blind-results
+        run: |
+          mkdir -p /tmp/keep && cp -r benchmarks/blind/tables benchmarks/blind/tables.txt /tmp/keep/
+          find benchmarks/blind/results -name '*.failed.txt' -exec tail -n 3 {} + > /tmp/keep/failed.txt || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin blind-results; then git switch -f blind-results; else git switch -f --orphan blind-results; fi
+          D="${{ inputs.stage }}-${{ github.run_id }}"
+          rm -rf "$D" && mkdir "$D" && cp -r /tmp/keep/* "$D"/
+          git add -f "$D" && git commit -q -m "Scores of run ${{ github.run_id }} (${{ inputs.stage }})" && git push origin blind-results

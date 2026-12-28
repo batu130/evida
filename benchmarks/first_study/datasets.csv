@@ -1,0 +1,111 @@
+group,source,outcome,rows,features,classes,rarest_over_largest_class,missing_percent
+Clinical,asaur/hepatoCellular,Recurrence,227,43,2,0.59,33.6
+Clinical,CardioDataSets/aortaDiss_tbl_df,Aortadis,226,6,2,0.77,0
+Clinical,CardioDataSets/mriCardioVars_tbl_df,death,735,29,2,0.22,0.3
+Clinical,CardioDataSets/scottish_CVD_df,cvddef,3000,9,2,0.38,0
+Clinical,causaldata/nhefs,death,1629,50,2,0.24,2.2
+Clinical,COUNT/lbw,low,189,8,2,0.45,0
+Clinical,COUNT/rwm1984,docvis > 0,3000,9,2,0.70,0
+Clinical,KMsurv/burn,D3 (infection),154,11,2,0.45,0
+Clinical,MASS/Aids2,status (death),2843,15,2,0.61,0
+Clinical,medicaldata/blood_storage,Recurrence,316,15,2,0.21,0.7
+Clinical,medicaldata/covid_testing,positive result,3000,17,2,0.06,21.5
+Clinical,medicaldata/licorice_gargle,throat pain at 30 min > 0,233,10,2,0.38,0
+Clinical,medicaldata/opt,gestation < 37 weeks,814,86,2,0.14,17.8
+Clinical,modeldata/ad_data,Class,333,135,2,0.38,0
+Clinical,mosaicData/Gestation,gestation < 259 days,1223,41,2,0.09,3.2
+Clinical,mstate/ebmt3,rfsstat (relapse or death),2204,8,2,0.62,0
+Clinical,NeuroDataSets/ASD_risks_tbl_df,ASD_traits,1985,20,2,0.85,0.1
+Clinical,NeuroDataSets/psych_neurocog_df,Dx,242,9,3,0.27,0
+Clinical,OncoDataSets/CervicalCancer_df,CIN2plus,181,14,2,0.17,1.3
+Clinical,OncoDataSets/LungNodulesDetected_df,malignant,999,16,2,0.29,0
+Clinical,OncoDataSets/WBreastCancer_tbl_df,status,1207,6,2,0.06,14.7
+Clinical,openintro/births14,premie,1000,9,2,0.14,2.6
+Clinical,openintro/smoking,smoke,1691,38,2,0.33,0
+Clinical,survival/cgd,"infection, first interval",128,13,2,0.52,0
+Clinical,survival/gbsg,status (recurrence or death),686,8,2,0.77,0
+Clinical,survival/udca1,status,170,4,2,0.73,0.1
+Small,PMLB/_deprecated_flare,target,1066,9,2,0.21,0
+Small,PMLB/analcatdata_authorship,target,841,70,4,0.17,0
+Small,PMLB/analcatdata_boxing1,target,120,3,2,0.54,0
+Small,PMLB/analcatdata_boxing2,target,132,3,2,0.86,0
+Small,PMLB/analcatdata_creditscore,target,100,6,2,0.37,0
+Small,PMLB/appendicitis,target,106,7,2,0.25,0
+Small,PMLB/backache,target,180,32,2,0.16,0
+Small,PMLB/clean1,target,476,168,2,0.77,0
+Small,PMLB/cloud,target,108,7,4,0.75,0
+Small,PMLB/flags,target,178,43,5,0.25,0
+Small,PMLB/glass2,target,163,9,2,0.87,0
+Small,PMLB/hayes_roth,target,160,4,3,0.48,0
+Small,PMLB/hepatitis,target,155,19,2,0.26,0
+Small,PMLB/lymphography,target,142,18,2,0.75,0
+Small,PMLB/molecular_biology_promoters,target,106,57,2,1.00,0
+Small,PMLB/prnn_synth,target,250,2,2,1.00,0
+Small,PMLB/spectf,target,349,44,2,0.37,0
+Small,PMLB/tae,target,151,5,3,0.94,0
+Small,PMLB/tic_tac_toe,target,958,9,2,0.53,0
+General,AER/Affairs,affairs > 0,601,8,2,0.33,0
+General,AER/HealthInsurance,insurance,1500,10,2,0.23,0
+General,AER/HMDA,deny,1500,13,2,0.12,0
+General,AER/PSID1976,participation,753,16,2,0.76,0
+General,AER/SmokeBan,smoker,1500,6,2,0.33,0
+General,AER/SwissLabor,participation,872,6,2,0.85,0
+General,carData/Arrests,released,1500,7,2,0.19,0
+General,carData/BEPS,vote,1500,9,3,0.48,0
+General,carData/Chile,vote,1500,7,4,0.18,0.6
+General,carData/Wells,switch,1500,4,2,0.72,0
+General,carData/WVS,poverty,1500,5,3,0.31,0
+General,CardioDataSets/acs_patients_df,Dx,857,16,3,0.38,3.6
+General,CardioDataSets/cardiac_failure_df,DEATH_EVENT,299,11,2,0.47,0
+General,COUNT/medpar,died,1495,7,2,0.52,0
+General,DAAG/frogs,pres.abs,212,9,2,0.59,0
+General,DAAG/headInjury,clinically important brain injury,1500,10,2,0.09,0
+General,DAAG/mifem,outcome,1295,9,2,0.33,0
+General,DAAG/nassCDS,dead,1500,11,2,0.05,0
+General,Ecdat/Benefits,ui,1500,16,2,0.45,0
+General,Ecdat/Kakadu,answer,1500,19,3,0.30,0
+General,fivethirtyeight/flying,recline_rude,854,25,3,0.14,1.7
+General,fivethirtyeight/san_andreas,prepared,1006,10,2,0.28,0.5
+General,ISLR/Carseats,ShelveLoc,400,10,3,0.39,0
+General,ISLR/OJ,Purchase,1070,17,2,0.64,0
+General,ISLR/Smarket,Direction,1250,7,2,0.93,0
+General,KMsurv/pneumon,hospital (pneumonia),1500,13,2,0.02,0
+General,KMsurv/std,iinfct,877,20,3,0.35,0
+General,medicaldata/indo_rct,outcome,602,31,2,0.15,3.1
+General,MLDataR/care_home_incidents,CareHomeFail,1216,11,2,0.73,0
+General,MLDataR/diabetes_data,DiabeticClass,520,16,2,0.62,0
+General,MLDataR/long_stayers,stranded.label,768,7,2,0.68,1.3
+General,MLDataR/stroke_classification,stroke,1500,9,2,0.05,0.5
+General,mlmRev/Contraception,use,1500,4,2,0.66,0
+General,mlmRev/guImmun,immun,1500,9,2,0.80,0
+General,mlmRev/guPrenat,prenat,1500,10,2,0.83,15.3
+General,modeldata/attrition,Attrition,1470,30,2,0.19,0
+General,modeldata/cat_adoption,event,1500,18,2,0.56,0
+General,modeldata/credit_data,Status,1500,13,2,0.40,0.8
+General,modeldata/lending_club,Class,1500,21,2,0.05,0
+General,modeldata/stackoverflow,Remote,1500,20,2,0.12,0
+General,modeldata/wa_churn,churn,1500,19,2,0.36,0.0
+General,mosaicData/HELPrct,homeless,453,21,2,0.86,2.5
+General,NeuroDataSets/ADHD_df,group,355,18,2,0.70,0
+General,NeuroDataSets/OASIS_cross_tbl_df,CDR > 0,235,8,2,0.74,1.0
+General,openintro/email,spam,1500,18,2,0.10,0
+General,pscl/politicalInformation,y,1500,6,5,0.17,0.1
+General,pscl/vote92,vote,909,8,3,0.44,0
+General,sampleSelection/Smoke,smoker,807,5,2,0.62,0
+General,Stat2Data/Hawks,Species,908,13,3,0.12,27.8
+General,Stat2Data/NCbirths,Premie,1450,12,2,0.15,0.3
+General,Stat2Data/Pines,Deer97,865,14,2,0.12,0.9
+General,stevedata/anes_vote84,vote,1500,6,2,0.49,4.8
+General,survival/colon,status (recurrence),929,11,2,0.99,0.4
+General,survival/flchain,death,1500,8,2,0.38,2.1
+General,survival/mgus2,death,1384,6,2,0.44,0.7
+General,survival/nwtco,rel,1500,5,2,0.17,0
+General,survival/pbc,stage,412,16,4,0.14,14.8
+General,survival/rotterdam,recur,1500,10,2,0.93,0
+General,usdatasets/acs12_tbl_df,employment,1500,9,3,0.13,0
+General,vcdExtra/ICU,died,200,21,2,0.25,4.4
+General,wooldridge/alcohol,abuse,1500,27,2,0.10,0
+General,wooldridge/crime1,narr86 > 0,1500,10,2,0.39,0
+General,wooldridge/k401ksubs,e401k,1500,7,2,0.69,0
+General,wooldridge/loanapp,approve,1500,55,2,0.13,0.2
+General,wooldridge/recid,cens,1445,14,2,0.62,0

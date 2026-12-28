@@ -1,0 +1,15 @@
+catboost==1.2.10
+dnamite==1.0.8
+huggingface_hub
+interpret-core==0.7.8
+joblib
+lightgbm==4.7.0
+numpy==2.5.3
+pandas==3.0.5
+pyarrow
+pytabkit==1.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+tabicl==2.2.1
+torch==2.16.0
+xgboost-cpu==3.5.0

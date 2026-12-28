@@ -1,0 +1,73 @@
+
+=== A primary: complete data, not worse by the margin
+Empty DataFrame
+Columns: []
+Index: []
+
+=== B primary: incomplete persons, mean of the three situations
+Empty DataFrame
+Columns: []
+Index: []
+
+=== A without the two sets known to the author
+Empty DataFrame
+Columns: []
+Index: []
+
+=== B without the two sets known to the author
+Empty DataFrame
+Columns: []
+Index: []
+
+=== complete data, difference
+Empty DataFrame
+Columns: []
+Index: []
+
+=== incomplete persons, difference
+Empty DataFrame
+Columns: []
+Index: []
+
+=== clinical sets, complete data
+Empty DataFrame
+Columns: []
+Index: []
+
+=== clinical sets, incomplete persons
+Empty DataFrame
+Columns: []
+Index: []
+
+=== random30 alone
+Empty DataFrame
+Columns: []
+Index: []
+
+=== random60 alone
+Empty DataFrame
+Columns: []
+Index: []
+
+=== conditional30 alone
+Empty DataFrame
+Columns: []
+Index: []
+
+=== folds
+              method  folds  done
+ Logistic regression     30    30
+                 GAM     30    30
+       Random forest     30    30
+             XGBoost     30    30
+            LightGBM     30    30
+            CatBoost     30    30
+                 EBM     30    30
+             FlagGAM     30    30
+Weighted naive Bayes     30    30
+             NeuMiss     30    30
+             RealMLP     30    30
+               M-GAM     15    15
+             DNAMite     15    15
+              TabICL     30    30
+          TabPFN 3.5     30     0

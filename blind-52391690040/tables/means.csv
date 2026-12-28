@@ -1,0 +1,5 @@
+method,situation,log_loss_mean,log_loss_median,log_loss_count,auc_mean,auc_median,auc_count,brier_mean,brier_median,brier_count,accuracy_mean,accuracy_median,accuracy_count,slope_mean,slope_median,slope_count
+TabICL,complete,0.21979,0.21979,2,0.90307,0.90307,2,0.13961,0.13961,2,0.89787,0.89787,2,1.03252,1.03252,2
+TabICL,conditional30,0.23742,0.23742,2,0.88164,0.88164,2,0.15123,0.15123,2,0.89107,0.89107,2,1.11402,1.11402,2
+TabICL,random30,0.23425,0.23425,2,0.88565,0.88565,2,0.14906,0.14906,2,0.89307,0.89307,2,1.05569,1.05569,2
+TabICL,random60,0.25242,0.25242,2,0.86081,0.86081,2,0.16115,0.16115,2,0.88653,0.88653,2,1.10403,1.10403,2

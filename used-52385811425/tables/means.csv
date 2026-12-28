@@ -1,0 +1,5 @@
+method,situation,log_loss_mean,log_loss_median,log_loss_count,auc_mean,auc_median,auc_count,brier_mean,brier_median,brier_count,accuracy_mean,accuracy_median,accuracy_count,slope_mean,slope_median,slope_count
+DNAMite,complete,0.39193,0.3456,13,0.83651,0.87013,13,0.24483,0.20584,13,0.81674,0.84058,13,1.1317,1.01193,13
+DNAMite,conditional30,0.41774,0.44097,13,0.79377,0.80231,13,0.26755,0.26775,13,0.81061,0.80392,13,0.93876,0.95911,13
+DNAMite,random30,0.4307,0.44109,13,0.7863,0.80609,13,0.27731,0.28045,13,0.79647,0.7971,13,0.96585,0.86665,13
+DNAMite,random60,0.44524,0.47391,13,0.75889,0.75785,13,0.29218,0.31783,13,0.78223,0.75,13,1.10464,0.98918,13

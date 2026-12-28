@@ -1,0 +1,14 @@
+==> benchmarks/blind/results/dnamite__ecoli_proteins__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__horse_colic_survival__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__splice__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes

@@ -9,6 +9,7 @@ for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
     os.environ.setdefault(v, "1")
 import argparse
 import json
+import multiprocessing
 import re
 import time
 import traceback
@@ -42,6 +43,23 @@ def one(out, method, name, r, f, a, b, X, y):
         print(f"FAILED {method} {name} {r}{f} {e!r}"[:300], flush=True)
 
 
+def isolated(out, method, name, r, f, *rest, memory=14e9):
+    """One fold in a process of its own: a crash of a compiled program, or a lack of memory, ends this fold only."""
+
+    def child():
+        import resource
+
+        resource.setrlimit(resource.RLIMIT_AS, (int(memory), int(memory)))
+        one(out, method, name, r, f, *rest)
+
+    p = multiprocessing.get_context("fork").Process(target=child)
+    p.start()
+    p.join()
+    if p.exitcode:
+        (Path(out) / f"{slug(method)}__{name}__{r}{f}.failed.txt").write_text(f"the process of this fold ended with code {p.exitcode}\n")
+        print(f"FAILED {method} {name} {r}{f} process ended with code {p.exitcode}", flush=True)
+
+
 if __name__ == "__main__":
     q = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     q.add_argument("--datasets", nargs="+", default=["all"])
@@ -49,6 +67,8 @@ if __name__ == "__main__":
     q.add_argument("--out", default="results")
     q.add_argument("--jobs", type=int, default=1)
     q.add_argument("--first", type=int, default=0, help="run only this many folds of every data set (0 = all)")
+    q.add_argument("--folds", type=int, nargs="*", help="numbers of the folds to run, counted through all repeats (default: all)")
+    q.add_argument("--isolate", action="store_true", help="every fold in a process of its own")
     q = q.parse_args()
     from joblib import Parallel, delayed
 
@@ -58,6 +78,10 @@ if __name__ == "__main__":
     names = list(listed().index) if q.datasets == ["all"] else q.datasets
     for name in names:
         X, y = load(name)
-        cuts = list(folds(y))[: q.first or None]
+        cuts = [c for i, c in enumerate(folds(y)) if not q.folds or i in q.folds][: q.first or None]
         todo = [(m, *c) for g in q.groups for m in GROUPS[g] for c in cuts]
+        if q.isolate:
+            for t in todo:
+                isolated(q.out, *t[:1], name, *t[1:], X, y)
+            continue
         Parallel(n_jobs=q.jobs)(delayed(one)(q.out, *t[:1], name, *t[1:], X, y) for t in todo)

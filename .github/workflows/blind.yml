@@ -17,6 +17,9 @@ on:
       jobs:
         description: folds at a time (empty = 4; 5 for RealMLP, 1 for pretrained models)
         default: ''
+      parts:
+        description: folds of each job, as a JSON list of strings such as ["0 1", "2 3 4"] (default = all in one job)
+        default: '[""]'
 permissions:
   contents: read
 jobs:
@@ -39,12 +42,13 @@ jobs:
       matrix:
         name: ${{ fromJSON(needs.list.outputs.names) }}
         group: ${{ fromJSON(inputs.groups) }}
+        part: ${{ fromJSON(inputs.parts) }}
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v7
       - id: slug
-        run: echo "slug=${{ matrix.name }}-$(echo '${{ matrix.group }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+        run: echo "slug=${{ matrix.name }}-$(echo '${{ matrix.group }} ${{ matrix.part }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.group == 'mgam' && '3.11' || '3.13' }}
@@ -70,9 +74,10 @@ jobs:
         working-directory: benchmarks/blind
         env:
           OMP_NUM_THREADS: ${{ contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '4' || '1' }}
+          EBM_CORES: ${{ inputs.jobs == '1' && '4' || '1' }}
         run: |
           python -c "import evida; assert evida.BACKEND == 'c'"
-          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ inputs.jobs || contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || matrix.group == 'realmlp' && '5' || '4' }} ${{ inputs.stage == 'used' && '--first 1' || '' }}
+          timeout --signal=INT 340m python run.py --datasets ${{ matrix.name }} --groups ${{ matrix.group }} --out results --jobs ${{ inputs.jobs || contains(fromJSON('["tabicl", "tabpfn"]'), matrix.group) && '1' || matrix.group == 'realmlp' && '5' || '4' }} ${{ inputs.stage == 'used' && '--first 1' || '' }} ${{ matrix.part != '' && format('--folds {0}', matrix.part) || '' }} ${{ matrix.group == 'mgam' && inputs.jobs == '1' && '--isolate' || '' }}
       - uses: actions/cache/save@v6
         if: always()
         with:

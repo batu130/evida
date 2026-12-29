@@ -138,7 +138,7 @@ def ebm(X, y, K, copies, test, owner=None):
         if copies > 1:  # validation inside the EBM by row, not by copy
             i = np.flatnonzero(keep)
             more = dict(bags=np.array([np.where(held_out(y, copies, s)[i], -1, 1) for s in range(a.get("outer_bags", 14))], dtype=np.int8).T)
-        return ExplainableBoostingClassifier(feature_names=names, feature_types=kinds, random_state=0, n_jobs=1, interactions=pairs, **a).fit(table(rows(X, keep)), y[keep], **more)
+        return ExplainableBoostingClassifier(feature_names=names, feature_types=kinds, random_state=0, n_jobs=int(os.environ.get("EBM_CORES", 1)), interactions=pairs, **a).fit(table(rows(X, keep)), y[keep], **more)
 
     def out_of_fold(pairs, a):
         O = np.full((len(y), K), 1e-6)

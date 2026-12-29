@@ -1,0 +1,5 @@
+method,situation,log_loss_mean,log_loss_median,log_loss_count,auc_mean,auc_median,auc_count,brier_mean,brier_median,brier_count,accuracy_mean,accuracy_median,accuracy_count,slope_mean,slope_median,slope_count
+EBM,complete,0.15568,0.15568,2,0.84088,0.84088,2,0.07806,0.07806,2,0.95427,0.95427,2,1.20198,1.20198,1
+EBM,conditional30,0.26173,0.26173,2,0.80739,0.80739,2,0.13897,0.13897,2,0.90973,0.90973,2,1.05001,1.05001,1
+EBM,random30,0.26102,0.26102,2,0.82328,0.82328,2,0.13992,0.13992,2,0.91173,0.91173,2,1.30387,1.30387,1
+EBM,random60,0.38291,0.38291,2,0.75661,0.75661,2,0.21274,0.21274,2,0.85773,0.85773,2,1.26816,1.26816,1

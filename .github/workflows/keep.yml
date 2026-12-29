@@ -17,7 +17,10 @@ jobs:
         run: for r in $(python -c "from merge import RUNS; print(*RUNS)"); do gh run download $r -R "$GITHUB_REPOSITORY" -p 'res-*' -D /tmp/results/$r; done
       - name: Pack them and score them again
         working-directory: benchmarks/blind
-        run: python keep.py /tmp/results /tmp/probabilities && du -ch /tmp/probabilities/*
+        run: |
+          (python keep.py /tmp/results /tmp/probabilities && du -ch /tmp/probabilities/*) > /tmp/log.txt 2>&1 || touch /tmp/failed
+          { echo '```'; tail -n 70 /tmp/log.txt; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+          test ! -e /tmp/failed
       - name: Keep them on the branch blind-results
         run: |
           git config user.name "github-actions[bot]"

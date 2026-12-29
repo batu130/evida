@@ -3,8 +3,9 @@
     python keep.py /tmp/results /tmp/probabilities      # /tmp/results/<run>/... holds the .npz files of the runs
 
 Every file is a NumPy archive. Its arrays are named `<data set>__<repeat><fold>__<situation>`. Rows are the test rows of the fold in the
-order of data.py, which also rebuilds their classes; columns are the classes 1, 2, ... (class 0 is one minus the others).
-As in merge.py, the main run comes first, and the first result of a fold is kept. Every fold is scored again from the packed numbers.
+order of data.py, which also rebuilds their classes; columns are the classes 0, 1, 2, ...
+As in merge.py, the main run comes first, and the first result of a fold is kept. Every fold is scored again and compared with the
+published scores.
 """
 import json
 import sys
@@ -19,22 +20,25 @@ from run import slug
 
 if __name__ == "__main__":
     source, target, here = Path(sys.argv[1]), Path(sys.argv[2]), Path(__file__).parent
-    published = pd.concat([pd.read_csv(here / f) for f in ("scores.csv.gz", "scores_tabpfn35.csv.gz")]).set_index(["method"] + KEY)
     packed, rows = {}, []
     for f in [f for r in RUNS for f in sorted((source / str(r)).glob("**/*.npz"))]:
         z = np.load(f)
-        info, y = json.loads(str(z["info"])), z["y"].astype(int)
+        info = json.loads(str(z["info"]))
         fold, arrays = f"{info['dataset']}__{info['repeat']}{info['fold']}", packed.setdefault(info["method"], {})
         if f"{fold}__{COMPLETE}" in arrays:
             continue
         for s in [COMPLETE] + INCOMPLETE:
-            q = arrays[f"{fold}__{s}"] = z[s][:, 1:].astype(np.float32)
-            again = score(np.column_stack([np.maximum(1 - q.astype(float).sum(1), 0), q]), y)
-            old = published.loc[(info["method"], info["dataset"], info["repeat"], info["fold"], s)]
-            rows.append(dict(method=info["method"], log_loss=abs(again["log_loss"] - old.log_loss), auc=abs(again["auc"] - old.auc)))
-    D = pd.DataFrame(rows)
-    print(D.groupby("method").agg(folds=("log_loss", lambda x: len(x) / 4), log_loss=("log_loss", "max"), auc=("auc", "max")).to_string())
-    assert len(D) == len(published) and D.log_loss.max() < 0.001 and D.auc.max() < 0.001, (len(D), len(published))
+            arrays[f"{fold}__{s}"] = z[s]
+            rows.append(dict({k: info[k] for k in ("method", "dataset", "repeat", "fold")}, situation=s, **score(z[s], z["y"].astype(int))))
+    index, measures = ["method"] + KEY, ["log_loss", "auc", "brier"]
+    published = pd.concat([pd.read_csv(here / f) for f in ("scores.csv.gz", "scores_tabpfn35.csv.gz")]).set_index(index)
+    D = published[measures].join(pd.DataFrame(rows).set_index(index)[measures], rsuffix="_again", how="outer")
+    difference = pd.DataFrame({m: (D[m] - D[m + "_again"]).abs() for m in measures})
+    table = difference.groupby("method").max()
+    table.insert(0, "folds", D.log_loss_again.groupby("method").count() // 4)
+    table.insert(1, "not in both", (D.log_loss.isna() | D.log_loss_again.isna()).groupby("method").sum())
+    print(table.to_string())
+    assert not table["not in both"].any() and difference.max().max() < 1e-6
     target.mkdir(parents=True, exist_ok=True)
     for method, arrays in packed.items():
         np.savez_compressed(target / f"{slug(method)}.npz", **arrays)

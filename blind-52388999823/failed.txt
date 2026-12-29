@@ -1,0 +1,649 @@
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__website_phishing__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__maternal_health_risk__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__predict_students_dropout_and_academic_success__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__predict_students_dropout_and_academic_success__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__predict_students_dropout_and_academic_success__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__predict_students_dropout_and_academic_success__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__predict_students_dropout_and_academic_success__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__maternal_health_risk__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__website_phishing__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__maternal_health_risk__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__sdss_17__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__maternal_health_risk__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__website_phishing__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__website_phishing__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__predict_students_dropout_and_academic_success__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__predict_students_dropout_and_academic_success__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__sdss_17__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__predict_students_dropout_and_academic_success__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__maternal_health_risk__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__maternal_health_risk__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__website_phishing__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__website_phishing__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__sdss_17__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__maternal_health_risk__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__maternal_health_risk__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__sdss_17__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__sdss_17__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__sdss_17__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__predict_students_dropout_and_academic_success__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__sdss_17__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__website_phishing__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__predict_students_dropout_and_academic_success__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__website_phishing__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__21.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__maternal_health_risk__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__biomechanical_orthopaedic_prediction__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__23.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__audiology_diagnosis__12.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__website_phishing__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__24.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__14.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__website_phishing__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__10.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__sdss_17__00.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__audiology_diagnosis__11.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__01.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__sdss_17__03.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__maternal_health_risk__02.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/m-gam__hepatitis_c_prediction__13.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/closest.py", line 168, in mgam
+    raise ValueError("M-GAM handles two classes")
+ValueError: M-GAM handles two classes
+
+==> benchmarks/blind/results/dnamite__sdss_17__04.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__hepatitis_c_prediction__20.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes
+
+==> benchmarks/blind/results/dnamite__biomechanical_orthopaedic_prediction__22.failed.txt <==
+  File "/home/runner/work/evida/evida/benchmarks/blind/rivals.py", line 226, in __init__
+    raise ValueError("the classifier of DNAMite handles two classes")
+ValueError: the classifier of DNAMite handles two classes

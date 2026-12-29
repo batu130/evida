@@ -1,0 +1,16 @@
+method,folds,done
+Logistic regression,300,300
+GAM,300,300
+Random forest,300,300
+XGBoost,300,300
+LightGBM,300,300
+CatBoost,300,300
+EBM,300,294
+FlagGAM,300,300
+Weighted naive Bayes,300,300
+NeuMiss,300,300
+RealMLP,300,300
+M-GAM,235,178
+DNAMite,235,235
+TabICL,300,290
+TabPFN 3.5,300,0

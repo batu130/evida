@@ -53,8 +53,9 @@ Creatinine and urea say nearly the same thing. Each is shown with its full effec
 
 It is meant for tables with up to a few thousand rows and up to some hundred features, two to about ten classes, where a person has to understand and defend the probability and where values are often missing.
 
-* **Accuracy.** In the first study (110 data sets, up to 2,400 training rows) its mean log loss was the second lowest of 17 methods, after TabPFN 3.5. The typical gains over tuned boosting were small, about 1% with complete data and 1.5 to 2.5% when features of the new person were missing. A second test, on 42 data sets chosen by others, is registered in [`benchmarks/blind`](benchmarks/blind/PROTOCOL.md) and is reported there whatever it shows.
-* **Larger tables.** Above about 10,000 training rows, boosted trees are more accurate.
+* **Accuracy.** In the first study (110 data sets, up to 2,400 training rows) its mean log loss was the second lowest of 17 methods, after TabPFN 3.5. The typical gains over tuned boosting were small, about 1% with complete data and 1.5 to 2.5% when features of the new person were missing. In a second test, [registered before it was run](benchmarks/blind/PROTOCOL.md), on 42 data sets of an independent suite, it was better than all 11 tuned rivals when features were missing (by 1 to 7%). With complete data it was not shown to be as accurate as XGBoost, LightGBM, CatBoost, EBM and RealMLP (0.3 to 1.2% behind), and TabPFN 3.5 was clearly better. [All results](benchmarks/blind/RESULTS.md).
+* **Larger tables.** The gains are clearest below about 1,000 training rows. Above about 10,000, boosted trees are more accurate.
+* **Nominal features** enter as 0/1 columns. Where most features are nominal, boosted trees did better.
 * **Rules over three or more features** ("exactly two of these five") cannot be represented.
 * **Other habits of measurement.** If a test was ordered mostly for sick patients, having been measured is itself evidence. In a hospital that tests everybody, the probabilities then shift. The report warns about such features. In an external validation on heart disease data EVIDA was among the worst for this reason.
 * **Not a medical device.** The program is for research. It is not approved for clinical use.
@@ -70,7 +71,7 @@ The score of class *k* is the logarithm of its share in the training data plus, 
 | `evida/` | the package; `_model.py` and `_core.c` are the algorithm, frozen on 23 December 2026 |
 | `benchmarks/frozen/` | the frozen files with which all experiments were run; a test checks that the package computes the same |
 | `benchmarks/first_study/` | scores of all methods on 110 data sets, and the programs as run |
-| `benchmarks/blind/` | protocol, programs and results of the test on data sets chosen by others |
+| `benchmarks/blind/` | protocol, programs and results of the registered test on an independent suite |
 | `docs/theory.md` | the statements about the sharing rule, with proofs |
 | `tests/` | `python -m pytest` |
 
@@ -80,4 +81,4 @@ Akben, S. B. (2026). *EVIDA: EVIdence with Dependence Adjustment* [software]. A 
 
 ## License
 
-Apache License 2.0. You may use, change and pass on the program, also commercially, if you keep the notices. It comes without any warranty. The scores of TabPFN 3.5 (`benchmarks/first_study/scores_tabpfn35.csv.gz`) are not under this license: they were obtained with weights that are licensed for non-commercial use only.
+Apache License 2.0. You may use, change and pass on the program, also commercially, if you keep the notices. It comes without any warranty. The scores of TabPFN 3.5 (`scores_tabpfn35.csv.gz` in both benchmark folders) are not under this license: they were obtained with weights that are licensed for non-commercial use only.

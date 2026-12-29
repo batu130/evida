@@ -1,5 +1,9 @@
 name: tests
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    paths: ["evida/**", "tests/**", "benchmarks/frozen/**", "pyproject.toml", "setup.py", ".github/workflows/tests.yml"]
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

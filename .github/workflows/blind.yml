@@ -69,7 +69,7 @@ jobs:
         if: matrix.group == 'tabpfn'
         env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
         run: |
-          python -c "from huggingface_hub import hf_hub_download as h; print('TABPFN_WEIGHTS=' + h('Prior-Labs/tabpfn_3_5', 'tabpfn-v3.5-20260909.safetensors'))" >> "$GITHUB_ENV"
+          python -c "from huggingface_hub import hf_hub_download as h; print('TABPFN_WEIGHTS=' + h('Prior-Labs/tabpfn_3_5', 'tabpfn-v3.5-20260909.safetensors', local_dir='/tmp/weights'))" >> "$GITHUB_ENV"
       - name: Run
         working-directory: benchmarks/blind
         env:

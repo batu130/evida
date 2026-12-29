@@ -1,0 +1,5 @@
+method,situation,log_loss_mean,log_loss_median,log_loss_count,auc_mean,auc_median,auc_count,brier_mean,brier_median,brier_count,accuracy_mean,accuracy_median,accuracy_count,slope_mean,slope_median,slope_count
+M-GAM,complete,0.47429,0.55347,3,0.73695,0.78456,3,0.31119,0.36688,3,0.77838,0.7545,3,0.94911,0.95012,3
+M-GAM,conditional30,0.50833,0.5636,3,0.67646,0.7119,3,0.34021,0.37455,3,0.75313,0.75259,3,1.00679,0.90293,3
+M-GAM,random30,0.50437,0.5636,3,0.68092,0.71835,3,0.33698,0.37455,3,0.75596,0.75259,3,1.0141,0.9037,3
+M-GAM,random60,0.53447,0.55847,3,0.62944,0.64189,3,0.35939,0.37189,3,0.73181,0.75259,3,1.16221,1.08862,3

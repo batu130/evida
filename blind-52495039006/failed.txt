@@ -1,0 +1,61 @@
+==> benchmarks/blind/results/m-gam__taiwanese_bankruptcy_prediction__00.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__taiwanese_bankruptcy_prediction__02.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__gallstone_disease__03.failed.txt <==
+the process of this fold ended with code -11
+
+==> benchmarks/blind/results/m-gam__gallstone_disease__11.failed.txt <==
+the process of this fold ended with code -11
+
+==> benchmarks/blind/results/m-gam__taiwanese_bankruptcy_prediction__03.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__drug_induced_autoimmunity_prediction__11.failed.txt <==
+the process of this fold ended with code -11
+
+==> benchmarks/blind/results/m-gam__drug_induced_autoimmunity_prediction__02.failed.txt <==
+the process of this fold ended with code -11
+
+==> benchmarks/blind/results/m-gam__polish_companies_bankruptcy__04.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__polish_companies_bankruptcy__00.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__taiwanese_bankruptcy_prediction__04.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__polish_companies_bankruptcy__01.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__taiwanese_bankruptcy_prediction__01.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__polish_companies_bankruptcy__03.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc
+
+==> benchmarks/blind/results/m-gam__polish_companies_bankruptcy__02.failed.txt <==
+    c_results = _L0LearnFit_dense(
+                ^^^^^^^^^^^^^^^^^^
+MemoryError: std::bad_alloc

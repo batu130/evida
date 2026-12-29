@@ -39,4 +39,4 @@ M-GAM and DNAMite were run on the two-class sets. M-GAM finished 211 of 235 fold
 
 ## Files
 
-`merge.py` puts the scores of the five runs together (branch `blind-results`): `scores.csv.gz`, and `scores_tabpfn35.csv.gz` for TabPFN 3.5, whose weights are licensed for non-commercial use only. `tables/` holds all registered tables.
+`merge.py` puts the scores of the five runs together (branch `blind-results`): `scores.csv.gz`, and `scores_tabpfn35.csv.gz` for TabPFN 3.5, whose weights are licensed for non-commercial use only. `tables/` holds all registered tables. The folder `probabilities` on the branch `blind-results` keeps the probabilities of every method for every test row, packed by `keep.py`.

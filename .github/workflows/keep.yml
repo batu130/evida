@@ -1,0 +1,27 @@
+name: probabilities of the blind test
+on: workflow_dispatch
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.3 scipy==1.18.1 pandas==3.0.5 scikit-learn==1.9.1
+      - name: Fetch the results of the runs, which GitHub deletes after 90 days
+        working-directory: benchmarks/blind
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: for r in $(python -c "from merge import RUNS; print(*RUNS)"); do gh run download $r -R "$GITHUB_REPOSITORY" -p 'res-*' -D /tmp/results/$r; done
+      - name: Pack them and score them again
+        working-directory: benchmarks/blind
+        run: python keep.py /tmp/results /tmp/probabilities && du -ch /tmp/probabilities/*
+      - name: Keep them on the branch blind-results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin blind-results && git switch -f blind-results
+          cp -r /tmp/probabilities . && git add -f probabilities
+          git commit -q -m "Probabilities of all methods in the registered test" && git push origin blind-results
